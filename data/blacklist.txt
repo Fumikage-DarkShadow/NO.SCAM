@@ -59,7 +59,6 @@ u|0000006738.vercel.app|Phishing.Database|Phishing
 u|000000788-66666666.000webhostapp.com|Phishing.Database|Phishing
 u|00000078uu7u8790090900.000webhostapp.com|Phishing.Database|Phishing
 u|000000login.weebly.com|Phishing.Database|Phishing
-u|000000sunrise321836.godaddysites.com|OpenPhish|Phishing
 u|000001010010104106.cloud|Phishing.Database|Phishing
 u|000002456171.ml|Phishing.Database|Phishing
 u|000002456180.ml|Phishing.Database|Phishing
@@ -319,6 +318,7 @@ u|00ef5c18-e78b-489b-b945-c2a2a70d0f9e-00-2ers01t3lx3b0.spock.replit.dev|Phishin
 u|00ei0aol023sba03esecure0i0verify0forg.netlify.app|Phishing.Database|Phishing
 u|00f025b3.d26218.cn|Phishing.Database|Phishing
 u|00f28a5a21c09720affa474c7b4f134c-dot-gle9392420309493993.rj.r.appspot.com|Phishing.Database|Phishing
+u|00f2v-fss-wkvu-4557k-01122026-aa.pages.dev|OpenPhish|Phishing
 u|00ff0ice-0utl00k-authenticate.pages.dev|Phishing.Database|Phishing
 u|00ffice-authenticate-01.pages.dev|Phishing.Database|Phishing
 u|00ficee435.weebly.com|Phishing.Database|Phishing
@@ -473,7 +473,6 @@ u|01etr10nsf.ltd|Phishing.Database|Phishing
 u|01ezdhsga.s3.us-east-1.amazonaws.com|Phishing.Database|Phishing
 u|01f47fd8.7832iweof8ds.org.cn|Phishing.Database|Phishing
 u|01f6bd75.szzhengqian.cn|Phishing.Database|Phishing
-u|01ff3-tpn-9ch9-2v6vc-23-11-2026-aa.pages.dev|OpenPhish|Phishing
 u|01fhsghaa.s3.us-east-1.amazonaws.com|Phishing.Database|Phishing
 u|01finder-smm.ru|Phishing.Database|Phishing
 u|01genrasecrit74522.atwebpages.com|Phishing.Database|Phishing
@@ -489,6 +488,7 @@ u|01petl41.duckdns.org|Phishing.Database|Phishing
 u|01securechas5elogin.duckdns.org|Phishing.Database|Phishing
 u|01t-uiyeusd76tf8yged76f98eusd8uijo.vercel.app|Phishing.Database|Phishing
 u|01telegramsexy.pages.dev|Phishing.Database|Phishing
+u|01tpm-lsv-i0et-r2vt1-21-11-2026-aa.pages.dev|OpenPhish|Phishing
 u|01up4zpe8us.co|Phishing.Database|Phishing
 u|01vhl.mjt.lu|Phishing.Database|Phishing
 u|01wiyped1.duckdns.org|Phishing.Database|Phishing
@@ -600,6 +600,7 @@ u|028saibo.com|Phishing.Database|Phishing
 u|0292-93doc-1318470232.cos.ap-nanjing.myqcloud.com|Phishing.Database|Phishing
 u|0292wwwadmin.webflow.io|Phishing.Database|Phishing
 u|0293659.com|Phishing.Database|Phishing
+u|029365amylzz.com|OpenPhish|Phishing
 u|0293ch.webflow.io|Phishing.Database|Phishing
 u|029786737484042.ybyjmjjjjgy.xyxn.net|Phishing.Database|Phishing
 u|02982inthwjj826.online|Phishing.Database|Phishing
@@ -2350,6 +2351,7 @@ u|0u6jo2.codesandbox.io|Phishing.Database|Phishing
 u|0u7l-0k0fice.netlify.app|Phishing.Database|Phishing
 u|0u9bkoj0i0.blogspot.co.ke|Phishing.Database|Phishing
 u|0ubz7q7h2hxfsuon0x1.qwo231sdx.club|Phishing.Database|Phishing
+u|0uk6-8kf61-mehv-aph-yzx508.pages.dev|OpenPhish|Phishing
 u|0uliv3.pages.dev|Phishing.Database|Phishing
 u|0upwx.mjt.lu|Phishing.Database|Phishing
 u|0uq87f.mobi|Phishing.Database|Phishing
@@ -2422,6 +2424,7 @@ u|0wcjih6hapsbg.liusanjie.cc|Phishing.Database|Phishing
 u|0wd3836.s3.amazonaws.com|Phishing.Database|Phishing
 u|0wdf6ixpk2ljsnmybkw.qwo231sdx.club|Phishing.Database|Phishing
 u|0wevsf00wyewpdk.qwo231sdx.club|Phishing.Database|Phishing
+u|0wh26-x2k-uelz-4g612-11-10-2026-hh.pages.dev|OpenPhish|Phishing
 u|0wig.ktt55.my.id|Phishing.Database|Phishing
 u|0wj1sa0b0o2w6gjknkrla.qwo231sdx.club|Phishing.Database|Phishing
 u|0wlr7.mjt.lu|Phishing.Database|Phishing
@@ -4105,6 +4108,7 @@ u|11eb0f45912d5.zonatvonline.com|Phishing.Database|Phishing
 u|11ff.pages.dev|Phishing.Database|Phishing
 u|11freunde.gq|Phishing.Database|Phishing
 u|11gfdx5riqewe1k1s2dhkxk4.qwo231sdx.club|Phishing.Database|Phishing
+u|11gw4-72y-sfi8-170r7-21-11-2026-aa.pages.dev|OpenPhish|Phishing
 u|11h-he7fyghwes78fhkesfieuhgrj.vercel.app|Phishing.Database|Phishing
 u|11infopaypal-update05.duckdns.org|Phishing.Database|Phishing
 u|11jek5jymzpb4x2raroyditnd8wdrj.qwo231sdx.club|Phishing.Database|Phishing
@@ -4513,7 +4517,6 @@ u|1278995victoriapereira82210.filesusr.com|Phishing.Database|Phishing
 u|1279-carnal.com|Phishing.Database|Phishing
 u|127d.asybc.live|Phishing.Database|Phishing
 u|127kn.trk.elasticemail.com|Phishing.Database|Phishing
-u|127ky.com/index.html|OpenPhish|Phishing
 u|127qs.trk.elasticemail.com|Phishing.Database|Phishing
 u|128.14.237.32|Phishing.Database|Phishing
 u|128.14.3.110|Phishing.Database|Phishing
@@ -4996,6 +4999,7 @@ u|13777815.virtualagro.ro|Phishing.Database|Phishing
 u|1378352a.1966ks.cn|Phishing.Database|Phishing
 u|13798527251.com|Phishing.Database|Phishing
 u|137d8e96-ae9b-4b99-9e53-c47af20cbea6.id.repl.co|Phishing.Database|Phishing
+u|138-124-62-174.sslip.io|OpenPhish|Phishing
 u|138-197-108-61.cprapid.com|Phishing.Database|Phishing
 u|138-68-183-9.cprapid.com|Phishing.Database|Phishing
 u|138.197.1.63|Phishing.Database|Phishing
@@ -8784,6 +8788,7 @@ u|1gardenworld.com|Phishing.Database|Phishing
 u|1gbbwuj32hwxig.000webhostapp.com|Phishing.Database|Phishing
 u|1gc2r.top|Phishing.Database|Phishing
 u|1gce.icu|Phishing.Database|Phishing
+u|1gdyd-ili-ksk4-4eb66-12-10-2026-hh.pages.dev|OpenPhish|Phishing
 u|1genevra.wixsite.com|Phishing.Database|Phishing
 u|1gfhhbvihmv9izaujvx9vobyz.qwo231sdx.club|Phishing.Database|Phishing
 u|1ggrandize.org|Phishing.Database|Phishing
@@ -10844,7 +10849,6 @@ u|225512.cf-pann.biz.id|Phishing.Database|Phishing
 u|2255countryroad.com|Phishing.Database|Phishing
 u|225ef6f747d1d0f1a35fd40d60667f411f15.pages.dev|Phishing.Database|Phishing
 u|225fa690.sscyl212.cn|Phishing.Database|Phishing
-u|225q-ns24g-t2ns-60rom-kxmx83.pages.dev|OpenPhish|Phishing
 u|226.108.205.92.host.secureserver.net|Phishing.Database|Phishing
 u|2260623af05d4b11b5d9366a1fd8a99f.yatu.ws|Phishing.Database|Phishing
 u|22647-4969.s1.webspace.re|Phishing.Database|Phishing
@@ -12582,7 +12586,6 @@ u|2eb.xyz|Phishing.Database|Phishing
 u|2eb4119834b2403a9fc58e41123550ec.testurl.ws|Phishing.Database|Phishing
 u|2ebc45f8.7832iweof8ds.org.cn|Phishing.Database|Phishing
 u|2ebnunyasjnoa6fhkqb.qwo231sdx.club|Phishing.Database|Phishing
-u|2ec1n-l35-o8qw-8mxwp-22-11-2026-aa.pages.dev|OpenPhish|Phishing
 u|2ecb9f.elianalovely.eu.org|Phishing.Database|Phishing
 u|2edd3811-9b33-4dc7-a27d-0e33436ce098.usrfiles.com|Phishing.Database|Phishing
 u|2ee15a72.lv163.com.cn|Phishing.Database|Phishing
@@ -12722,6 +12725,7 @@ u|2gewdf333.blogspot.tw|Phishing.Database|Phishing
 u|2gewf232.blogspot.com|Phishing.Database|Phishing
 u|2gewgggggg.blogspot.com|Phishing.Database|Phishing
 u|2gf1.220d.cn|Phishing.Database|Phishing
+u|2gf59-ya6-crfh-sz9jm-12-10-2026-hh.pages.dev|OpenPhish|Phishing
 u|2gfqe.qwo231sdx.club|Phishing.Database|Phishing
 u|2gg23r3.blogspot.co.uk|Phishing.Database|Phishing
 u|2gingergirls.com|Phishing.Database|Phishing
@@ -13025,6 +13029,7 @@ u|2stepverify.info|Phishing.Database|Phishing
 u|2studio.co|Phishing.Database|Phishing
 u|2stwaylife.com|Phishing.Database|Phishing
 u|2subhashree.github.io|Phishing.Database|Phishing
+u|2suf5-li7-qed0-uhiea-22-11-2026-aa.pages.dev|OpenPhish|Phishing
 u|2svyvst71mnkg6lfqtycdoyfjvdmc.we9ixzz.co|Phishing.Database|Phishing
 u|2syexwjvalym.munty.co|Phishing.Database|Phishing
 u|2syiqlko7qurs.qwo231sdx.club|Phishing.Database|Phishing
@@ -13158,6 +13163,7 @@ u|2y1if1evjzqdeqyu2aqgspyc2egi.qwo231sdx.club|Phishing.Database|Phishing
 u|2y2v5o.80925.gov.shuaihu99.com|Phishing.Database|Phishing
 u|2y8847xyk8.projects.webpages.one|Phishing.Database|Phishing
 u|2ybng.weblium.site|Phishing.Database|Phishing
+u|2yd4z-rgm-hmqd-djzh2-11-10-2026-hh.pages.dev|OpenPhish|Phishing
 u|2yehy.gdkc9q.cn|Phishing.Database|Phishing
 u|2yhg4.app.link|Phishing.Database|Phishing
 u|2yp4hbr8ax.projects.webpages.one|Phishing.Database|Phishing
@@ -14419,6 +14425,7 @@ u|33gyt6uthfc.pages.dev|Phishing.Database|Phishing
 u|33hanbk6ihoaxtdmvxwrj5lu9326wc.qwo231sdx.club|Phishing.Database|Phishing
 u|33k365.com|Phishing.Database|Phishing
 u|33kpaggv5p.we9ixzz.co|Phishing.Database|Phishing
+u|33nka-m9p-jh2b-fc9py-12-10-2026-hh.pages.dev|OpenPhish|Phishing
 u|33ntql3f2h.qwo231sdx.club|Phishing.Database|Phishing
 u|33poblecumend.000webhostapp.com|Phishing.Database|Phishing
 u|33s1.cc|Phishing.Database|Phishing
@@ -16650,7 +16657,6 @@ u|37i-33012085598885.us-south.cf.appdomain.cloud|Phishing.Database|Phishing
 u|37jrqw.duckdns.org|Phishing.Database|Phishing
 u|37n1q.app.link|Phishing.Database|Phishing
 u|37online-04032019.7m.pl|Phishing.Database|Phishing
-u|37q28w-ca2oh-3yjrqn-daxl.pages.dev|OpenPhish|Phishing
 u|37qfnywtb827pmr8uhmt3xe6emsjcnpoo8msl2bp3s2zhy69gf.xyz|Phishing.Database|Phishing
 u|37rd.jyotibestpackers.com|Phishing.Database|Phishing
 u|37rwanda.icu|Phishing.Database|Phishing
@@ -16818,9 +16824,6 @@ u|38e784be-8133-4660-ab6b-13654fc8e9e3-00-2v6vtotflvb3f.spock.repl.co|Phishing.D
 u|38ec2593d4bf4137bf73fb69b2aefac6.rxbase.site|Phishing.Database|Phishing
 u|38f1b02a16.nxcli.net|Phishing.Database|Phishing
 u|38f1d44f1a954bd72362716c792b3cf7-dot-dbenitonline.ey.r.appspot.com|Phishing.Database|Phishing
-u|38f202e56e68c74e92a97152.gyjkl.workers.dev/0c7b95a69457|OpenPhish|Phishing
-u|38f202e56e68c74e92a97152.gyjkl.workers.dev/common/oauth2/v2.0/authorize?client_id=4765445b-32c6-49b0-83e6-1d93765276ca&redirect_uri=https%3a%2f%2fwww.office.com%2flandingv2&response_type=code%20id_token&scope=openid%20profile%20https%3a%2f%2fwww.office.com%2fv2%2fofficehome.all&response_mode=form_post&nonce=638961587078486649.mgriymm5zmutnmixyi00yme3lwflzwmtm2finda2owvmnja5zdnjmmrintgtyjg0oc00mtu5ltg4ogmtmmuymmzmm2zkywm2&ui_locales=en-us&mkt=en-us&client-request-id=d0a39603-6bb4-4899-b557-1f2af31cf92c&state=3yzvu8eeljxyvlhnmpnc7jdpo-wiomfl7dggttqzmxi0q4wtej5sqhjsijcefdjkrmmr_u63wszlcgnd5_d96ofqgnn5izbj3he0mfmxxuvggqjhe8ekoi5knlvtk_upp2ym4h0bj_asommb7lblqcclvvdsxsnzu83odmm3yonyppf7mbkpxodggbppsezq4bkhqhmwkvhgintatebopla4celew8gjnlaxkjqq8qg-pxii_e0jvizn-ohw8nnjdjaytzmmbgoieooedlca3m1qh7wyvrdmaulvbpmcr5zpslm9xfmzab6ldqb3zgr-zgdpzk5yb3truvoxlrebbmr25-02kudy45lejs8_ifegdwk2bkxnjghabs_xrnclxn1mb502zs0jzz8xvab2nbu3b8tovlet0enqhtybhqw&x-client-sku=id_net8_0&x-client-ver=8.5.0.0|OpenPhish|Phishing
-u|38f202e56e68c74e92a97152.gyjkl.workers.dev/jsdisabled|OpenPhish|Phishing
 u|38f31b85.1966ks.cn|Phishing.Database|Phishing
 u|38fadfb8.kjfhroi7493hffds9dff.org.cn|Phishing.Database|Phishing
 u|38gcoiv1lpzrbpz.000webhostapp.com|Phishing.Database|Phishing
@@ -17678,6 +17681,7 @@ u|3mileride.com|Phishing.Database|Phishing
 u|3mindfulpath7.xyz|Phishing.Database|Phishing
 u|3mjiu1bqhlvpybfdgq.qwo231sdx.club|Phishing.Database|Phishing
 u|3mlhuinpkd.onsitetruckrepairssydney.com.au|Phishing.Database|Phishing
+u|3mlzl-nxe-x8ka-wecht-21-11-2026-aa.pages.dev|OpenPhish|Phishing
 u|3mm-ttb.vercel.app|Phishing.Database|Phishing
 u|3mmg-ccr-carb0n-tax2024.com|Phishing.Database|Phishing
 u|3mo.us|Phishing.Database|Phishing
@@ -17766,6 +17770,7 @@ u|3obkxxglofjelj.wisuda.ump.ac.id|Phishing.Database|Phishing
 u|3ofc.my.id|Phishing.Database|Phishing
 u|3oiihugsdgjhusd.mydopweb.com|Phishing.Database|Phishing
 u|3oinlb8.qwo231sdx.club|Phishing.Database|Phishing
+u|3oix1-zj9-fqkh-sucfi-12-10-2026-hh.pages.dev|OpenPhish|Phishing
 u|3okwqb4anv3adfvz2hzc3hyco42phikgg23bf3absn2uvlyseovq.arweave.net|Phishing.Database|Phishing
 u|3ol8jrw7.qwo231sdx.club|Phishing.Database|Phishing
 u|3olotoavatar35e.000webhostapp.com|Phishing.Database|Phishing
@@ -17880,6 +17885,7 @@ u|3ru83uruhefghedjwkw1qwodeifdefdhe2wi.weebly.com|Phishing.Database|Phishing
 u|3ruylw5dod5uvax6vlyw24kykv.qwo231sdx.club|Phishing.Database|Phishing
 u|3rv3b.app.link|Phishing.Database|Phishing
 u|3s0h.short.gy|Phishing.Database|Phishing
+u|3s21a-aqt-pxpv-rbtt5-12-10-2026-hh.pages.dev|OpenPhish|Phishing
 u|3s339.r.ag.d.sendibm3.com|Phishing.Database|Phishing
 u|3s6dgfsjzmjp68u.qwo231sdx.club|Phishing.Database|Phishing
 u|3s74.xyz|Phishing.Database|Phishing
@@ -19759,7 +19765,6 @@ u|4c23a305fd-24086.nxcli.net|Phishing.Database|Phishing
 u|4c26dd3c.lahoy3-9.shop|Phishing.Database|Phishing
 u|4c2fc219f941475e938e740515413e74.rxbase.site|Phishing.Database|Phishing
 u|4c4c01ff.txat99.net|Phishing.Database|Phishing
-u|4c51o-13y-j0d1-22uht-27-09-2026-hh.pages.dev|OpenPhish|Phishing
 u|4c86a0e5-ac43-4cfe-b465-7f09c66f47d1.id.repl.co|Phishing.Database|Phishing
 u|4c91e2c87b1f6695910f9eebaae51d05-dot-villiaiwilik.oa.r.appspot.com|Phishing.Database|Phishing
 u|4c9ccd9a.sd3hj-uw.shop|Phishing.Database|Phishing
@@ -20121,6 +20126,7 @@ u|4lifebox.com.br|Phishing.Database|Phishing
 u|4living.nl|Phishing.Database|Phishing
 u|4lmugclpccu3zlvor155m2a9.wusps.xyz|Phishing.Database|Phishing
 u|4lon3.com|Phishing.Database|Phishing
+u|4lv8u-0ra-kqfr-ik3bs-12-10-2026-hh.pages.dev|OpenPhish|Phishing
 u|4lxdv4nno8ifl.liusanjie.cc|Phishing.Database|Phishing
 u|4m.cl|Phishing.Database|Phishing
 u|4m3xd0m41nno1.co.vu|Phishing.Database|Phishing
@@ -20617,6 +20623,7 @@ u|507be05a.svyr9n.shop|Phishing.Database|Phishing
 u|507unjajo.repuestogas.com|Phishing.Database|Phishing
 u|508-bsnispagescnterhelps.ga|Phishing.Database|Phishing
 u|5088ad67.1966ks.cn|Phishing.Database|Phishing
+u|508bd-yq6-8n85-v7n1t-12-10-2026-hh.pages.dev|OpenPhish|Phishing
 u|508tester.com|Phishing.Database|Phishing
 u|509014.cc|Phishing.Database|Phishing
 u|5095.664.bayi1453osmanli.com|Phishing.Database|Phishing
@@ -24648,6 +24655,7 @@ u|5ukf.pages.dev|Phishing.Database|Phishing
 u|5ulb2ogkkb.sportissimus.com|Phishing.Database|Phishing
 u|5umb-casefb120383.vercel.app|Phishing.Database|Phishing
 u|5un7yn7dahy6khxnache67v46-9vu2k4ao6hw96a7k43i08itn.glitch.me|Phishing.Database|Phishing
+u|5un9b-u1q-56sf-xn9l5-12-10-2026-hh.pages.dev|OpenPhish|Phishing
 u|5uoatcvfhqd734mckdjpqh1.qwo231sdx.club|Phishing.Database|Phishing
 u|5uqplmv.cn|Phishing.Database|Phishing
 u|5ursxhoxlidvvhxrjjy3g77eytb.we9ixzz.co|Phishing.Database|Phishing
@@ -25054,7 +25062,6 @@ u|61eijrlosnlvz5rq0akkphvslf6f1x.qwo231sdx.club|Phishing.Database|Phishing
 u|61f0r.r.ah.d.sendibm4.com|Phishing.Database|Phishing
 u|61f8glm0ls.cyou|Phishing.Database|Phishing
 u|61h2wt.markforaker.com|Phishing.Database|Phishing
-u|61ik-t3fxm-demb3-187o-bkck.pages.dev|OpenPhish|Phishing
 u|61leandro-velazquez89.crabdance.com|Phishing.Database|Phishing
 u|61qk.cn|Phishing.Database|Phishing
 u|61uymp7.xdk8ax.cn|Phishing.Database|Phishing
@@ -26846,6 +26853,7 @@ u|6djplp6qzsruxqvwnm2.hefeicang.com|Phishing.Database|Phishing
 u|6do085fikavifdbvyys3o.we9ixzz.co|Phishing.Database|Phishing
 u|6do4u-aqaaa-aaaad-qcjea-cai.ic0.app|Phishing.Database|Phishing
 u|6dokjzi9lvb93.athena-technologies.com.my|Phishing.Database|Phishing
+u|6dor6-wa0-9mwh-uwhy5-21-11-2026-aa.pages.dev|OpenPhish|Phishing
 u|6dprh-oyaaa-aaaad-qeyaq-cai.raw.ic0.app|Phishing.Database|Phishing
 u|6dsqs.com|Phishing.Database|Phishing
 u|6dva1le5be0krd9.qwo231sdx.club|Phishing.Database|Phishing
@@ -28336,6 +28344,7 @@ u|779ccaac-b691-4b22-bfbb-3a17e3127397.id.repl.co|Phishing.Database|Phishing
 u|779fbf59-c116-475e-9fa8-8feae4f38333-00-nypqd7g26a7.sisko.replit.dev|Phishing.Database|Phishing
 u|779zt.csb.app|Phishing.Database|Phishing
 u|77a173e14220d4d50e93d837a6a14f00-dot-gle9392420309493993.rj.r.appspot.com|Phishing.Database|Phishing
+u|77a48-um1-a4pi-kg1qm-10-10-2026-aa.pages.dev|OpenPhish|Phishing
 u|77arte.com|Phishing.Database|Phishing
 u|77b1bd04d8a40c4031a67b79a0ba841e-dot-gle9392420309493993.rj.r.appspot.com|Phishing.Database|Phishing
 u|77b4.netlify.app|Phishing.Database|Phishing
@@ -30795,6 +30804,7 @@ u|8coozicgmgqyxddbsyjnkfuqu.53244ds.xyz|Phishing.Database|Phishing
 u|8cubed.com|Phishing.Database|Phishing
 u|8cvms.csb.app|Phishing.Database|Phishing
 u|8cvth-htlbps-stwr-099rt.glitch.me|Phishing.Database|Phishing
+u|8cxgk-os3-tvp9-np97k-11-10-2026-hh.pages.dev|OpenPhish|Phishing
 u|8cyq5no5.qwo231sdx.club|Phishing.Database|Phishing
 u|8cyup5a4vxyz8dtichasa.lspower.xyz|Phishing.Database|Phishing
 u|8d04f04f.szzhengqian.cn|Phishing.Database|Phishing
@@ -33012,6 +33022,7 @@ u|9entrapan.sa.com|Phishing.Database|Phishing
 u|9eow.sap0532h0u.vip|Phishing.Database|Phishing
 u|9eow.sap2340l0m.cc|Phishing.Database|Phishing
 u|9eow.tap2389l0v.cc|Phishing.Database|Phishing
+u|9er5r-h4y-kz3m-8xrnn-12-10-2026-hh.pages.dev|OpenPhish|Phishing
 u|9ersd0erm4-405.weebly.com|Phishing.Database|Phishing
 u|9esnifaba.ru.com|Phishing.Database|Phishing
 u|9et-5t4rted-565865.ga|Phishing.Database|Phishing
@@ -33086,7 +33097,6 @@ u|9glm9hr6.top|Phishing.Database|Phishing
 u|9gmqkmnhcw.eu-central-1.awsapprunner.com|Phishing.Database|Phishing
 u|9gsacmorbxnywii.qwo231sdx.club|Phishing.Database|Phishing
 u|9gxcp90w4cwdwqvzo33bt.wusps.xyz|Phishing.Database|Phishing
-u|9h0c-w1ri-nqm5me-qma-npcct.pages.dev|OpenPhish|Phishing
 u|9h439e1t.duckdns.org|Phishing.Database|Phishing
 u|9h475lih2iqxlhxnybfa.qwo231sdx.club|Phishing.Database|Phishing
 u|9h7rkh5wnc.loclx.io|Phishing.Database|Phishing
@@ -33126,6 +33136,7 @@ u|9janote.com|Phishing.Database|Phishing
 u|9jastudio.com|Phishing.Database|Phishing
 u|9jbijcx6hqgm5fgifj6f1wje.qwo231sdx.club|Phishing.Database|Phishing
 u|9jhv3inomw.0721.gencmert.com|Phishing.Database|Phishing
+u|9jicq-thx-nb4k-qq5xt-12-10-2026-hh.pages.dev|OpenPhish|Phishing
 u|9jjlzu27v0.qwo231sdx.club|Phishing.Database|Phishing
 u|9joaoel10c5rxvadystoxyjohea4je.richardl.xyz|Phishing.Database|Phishing
 u|9jsbj9h.xxoht18.cn|Phishing.Database|Phishing
@@ -33388,7 +33399,6 @@ u|a-bybit.com|Phishing.Database|Phishing
 u|a-bzg.pages.dev|Phishing.Database|Phishing
 u|a-ccesonligne.yolasite.com|Phishing.Database|Phishing
 u|a-clever.com|Phishing.Database|Phishing
-u|a-clone.netlify.app|OpenPhish|Phishing
 u|a-code.jp|Phishing.Database|Phishing
 u|a-com-securedportal-dot-owaonk399399393.uk.r.appspot.com|Phishing.Database|Phishing
 u|a-cres.co.za|Phishing.Database|Phishing
@@ -40972,7 +40982,6 @@ u|accounts-documents.myddns.me|Phishing.Database|Phishing
 u|accounts-documents.myvnc.com|Phishing.Database|Phishing
 u|accounts-dot-devsnapchat.appspot.com|Phishing.Database|Phishing
 u|accounts-ee.com|Phishing.Database|Phishing
-u|accounts-f382048a.jkhjkjk.workers.dev/f382048a5c374d97bd0652cc7457c68a-f382048a5c374d97bd0652cc7457c68a-f382048a5c374d97bd0652cc7457c68a-f382048a5c374d97bd0652cc7457c68a-f382048a5c374d97bd0652cc7457c68a-f382048a5c374d97bd0652cc7457c68a-f382048a5c374d97bd0652cc7457c68a-f382048a5c374d97bd0652cc7457c68a-f382048a5c374d97bd0652cc7457c68a-f382048a5c374d97bd0652cc7457c68a-f382048a5c374d97bd0652cc7457c68a-f382048a5c374d97bd0652cc7457c68a-f382048a5c374d97bd0652cc7457c68a-f382048a5c374d97bd0652cc7457c68a-f382048a5c374d97bd0652cc7457c68a-f382048a5c374d97bd0652cc7457c68a-f382048a5c374d97bd0652cc7457c68a-f382048a5c374d97bd0652cc7457c68a-f382048a5c374d97bd0652cc7457c68a-f382048a5c374d97bd0652cc7457c68a-f382048a5c374d97bd0652cc7457c68a-f382048a5c374d97bd0652cc7457c68a-f382048a5c374d97bd0652cc7457c68a-f382048a5c374d97bd0652cc7457c68a-f382048a5c374d97bd0652cc7457c68a-f382048a5c374d97bd0652cc7457c68a-f382048a5c374d97bd0652cc7457c68a-f382048a5c374d97bd0652cc7457c68a-f382048a5c374d97bd0652cc7457c68a-f382048a5c374d97bd0652cc7457c68a-f382048a5c374d97bd0652cc7457c68a-f382048a5c374d97bd0652cc7457c68a-f382048a5c374d97bd0652cc7457c68a-f382048a5c374d97bd0652cc7457c68a-f382048a5c374d97bd0652cc7457c68a-f382048a5c374d97bd0652cc7457c68a-f382048a5c37?sid=56su18yvimeenlhbqo0e1jsqrtehhuak&rid=7aniesleiukq9lcfzw9vaa1gmkguceew|OpenPhish|Phishing
 u|accounts-gmall.cf|Phishing.Database|Phishing
 u|accounts-go0gle-mail.tolga.me|Phishing.Database|Phishing
 u|accounts-google-com.5v.pl|Phishing.Database|Phishing
@@ -44106,7 +44115,6 @@ u|adblegal.apnaghar.online|Phishing.Database|Phishing
 u|adblock-812.ml|Phishing.Database|Phishing
 u|adblocksoftware.com|Phishing.Database|Phishing
 u|adbmedwaste.club|Phishing.Database|Phishing
-u|adbodocxonpdffilleessdmbnoiunvsewaonvsazxm.pages.dev/iindex|OpenPhish|Phishing
 u|adboosterscopyright.vercel.app|Phishing.Database|Phishing
 u|adboostersquantumlabs.vercel.app|Phishing.Database|Phishing
 u|adbopgmzfsfqklmq-dot-millinium.ey.r.appspot.com|Phishing.Database|Phishing
@@ -52808,7 +52816,6 @@ u|aktivasi-dnax.kempinski.my.id|Phishing.Database|Phishing
 u|aktivasi-dompett-digitall.co-zx.my.id|Phishing.Database|Phishing
 u|aktivasi-donacicil-id.pages.dev|Phishing.Database|Phishing
 u|aktivasi-fisik-kartu.program-update.com|Phishing.Database|Phishing
-u|aktivasi-fiturz-danaxid.moq2.web.id|OpenPhish|Phishing
 u|aktivasi-giveaway-16juta.danaapp.cfd|Phishing.Database|Phishing
 u|aktivasi-hadiah-dana-kaget.program-update.com|Phishing.Database|Phishing
 u|aktivasi-hadiah-giveaway-10jt.apk-cs.biz.id|Phishing.Database|Phishing
@@ -52987,6 +52994,7 @@ u|akvatekolcum.com|Phishing.Database|Phishing
 u|akvbpivxkbhueuuf-dot-millinium.ey.r.appspot.com|Phishing.Database|Phishing
 u|akvfccpmfyseqoof-dot-millinium.ey.r.appspot.com|Phishing.Database|Phishing
 u|akvfvkldjkfncxto-dot-millinium.ey.r.appspot.com|Phishing.Database|Phishing
+u|akvifnabel-0ft64us8122gwh3-8eunmk4696k03-0x47l03zag9s86.pages.dev|OpenPhish|Phishing
 u|akvmwctvlscjtfwlxfvqpmqpkr-dot-gl2021off.uk.r.appspot.com|Phishing.Database|Phishing
 u|akvn.gamma.getshop.cz|Phishing.Database|Phishing
 u|akvnjhl8rp95ybzsmwbxn.wusps.xyz|Phishing.Database|Phishing
@@ -60508,7 +60516,6 @@ u|amazondmc.co|Phishing.Database|Phishing
 u|amazondoer.com|Phishing.Database|Phishing
 u|amazondredirect.com|Phishing.Database|Phishing
 u|amazone-clone-by-bek.netlify.app|Phishing.Database|Phishing
-u|amazone-clone-by-lalit.netlify.app|OpenPhish|Phishing
 u|amazone-clone-with-next-js.vercel.app|Phishing.Database|Phishing
 u|amazone-login.ddns.net|Phishing.Database|Phishing
 u|amazone.jp.fxwyiah.cn|Phishing.Database|Phishing
@@ -61468,7 +61475,6 @@ u|ameglobal.store|Phishing.Database|Phishing
 u|amegloballfc.com|Phishing.Database|Phishing
 u|amegowegsgzhegwer.xyz|Phishing.Database|Phishing
 u|amegowetgewtghwgiiopuero.online|Phishing.Database|Phishing
-u|ameha-amazon-clone.netlify.app|OpenPhish|Phishing
 u|amehuns.cc|Phishing.Database|Phishing
 u|ameiacamanameia.com|Phishing.Database|Phishing
 u|ameiessanovidadeamemaisconsumidor.online|Phishing.Database|Phishing
@@ -61846,12 +61852,8 @@ u|americamega.com|Phishing.Database|Phishing
 u|americamega.net|Phishing.Database|Phishing
 u|american-assist.org|Phishing.Database|Phishing
 u|american-blue.com|Phishing.Database|Phishing
-u|american-cacon.vercel.app|OpenPhish|Phishing
-u|american-cacon.vercel.app/verify.html|OpenPhish|Phishing
 u|american-in-france.com|Phishing.Database|Phishing
 u|american-landmark.com|Phishing.Database|Phishing
-u|american-luxury.vercel.app|OpenPhish|Phishing
-u|american-luxury.vercel.app/verify.html|OpenPhish|Phishing
 u|american-manage-local-ads-id1054873.vercel.app|Phishing.Database|Phishing
 u|american-united-state-services.github.io|Phishing.Database|Phishing
 u|american-usuarios.com.ar|Phishing.Database|Phishing
@@ -78564,6 +78566,7 @@ u|artfox.us|Phishing.Database|Phishing
 u|artfulcakes.ca|Phishing.Database|Phishing
 u|artgalleryapollo.com|Phishing.Database|Phishing
 u|artgallerycolle.com|Phishing.Database|Phishing
+u|artgj-0sc-dc5c-cxoha-30-09-2026-hh.pages.dev|OpenPhish|Phishing
 u|artglidermail.com|Phishing.Database|Phishing
 u|artgolubeffsh.com|Phishing.Database|Phishing
 u|artgrafia.ro|Phishing.Database|Phishing
@@ -78827,6 +78830,7 @@ u|aru8mcese.53244ds.xyz|Phishing.Database|Phishing
 u|aruba-2020.jdevcloud.com|Phishing.Database|Phishing
 u|aruba-area.ath.cx|Phishing.Database|Phishing
 u|aruba-assistenza-accesso-sparkbuss880332.codeanyapp.com|Phishing.Database|Phishing
+u|aruba-assistenza.bar|OpenPhish|Phishing
 u|aruba-cloud-italy.tumblr.com|Phishing.Database|Phishing
 u|aruba-covid19.u720493s8q.ha004.t.justns.ru|Phishing.Database|Phishing
 u|aruba-di.blogspot.com|Phishing.Database|Phishing
@@ -80448,6 +80452,7 @@ u|asliyapi.com|Phishing.Database|Phishing
 u|asliyesorgu.org|Phishing.Database|Phishing
 u|aslke.nard.ca|Phishing.Database|Phishing
 u|aslkmncbrutyrhddjfk.weebly.com|Phishing.Database|Phishing
+u|asllgemeinen99.site/success-login/neues26a2sui55ss/aos566a2cd5a477w85a63c22a45.php?id-connect?q=df&ehome&j-oin-us.x=2cfd17e44a0bd1bb6141f653959c4b482cfd17e44a0bd1bb6141f653959c4b48|OpenPhish|Phishing
 u|aslmatbaa.com|Phishing.Database|Phishing
 u|aslmentors.com|Phishing.Database|Phishing
 u|asloafg.org|Phishing.Database|Phishing
@@ -92689,7 +92694,7 @@ u|audkwxmfjh.cfolks.pl|Phishing.Database|Phishing
 u|audley.cn|Phishing.Database|Phishing
 u|audleyjeffery.github.io|Phishing.Database|Phishing
 u|audnseng.com|Phishing.Database|Phishing
-u|audoryx-s4-biz-casevo-15183972.pages.dev/appeals/submit-appeal-form/returnappeals/submit-appeal-form/return|OpenPhish|Phishing
+u|audoryx-s4-biz-casevo-15183972.pages.dev/appeals/submit-appeal-form/returnappeals/appeals/submit-appeal-form/return|OpenPhish|Phishing
 u|audovoicemail.netlify.app|Phishing.Database|Phishing
 u|audraygaillard.com|Phishing.Database|Phishing
 u|audreuxxk.com|Phishing.Database|Phishing
@@ -95389,7 +95394,6 @@ u|auth.pageid.sumarry-cloud.appleid.apple.com.intel-id921.com|Phishing.Database|
 u|auth.partnersdriverslive.com|Phishing.Database|Phishing
 u|auth.profile.manage.humansofcrypto.xyz|Phishing.Database|Phishing
 u|auth.properties|Phishing.Database|Phishing
-u|auth.properties/e.dpc-cniulvolkg?/microsoftonline/mailbox/upgrade&amp|OpenPhish|Phishing
 u|auth.pwqkropwqkr.shop|Phishing.Database|Phishing
 u|auth.registrationmanagement.onlineaccounts.outbound.web.runbox.net|Phishing.Database|Phishing
 u|auth.release-id.workers.dev|Phishing.Database|Phishing
@@ -97510,6 +97514,7 @@ u|availablelogics.ga|Phishing.Database|Phishing
 u|availablesecuritypolicy.info|Phishing.Database|Phishing
 u|availablesolutionsonline.info|Phishing.Database|Phishing
 u|availableupgrade1enhancedsupp6470.ml|Phishing.Database|Phishing
+u|availablevoicenote.weebly.com|OpenPhish|Phishing
 u|availzipcode-verifytrups.crabdance.com|Phishing.Database|Phishing
 u|avakin.net.ru|Phishing.Database|Phishing
 u|aval.com.do|Phishing.Database|Phishing
@@ -98569,6 +98574,7 @@ u|ax2xerxm9j9zi9xxq7vdyohnw.richardl.xyz|Phishing.Database|Phishing
 u|ax6do-xqaaa-aaaad-qdjsq-cai.raw.ic0.app|Phishing.Database|Phishing
 u|ax7in9.shop|Phishing.Database|Phishing
 u|ax8in0.shop|Phishing.Database|Phishing
+u|ax96t-l9p-5bsz-xl4lu-01122026-aa.pages.dev|OpenPhish|Phishing
 u|ax9in5.shop|Phishing.Database|Phishing
 u|ax9twq.firebaseapp.com|Phishing.Database|Phishing
 u|ax9twq.web.app|Phishing.Database|Phishing
@@ -98783,6 +98789,7 @@ u|axnfox.com|Phishing.Database|Phishing
 u|axnkdmkfml.5q5e5o.cn|Phishing.Database|Phishing
 u|axnzf4nohqyiybe7ck8a.wearedhaka.com|Phishing.Database|Phishing
 u|axo.wdp.mybluehost.me|Phishing.Database|Phishing
+u|axodus-docs-wallet.pages.dev|OpenPhish|Phishing
 u|axoenzn.co.ip.riyavjj.cn|Phishing.Database|Phishing
 u|axofmksctwokqqhz-dot-millinium.ey.r.appspot.com|Phishing.Database|Phishing
 u|axolr6lfq.top|Phishing.Database|Phishing
@@ -99793,7 +99800,6 @@ u|azvrecovz.000webhostapp.com|Phishing.Database|Phishing
 u|azvrosz.000webhostapp.com|Phishing.Database|Phishing
 u|azvsz.000webhostapp.com|Phishing.Database|Phishing
 u|azvzxsz.000webhostapp.com|Phishing.Database|Phishing
-u|azw-h29w.vercel.app|OpenPhish|Phishing
 u|azwdg0aiacu3.web.app|Phishing.Database|Phishing
 u|azwebt.xyz|Phishing.Database|Phishing
 u|azweosz.duckdns.org|Phishing.Database|Phishing
@@ -114575,6 +114581,7 @@ u|berliner-sparkasse.weebly.com|Phishing.Database|Phishing
 u|berlinshaju.github.io|Phishing.Database|Phishing
 u|berlinsprkaas-apps.com|Phishing.Database|Phishing
 u|bermicattorneys.co.tz|Phishing.Database|Phishing
+u|bermora-nqx-lentora-p6t7hc82.pages.dev|OpenPhish|Phishing
 u|bermudadreieckwien.at|Phishing.Database|Phishing
 u|bernadette2.000webhostapp.com|Phishing.Database|Phishing
 u|bernadyland.tk|Phishing.Database|Phishing
@@ -118921,7 +118928,6 @@ u|bjqryhdecmwawnjtmocrwdymwn-dot-gleowayel400503.uc.r.appspot.com|Phishing.Datab
 u|bjquanrui.ru|Phishing.Database|Phishing
 u|bjrb3yixlajzrbjj.qwo231sdx.club|Phishing.Database|Phishing
 u|bjrsj.site|Phishing.Database|Phishing
-u|bjsc2-2qy-bu5x-5e7vw-22-11-2026-aa.pages.dev|OpenPhish|Phishing
 u|bjshah07.github.io|Phishing.Database|Phishing
 u|bjshengquan.com|Phishing.Database|Phishing
 u|bjshengxuan.com|Phishing.Database|Phishing
@@ -120673,7 +120679,6 @@ u|blue-badge--appeal.vercel.app|Phishing.Database|Phishing
 u|blue-badge-for-free.vercel.app|Phishing.Database|Phishing
 u|blue-badge-free-get-now.vercel.app|Phishing.Database|Phishing
 u|blue-badge-free-request-here.vercel.app|Phishing.Database|Phishing
-u|blue-badge-operations.vercel.app|OpenPhish|Phishing
 u|blue-badge-request-free-for-here.glitch.me|Phishing.Database|Phishing
 u|blue-badge-service-ten0.vercel.app|Phishing.Database|Phishing
 u|blue-badges-service.glitch.me|Phishing.Database|Phishing
@@ -124356,7 +124361,6 @@ u|bowmanchiro.com|Phishing.Database|Phishing
 u|bowmanmarketing.com|Phishing.Database|Phishing
 u|bowmorewealth.com|Phishing.Database|Phishing
 u|bowpioneers.org|Phishing.Database|Phishing
-u|bowriver-tender.com|OpenPhish|Phishing
 u|bowrt.tk|Phishing.Database|Phishing
 u|bowsandbroads.com|Phishing.Database|Phishing
 u|bowshoxqayubuzgd-dot-millinium.ey.r.appspot.com|Phishing.Database|Phishing
@@ -125781,6 +125785,7 @@ u|brequiddaleuri-9950.vercel.app|Phishing.Database|Phishing
 u|bresebe-tredene.monster|Phishing.Database|Phishing
 u|breslaw.pl|Phishing.Database|Phishing
 u|brestaling.space|Phishing.Database|Phishing
+u|brestix-biz-grumvane-plaskor.pages.dev|OpenPhish|Phishing
 u|bretagneviager.net|Phishing.Database|Phishing
 u|bretch-aduconcho-case756.pages.dev|Phishing.Database|Phishing
 u|bretch-metamax-case8677.pages.dev|Phishing.Database|Phishing
@@ -126126,6 +126131,7 @@ u|brief-shadow-yard.glitch.me|Phishing.Database|Phishing
 u|brief-shelled-bone.glitch.me|Phishing.Database|Phishing
 u|brief-spotted-brian.glitch.me|Phishing.Database|Phishing
 u|brief-uganda-curved.on-fleek.app|Phishing.Database|Phishing
+u|brieffarmbook.upfling.site|OpenPhish|Phishing
 u|briefing-individual-construct.vercel.app|Phishing.Database|Phishing
 u|briefpolitestartups.idrael.repl.co|Phishing.Database|Phishing
 u|briefsduct.com|Phishing.Database|Phishing
@@ -126925,6 +126931,7 @@ u|brt-it.store|Phishing.Database|Phishing
 u|brt-oyy-italy.top|Phishing.Database|Phishing
 u|brt-pacco.20-19-37-230.cprapid.com|Phishing.Database|Phishing
 u|brt-spedizioni.com|Phishing.Database|Phishing
+u|brt-spedizioni.info|OpenPhish|Phishing
 u|brtcvzikrz.duckdns.org|Phishing.Database|Phishing
 u|brtewqa.duckdns.org|Phishing.Database|Phishing
 u|brthexzt.com|Phishing.Database|Phishing
@@ -130067,6 +130074,8 @@ u|burnt-lively-grasshopper.glitch.me|Phishing.Database|Phishing
 u|burnt-pinnate-pan.glitch.me|Phishing.Database|Phishing
 u|burnt-salt-father.glitch.me|Phishing.Database|Phishing
 u|burpwideeyed.org|Phishing.Database|Phishing
+u|burqano-mpt-zefmuri-h6d8ka53.pages.dev|OpenPhish|Phishing
+u|burquri-mpt-fazveno-p7d3ka85.pages.dev|OpenPhish|Phishing
 u|bursabvmclk.net|Phishing.Database|Phishing
 u|bursad.vercel.app|Phishing.Database|Phishing
 u|bursadenetimosgb.com|Phishing.Database|Phishing
@@ -130128,8 +130137,6 @@ u|bushub.com.ua|Phishing.Database|Phishing
 u|busilness-tiktokmalls.azureedge.net|Phishing.Database|Phishing
 u|busilnesstiktokmall.com|Phishing.Database|Phishing
 u|businees-suppot-facobooek.cfd|Phishing.Database|Phishing
-u|businei-accon-797442.vercel.app|OpenPhish|Phishing
-u|businei-accon-797442.vercel.app/verify.html|OpenPhish|Phishing
 u|busines-appeal-page127856912.firebaseapp.com|Phishing.Database|Phishing
 u|busines-appealeation-54980e.surge.sh|Phishing.Database|Phishing
 u|busines-central-pl-1yf4.vercel.app|Phishing.Database|Phishing
@@ -131719,7 +131726,6 @@ u|bznnxrjnjb.duckdns.org|Phishing.Database|Phishing
 u|bznobobsvv.duckdns.org|Phishing.Database|Phishing
 u|bznwephwayqstghc-dot-millinium.ey.r.appspot.com|Phishing.Database|Phishing
 u|bznzimicllel.com|Phishing.Database|Phishing
-u|bzobr-2isy-tol-gnsjme-nd28m.pages.dev|OpenPhish|Phishing
 u|bzohmfnjvqykc.work|Phishing.Database|Phishing
 u|bzqdaohtwsmtbxsp-dot-millinium.ey.r.appspot.com|Phishing.Database|Phishing
 u|bzreards.top|Phishing.Database|Phishing
@@ -134874,6 +134880,8 @@ u|cash4cribsnow.com|Phishing.Database|Phishing
 u|cash4homesale.com|Phishing.Database|Phishing
 u|cashapp-center-review-48797.000webhostapp.com|Phishing.Database|Phishing
 u|cashapp-help-app.pages.dev|Phishing.Database|Phishing
+u|cashapp-secures.io|OpenPhish|Phishing
+u|cashapp-secures.io/login|OpenPhish|Phishing
 u|cashapp-vrfyinfrmation.duckdns.org|Phishing.Database|Phishing
 u|cashapp.unknowntransaction.104-248-123-198.cprapid.com|Phishing.Database|Phishing
 u|cashapp527.blogspot.com|Phishing.Database|Phishing
@@ -135828,6 +135836,8 @@ u|cd2d3858-261c-402d-b0d6-5f1238b88b6f-dom.pages.dev|Phishing.Database|Phishing
 u|cd31516.tmweb.ru|Phishing.Database|Phishing
 u|cd31728.tw1.ru|Phishing.Database|Phishing
 u|cd32650.tw1.ru|Phishing.Database|Phishing
+u|cd3rt-12.loralyntapia544303gw0x6g5s.workers.dev|OpenPhish|Phishing
+u|cd3rt-8.loralyntapia544303gw0x6g5s.workers.dev|OpenPhish|Phishing
 u|cd45699.tw1.ru|Phishing.Database|Phishing
 u|cd48be0c.ieybfs7j447b.org.cn|Phishing.Database|Phishing
 u|cd497768-wordpress-vxbts.tw1.ru|Phishing.Database|Phishing
@@ -136777,6 +136787,7 @@ u|cesacursos.com.br|Phishing.Database|Phishing
 u|cesaer45.com|Phishing.Database|Phishing
 u|cesar-views.cesar200.hol.es|Phishing.Database|Phishing
 u|cesarfont.com|Phishing.Database|Phishing
+u|cesarleonard546464-ops.github.io/newlans|OpenPhish|Phishing
 u|cesarpallo.vercel.app|Phishing.Database|Phishing
 u|cesarsautoglass.net|Phishing.Database|Phishing
 u|cesarurbanotaylor.com|Phishing.Database|Phishing
@@ -137623,7 +137634,6 @@ u|chan-69kr7vk7d-mastachu3000-gmailcom.vercel.app|Phishing.Database|Phishing
 u|chan-psi.vercel.app|Phishing.Database|Phishing
 u|chan5789.odns.fr|Phishing.Database|Phishing
 u|chanawlaw.com|Phishing.Database|Phishing
-u|chanbomaydi-63746.vercel.app|OpenPhish|Phishing
 u|chance-a-checkmark.vercel.app|Phishing.Database|Phishing
 u|chance-blue-badge.vercel.app|Phishing.Database|Phishing
 u|chance-can-get-blue-mark.vercel.app|Phishing.Database|Phishing
@@ -140265,7 +140275,6 @@ u|cigarmarket.com.do|Phishing.Database|Phishing
 u|cigaui.c505.net|Phishing.Database|Phishing
 u|ciggkswnsjb.wcnv20.cn|Phishing.Database|Phishing
 u|cighdmnahkocnhdhwhzwskiyvg-dot-gloff849483.uk.r.appspot.com|Phishing.Database|Phishing
-u|cigzb-15x-oa6f-con7l-28-09-2026-hh.pages.dev|OpenPhish|Phishing
 u|cihal.fr|Phishing.Database|Phishing
 u|cihalu.azurewebsites.net|Phishing.Database|Phishing
 u|cihan-bank-for-islamic-investment-and-finance-iraq.glitch.me|Phishing.Database|Phishing
@@ -140702,6 +140711,7 @@ u|civntz.com|Phishing.Database|Phishing
 u|civso0qas.appspot.com|Phishing.Database|Phishing
 u|ciwaijoges.mrslove.com|Phishing.Database|Phishing
 u|ciwcvqsxlojumxxx-dot-millinium.ey.r.appspot.com|Phishing.Database|Phishing
+u|ciwmc-7cy-3h94-xqgmo-12-10-2026-hh.pages.dev|OpenPhish|Phishing
 u|ciwpswgjbyesdxvi-dot-millinium.ey.r.appspot.com|Phishing.Database|Phishing
 u|cixilangqin.com|Phishing.Database|Phishing
 u|cixonbaseprologin.gitbook.io|Phishing.Database|Phishing
@@ -140825,6 +140835,7 @@ u|cjwknrjiijedcwslryqqguslno-dot-gle39404049.rj.r.appspot.com|Phishing.Database|
 u|cjwmebnuwiuavjav-dot-millinium.ey.r.appspot.com|Phishing.Database|Phishing
 u|cjwtwhucyoobuvawtyvrnoerec-dot-gleowayel400503.uc.r.appspot.com|Phishing.Database|Phishing
 u|cjxtjsrueryygihboezncoxpze-dot-gloff849483.uk.r.appspot.com|Phishing.Database|Phishing
+u|cjyhpndctee.com|OpenPhish|Phishing
 u|cjyml.com|Phishing.Database|Phishing
 u|cjyqyxnssq.duckdns.org|Phishing.Database|Phishing
 u|cjzjpqgoapsnccfj-dot-millinium.ey.r.appspot.com|Phishing.Database|Phishing
@@ -142399,7 +142410,6 @@ u|client2.mailmailmail.net|Phishing.Database|Phishing
 u|client42.3f0e8b6592fb68.workers.dev|Phishing.Database|Phishing
 u|client97523716.vercel.app|Phishing.Database|Phishing
 u|clientaccount.xyz|Phishing.Database|Phishing
-u|clientaffairs.net/concluded.php?k=0e0c99a7307ac7eeb786fdf81ffc6f6ece79ae0d|OpenPhish|Phishing
 u|clientagr.temp.swtest.ru|Phishing.Database|Phishing
 u|clientassist-coinbase.com|Phishing.Database|Phishing
 u|clientboursoramas.com|Phishing.Database|Phishing
@@ -145284,10 +145294,12 @@ u|coinbase.incomag.cl|Phishing.Database|Phishing
 u|coinbase.klantenhelpdesk.app|Phishing.Database|Phishing
 u|coinbase.nccaed.org|Phishing.Database|Phishing
 u|coinbase.net.ph|Phishing.Database|Phishing
+u|coinbase.portfolio-statement.help|OpenPhish|Phishing
 u|coinbase.revalwallets.com|Phishing.Database|Phishing
 u|coinbase.spot|Phishing.Database|Phishing
 u|coinbase.support|Phishing.Database|Phishing
 u|coinbase.ticket-82801.com|Phishing.Database|Phishing
+u|coinbase.userfinancial-report.help|OpenPhish|Phishing
 u|coinbase.web369.srv23.dsbsrv.de|Phishing.Database|Phishing
 u|coinbase.zbqqz.me|Phishing.Database|Phishing
 u|coinbase002.xyz|Phishing.Database|Phishing
@@ -147210,8 +147222,6 @@ u|comcast-com.vercel.app|Phishing.Database|Phishing
 u|comcast-connect-member-supportbnvgnghm.webflow.io|Phishing.Database|Phishing
 u|comcast-developer.000webhostapp.com|Phishing.Database|Phishing
 u|comcast-login-xfinity.weebly.com|Phishing.Database|Phishing
-u|comcast-myxfinity-payments.165-154-235-118.cpanel.site|OpenPhish|Phishing
-u|comcast-myxfinity-payments.165-154-235-118.cpanel.site/appsbill/signin?verify=pagesprocess_29698|OpenPhish|Phishing
 u|comcast2020upgrade.weebly.com|Phishing.Database|Phishing
 u|comcast3dsf.webcindario.com|Phishing.Database|Phishing
 u|comcastaccount.netlify.app|Phishing.Database|Phishing
@@ -155384,7 +155394,6 @@ u|d1hmv.shop|Phishing.Database|Phishing
 u|d1laflmpyfgt8x.cloudfront.net|Phishing.Database|Phishing
 u|d1nslfkln2.8105.vatanproje.com|Phishing.Database|Phishing
 u|d1r3ct3d00-v3r1fys4f3.000webhostapp.com|Phishing.Database|Phishing
-u|d1s2kc8klybwn0.cloudfront.net/ctgdctopacg/index.html?phone%050-3097-5761|OpenPhish|Phishing
 u|d1si6ldb6gyd6v.cloudfront.net|Phishing.Database|Phishing
 u|d1upqxcgz3jdho.cloudfront.net|Phishing.Database|Phishing
 u|d1v044.shop|Phishing.Database|Phishing
@@ -155450,6 +155459,7 @@ u|d32dccef0c705b3e116cb49b1a045bc6-dot-gle9392420309493993.rj.r.appspot.com|Phis
 u|d32iot0aig5dmz.cloudfront.net|Phishing.Database|Phishing
 u|d33f0915863100639.temporary.link|Phishing.Database|Phishing
 u|d33mjx04.eu1.hubspotlinksstarter.com|Phishing.Database|Phishing
+u|d33wubrfki0l68.cloudfront.net/d2373ee8-3f6a-4fee-afb0-c0b38f5a2caf/velauth.html#tanet2@7f1b01caf015af338dc5a30608b4911edf32.net|OpenPhish|Phishing
 u|d34b0d30.dzlvk5.shop|Phishing.Database|Phishing
 u|d35d27q9a5vcyqd.q484.my.id|Phishing.Database|Phishing
 u|d35t1d5ez9smrn.cloudfront.net|Phishing.Database|Phishing
@@ -155485,7 +155495,6 @@ u|d3qi0cyy0hmbtq.cloudfront.net|Phishing.Database|Phishing
 u|d3qpx.top|Phishing.Database|Phishing
 u|d3tocr298.duckdns.org|Phishing.Database|Phishing
 u|d3vsurya.github.io|Phishing.Database|Phishing
-u|d3vt96ycti6xkb.cloudfront.net/ctgdctopacg/index.html?phone%050-3097-5761|OpenPhish|Phishing
 u|d4.san656.xyz|Phishing.Database|Phishing
 u|d4.san65k.xyz|Phishing.Database|Phishing
 u|d41843.24houcryptowatcher.com|Phishing.Database|Phishing
@@ -156867,6 +156876,8 @@ u|dapsdrive.pages.dev|Phishing.Database|Phishing
 u|dapsnetwork.net|Phishing.Database|Phishing
 u|dapurcovid19.com.websitebuilder.exabytesdemo.com|Phishing.Database|Phishing
 u|dapwebnode.com|Phishing.Database|Phishing
+u|daqfeli-mpt-vazqoro-p4d8ka91.pages.dev|OpenPhish|Phishing
+u|daqfuro-mpt-zelqani-r9x5me63.pages.dev|OpenPhish|Phishing
 u|daqlse6ijkvu4.pages.dev|Phishing.Database|Phishing
 u|dara.com.ua|Phishing.Database|Phishing
 u|dara3dccj.wixsite.com|Phishing.Database|Phishing
@@ -157717,10 +157728,13 @@ u|daviviendasiempreparatai.ingresoportal.repl.co|Phishing.Database|Phishing
 u|daviviienda.cf|Phishing.Database|Phishing
 u|davjviemdawps.info|Phishing.Database|Phishing
 u|davlienda.netlify.app|Phishing.Database|Phishing
+u|davlori-ravkumo-murkavi.pages.dev|OpenPhish|Phishing
 u|davteks.org|Phishing.Database|Phishing
 u|davtqsmynaeakski-dot-millinium.ey.r.appspot.com|Phishing.Database|Phishing
 u|davvalt.pro-linuxpl.com|Phishing.Database|Phishing
 u|davvvajuszodlefl-dot-millinium.ey.r.appspot.com|Phishing.Database|Phishing
+u|davzari-kavlumo-mervelo.pages.dev|OpenPhish|Phishing
+u|davzelo-vulkmero-mervzavi.pages.dev|OpenPhish|Phishing
 u|daw101.com|Phishing.Database|Phishing
 u|dawaty0mdablwq.webflow.io|Phishing.Database|Phishing
 u|dawehbcfyldzlbne-dot-millinium.ey.r.appspot.com|Phishing.Database|Phishing
@@ -157804,6 +157818,8 @@ u|dazed-motion.000webhostapp.com|Phishing.Database|Phishing
 u|dazgrzyvjaodcppj-dot-millinium.ey.r.appspot.com|Phishing.Database|Phishing
 u|dazilon.za.com|Phishing.Database|Phishing
 u|dazjaiuwbk.cfolks.pl|Phishing.Database|Phishing
+u|dazkelo-varkumo-melvori.pages.dev|OpenPhish|Phishing
+u|dazlavi-vemzelo-morkavi.pages.dev|OpenPhish|Phishing
 u|dazydotz.com|Phishing.Database|Phishing
 u|dazzlewheel.online|Phishing.Database|Phishing
 u|dazzling-agnesi-0258e7.netlify.app|Phishing.Database|Phishing
@@ -158112,6 +158128,7 @@ u|dc-a394dd65677c.regulators-coc.com|Phishing.Database|Phishing
 u|dc-e9fa3cc09739.hyperionanalytics.xyz|Phishing.Database|Phishing
 u|dc-ef338292ea90.d-tv.tv|Phishing.Database|Phishing
 u|dc-heater.com|Phishing.Database|Phishing
+u|dc-locksmithservice.com/ft/mark|OpenPhish|Phishing
 u|dc-postoffice.com|Phishing.Database|Phishing
 u|dc-scu01gtpp.clanweb.eu|Phishing.Database|Phishing
 u|dc.55uf.com|Phishing.Database|Phishing
@@ -158266,7 +158283,6 @@ u|dcu-work.cloudns.biz|Phishing.Database|Phishing
 u|dcu.scriptbank.ng|Phishing.Database|Phishing
 u|dcuhub2.co.vu|Phishing.Database|Phishing
 u|dcuk.zjc.shadamstoncollege.co.za|Phishing.Database|Phishing
-u|dcumnt-fes-88e7.spcpartsblr.workers.dev|OpenPhish|Phishing
 u|dcutest.com|Phishing.Database|Phishing
 u|dcv.pages.dev|Phishing.Database|Phishing
 u|dcv111fbgfds.blogspot.tw|Phishing.Database|Phishing
@@ -163898,9 +163914,8 @@ u|diepostswitzer.wpengine.com|Phishing.Database|Phishing
 u|diepostversand.cargo.site|Phishing.Database|Phishing
 u|dieptuanquan.github.io|Phishing.Database|Phishing
 u|dierdre45-capital-us.pages.dev|Phishing.Database|Phishing
-u|dierdre45-capital-us.pages.dev/help/contact/497969392914301|OpenPhish|Phishing
-u|dierdre45-capital-us.pages.dev/help/contact/552541605591387appeals/submit-appeal-form/returnappeals/submit-appeal-form/return|OpenPhish|Phishing
-u|dierdre45-capital-us.pages.dev/help/contact/884843843742936appeals/submit-appeal-form/returnappeals/submit-appeal-form/return|OpenPhish|Phishing
+u|dierdre45-capital-us.pages.dev/help/contact/335135594898393appeals/submit-appeal-formappeals/submit-appeal-form/return|OpenPhish|Phishing
+u|dierdre45-capital-us.pages.dev/help/contact/552541605591387appealsappeals/submit-appeal-form/return|OpenPhish|Phishing
 u|dierdre45-case-studies.pages.dev|Phishing.Database|Phishing
 u|dierefnbmad7837.ddns.net|Phishing.Database|Phishing
 u|dierezer.com|Phishing.Database|Phishing
@@ -166756,7 +166771,6 @@ u|docs-site-62781c.webflow.io|Phishing.Database|Phishing
 u|docs-solutions.com|Phishing.Database|Phishing
 u|docs-sound-6644.ww0gf02i.workers.dev|Phishing.Database|Phishing
 u|docs-sso-ledger-com-cdn.webflow.io|Phishing.Database|Phishing
-u|docs-sso-netcoins--cdn.gitbook.io|OpenPhish|Phishing
 u|docs-staking--trezor-en.webflow.io|Phishing.Database|Phishing
 u|docs-start-cdn-kucoin.webflow.io|Phishing.Database|Phishing
 u|docs-start-ledger-cdn.webflow.io|Phishing.Database|Phishing
@@ -166859,7 +166873,6 @@ u|docs.associateratings.com|Phishing.Database|Phishing
 u|docs.au.bezpiecznyserwerpocztyelektronicznej.pl|Phishing.Database|Phishing
 u|docs.booneservicse.com|Phishing.Database|Phishing
 u|docs.codethemes.co|Phishing.Database|Phishing
-u|docs.courrierar24.co|OpenPhish|Phishing
 u|docs.econeurqa.com|Phishing.Database|Phishing
 u|docs.edoctransfer.com|Phishing.Database|Phishing
 u|docs.envytheme.com|Phishing.Database|Phishing
@@ -168620,7 +168633,9 @@ u|dratspay.com|Phishing.Database|Phishing
 u|drav-meta-kelm-biz.pages.dev|Phishing.Database|Phishing
 u|dravesauto.com|Phishing.Database|Phishing
 u|dravik-sylen-krytok.pages.dev|Phishing.Database|Phishing
+u|dravoni-nqx-zentora-a7x8dk24.pages.dev|OpenPhish|Phishing
 u|dravornw.vercel.app|Phishing.Database|Phishing
+u|dravupem.top/l/fr-dpp|OpenPhish|Phishing
 u|draw-design.org|Phishing.Database|Phishing
 u|drawanz.com.br|Phishing.Database|Phishing
 u|drawbloodraven.jetos.com|Phishing.Database|Phishing
@@ -168641,6 +168656,7 @@ u|drawspins15.dynamic-dns.net|Phishing.Database|Phishing
 u|drawsxmetro16.com|Phishing.Database|Phishing
 u|draxe.doomdns.com|Phishing.Database|Phishing
 u|draxelion.vercel.app|Phishing.Database|Phishing
+u|draxolquanthium-1biz1-velmoraxentis-zelthavarium.pages.dev|OpenPhish|Phishing
 u|draxton.loginmlcroftonline365.aspolymer.com|Phishing.Database|Phishing
 u|draxtsuit.com|Phishing.Database|Phishing
 u|drayconstruction.com|Phishing.Database|Phishing
@@ -168654,6 +168670,7 @@ u|drbazvining.co.vu|Phishing.Database|Phishing
 u|drbear07.wixstudio.com|Phishing.Database|Phishing
 u|drbethwestie.com|Phishing.Database|Phishing
 u|drbgq.blogspot.am|Phishing.Database|Phishing
+u|drbill.cc/pth4fx?k=afef6261b4346e69|OpenPhish|Phishing
 u|drbobsimpson.com|Phishing.Database|Phishing
 u|drbox.life|Phishing.Database|Phishing
 u|drbraptcynm.edu.in|Phishing.Database|Phishing
@@ -170001,6 +170018,9 @@ u|duriutqghuexqosc-dot-millinium.ey.r.appspot.com|Phishing.Database|Phishing
 u|durkimumla.sellfy.store|Phishing.Database|Phishing
 u|durkjrmwwk.duckdns.org|Phishing.Database|Phishing
 u|durkwebs.tk|Phishing.Database|Phishing
+u|durkzavi-vulkelo-rumzari.pages.dev|OpenPhish|Phishing
+u|durmelo-vulkzumo-mervari.pages.dev|OpenPhish|Phishing
+u|durmero-vazkelo-mervuko.pages.dev|OpenPhish|Phishing
 u|durn.nexprosystems.com|Phishing.Database|Phishing
 u|durninmotors.comyyxb5b6mg81fofm5fa0a-yyxb5b6mg81fofm5fa0a.manxttrider.com|Phishing.Database|Phishing
 u|durnitboy.com|Phishing.Database|Phishing
@@ -171960,7 +171980,6 @@ u|eaxfamlfsamzliwt-dot-millinium.ey.r.appspot.com|Phishing.Database|Phishing
 u|eaxfomuv.gulfhirings.com|Phishing.Database|Phishing
 u|eaxtensinmettamsk.webflow.io|Phishing.Database|Phishing
 u|eaxvzw.utbrq.xyz|Phishing.Database|Phishing
-u|eaykc-s1t-s88z-1ins1-21-11-2026-aa.pages.dev|OpenPhish|Phishing
 u|eaylfxyynw.duckdns.org|Phishing.Database|Phishing
 u|eaymieavgd.duckdns.org|Phishing.Database|Phishing
 u|eaytlnn.gulfhirings.com|Phishing.Database|Phishing
@@ -172772,7 +172791,6 @@ u|ebuufrdwuhwztdfn-dot-millinium.ey.r.appspot.com|Phishing.Database|Phishing
 u|ebuyerz.com|Phishing.Database|Phishing
 u|ebuygems.com|Phishing.Database|Phishing
 u|ebuyv.blogspot.tw|Phishing.Database|Phishing
-u|ebw0n-tme-6cf1-asuhr-09-10-2026-aa.pages.dev|OpenPhish|Phishing
 u|ebwcv.blogspot.fi|Phishing.Database|Phishing
 u|ebwcv.blogspot.li|Phishing.Database|Phishing
 u|ebwcv.blogspot.lu|Phishing.Database|Phishing
@@ -174650,7 +174668,6 @@ u|eglise-reformee-de-pau.org|Phishing.Database|Phishing
 u|eglvnmlpboohcphcmmccsvstivieasjqexdn-dot-offglen.uk.r.appspot.com|Phishing.Database|Phishing
 u|eglzc.top|Phishing.Database|Phishing
 u|egmportal.com|Phishing.Database|Phishing
-u|egn-h29n.vercel.app|OpenPhish|Phishing
 u|egnate503.pages.dev|Phishing.Database|Phishing
 u|egnc.cu.edu.eg|Phishing.Database|Phishing
 u|egnefycxqzdof.np9q2f3.sbs|Phishing.Database|Phishing
@@ -180073,7 +180090,6 @@ u|eunbrwpghsxlbfmkslnxuaskdhmaqfscmqzq.cryptic-now-290917.ey.r.appspot.com|Phish
 u|eunchande.temp.swtest.ru|Phishing.Database|Phishing
 u|eunepal.com|Phishing.Database|Phishing
 u|eunicetjoa-viral.duckdns.org|Phishing.Database|Phishing
-u|euo1h-mwgg2-jf6m-vbx14-292l44.pages.dev|OpenPhish|Phishing
 u|euoexpko7fl31se6aquotwt5i6s9f.lspower.xyz|Phishing.Database|Phishing
 u|eupeptic-rest.000webhostapp.com|Phishing.Database|Phishing
 u|eupholllogusi.godaddysites.com|Phishing.Database|Phishing
@@ -180219,7 +180235,6 @@ u|euzbdz.tk|Phishing.Database|Phishing
 u|euzgfqg.com|Phishing.Database|Phishing
 u|euzh.akbargarmehie.ir|Phishing.Database|Phishing
 u|ev-dragder-christopher.pages.dev|Phishing.Database|Phishing
-u|ev-dragder-christopher.pages.dev/help/contact/676557914820697appeals/submit-appeal-form/appeals/appeals/submit-appeal-form/return|OpenPhish|Phishing
 u|ev12.me|Phishing.Database|Phishing
 u|ev2we-oiaaa-aaaad-qdcyq-cai.raw.ic0.app|Phishing.Database|Phishing
 u|ev5h5fdm.000webhostapp.com|Phishing.Database|Phishing
@@ -182747,7 +182762,6 @@ u|eygltrh.com|Phishing.Database|Phishing
 u|eyhhsieulh.duckdns.org|Phishing.Database|Phishing
 u|eyip.blogdns.net|Phishing.Database|Phishing
 u|eyitayo77.github.io|Phishing.Database|Phishing
-u|eyj-h29j.vercel.app|OpenPhish|Phishing
 u|eyjgmieqiue.wcnv20.cn|Phishing.Database|Phishing
 u|eyjppcw2imcbogrjcnsypnyw2f08r9ljova.organizar.arq.br|Phishing.Database|Phishing
 u|eyjtsoixrdlenmqilopzcycoyt-dot-gleowayel400503.uc.r.appspot.com|Phishing.Database|Phishing
@@ -182760,6 +182774,7 @@ u|eymjb.blogspot.is|Phishing.Database|Phishing
 u|eymjb.blogspot.md|Phishing.Database|Phishing
 u|eymjb.blogspot.sn|Phishing.Database|Phishing
 u|eymtjppyfmrnfyfmlfrirjotmz-dot-gleowayel400503.uc.r.appspot.com|Phishing.Database|Phishing
+u|eymws-ug4-64wq-1yspj-10-10-2026-aa.pages.dev|OpenPhish|Phishing
 u|eynet.biz|Phishing.Database|Phishing
 u|eynigbwuvk.duckdns.org|Phishing.Database|Phishing
 u|eynvina.com|Phishing.Database|Phishing
@@ -183936,7 +183951,6 @@ u|f1mats.com|Phishing.Database|Phishing
 u|f1multimarcas.net|Phishing.Database|Phishing
 u|f1nancier.com|Phishing.Database|Phishing
 u|f1oceb0ok.000webhostapp.com|Phishing.Database|Phishing
-u|f1oj-mut7gm-c7hao-4qwc5-8pex.pages.dev|OpenPhish|Phishing
 u|f1qh1oigyaxisgjr4lzq9lm8kjb88.lspower.xyz|Phishing.Database|Phishing
 u|f1txp.abooster-appspage.com|Phishing.Database|Phishing
 u|f1worldtour.com|Phishing.Database|Phishing
@@ -184037,6 +184051,7 @@ u|f45e77ffd418f199c941679f586a246e-dot-gle9392420309493993.rj.r.appspot.com|Phis
 u|f45f3be2.jzyzc.com.cn|Phishing.Database|Phishing
 u|f45f5826.satgrjtxcvdv.org.cn|Phishing.Database|Phishing
 u|f47.hkwordpress.com|Phishing.Database|Phishing
+u|f47sy-ikh-0ymt-789dg-12-10-2026-hh.pages.dev|OpenPhish|Phishing
 u|f48276.24houcryptowatcher.com|Phishing.Database|Phishing
 u|f48d6f3d.00agt8.shop|Phishing.Database|Phishing
 u|f490643.online-server.cloud|Phishing.Database|Phishing
@@ -185436,7 +185451,6 @@ u|facebook-login-clone-vert.vercel.app|Phishing.Database|Phishing
 u|facebook-login-clone.pages.dev|Phishing.Database|Phishing
 u|facebook-login-git-master-nourhan663.vercel.app|Phishing.Database|Phishing
 u|facebook-login-nine.vercel.app|Phishing.Database|Phishing
-u|facebook-login-page-clone-six.vercel.app|OpenPhish|Phishing
 u|facebook-login-page-eight.vercel.app|Phishing.Database|Phishing
 u|facebook-login-page-five-delta.vercel.app|Phishing.Database|Phishing
 u|facebook-login-page-five.vercel.app|Phishing.Database|Phishing
@@ -185876,7 +185890,6 @@ u|facebook-upload.pl|Phishing.Database|Phishing
 u|facebook-url61.cf|Phishing.Database|Phishing
 u|facebook-url61.ga|Phishing.Database|Phishing
 u|facebook-url61.tk|Phishing.Database|Phishing
-u|facebook-us.blogspot.com|OpenPhish|Phishing
 u|facebook-utilityuaujder6a.sennuk.com|Phishing.Database|Phishing
 u|facebook-utilityxtjcp9vya.sennuk.com|Phishing.Database|Phishing
 u|facebook-v1myx.pagemaker.link|Phishing.Database|Phishing
@@ -186960,7 +186973,6 @@ u|facebooklogin.ygto.com|Phishing.Database|Phishing
 u|facebooklogin12732771.github.io|Phishing.Database|Phishing
 u|facebooklogin15555.blogspot.com|Phishing.Database|Phishing
 u|facebooklogin159.webcindario.com|Phishing.Database|Phishing
-u|facebooklogin19.blogspot.com|OpenPhish|Phishing
 u|facebooklogin21.squirly.info|Phishing.Database|Phishing
 u|facebooklogina.blogspot.com|Phishing.Database|Phishing
 u|facebooklogina.blogspot.ug|Phishing.Database|Phishing
@@ -192644,9 +192656,9 @@ u|feltproskale.top|Phishing.Database|Phishing
 u|feltsncrafts.com.au|Phishing.Database|Phishing
 u|feltuc.click|Phishing.Database|Phishing
 u|feluxnduku.temp.swtest.ru|Phishing.Database|Phishing
-u|felvazi-mpt-qarzelo-r9x3me87.pages.dev|OpenPhish|Phishing
 u|felvik-dorner-biz-hyvox-sylren.pages.dev|Phishing.Database|Phishing
 u|felvlnxtoelcjpxv-dot-millinium.ey.r.appspot.com|Phishing.Database|Phishing
+u|felvuro-mpt-zanqelo-p4d8ka92.pages.dev|OpenPhish|Phishing
 u|felyiii.000webhostapp.com|Phishing.Database|Phishing
 u|fem4rnd.com|Phishing.Database|Phishing
 u|femal3bk.com|Phishing.Database|Phishing
@@ -193171,7 +193183,6 @@ u|ff-whatsap2021.duckdns.org|Phishing.Database|Phishing
 u|ff.b.oliolala.top|Phishing.Database|Phishing
 u|ff.garana.menber.vn|Phishing.Database|Phishing
 u|ff.garena.com|Phishing.Database|Phishing
-u|ff.garena.skin|OpenPhish|Phishing
 u|ff.garenav.vn|Phishing.Database|Phishing
 u|ff.gratis-serius.duckdns.org|Phishing.Database|Phishing
 u|ff.grimcord.top|Phishing.Database|Phishing
@@ -193458,7 +193469,6 @@ u|ffraym.tk|Phishing.Database|Phishing
 u|ffrayr.tk|Phishing.Database|Phishing
 u|ffrayt.tk|Phishing.Database|Phishing
 u|ffrayv.tk|Phishing.Database|Phishing
-u|ffrecharge.starriftgm.com|OpenPhish|Phishing
 u|ffreejoins.my03.com|Phishing.Database|Phishing
 u|ffreward6372022.blogspot.hr|Phishing.Database|Phishing
 u|ffreward6372022.blogspot.no|Phishing.Database|Phishing
@@ -194866,8 +194876,6 @@ u|financeuper.com|Phishing.Database|Phishing
 u|financeyourdegree.top|Phishing.Database|Phishing
 u|financial-funds.com|Phishing.Database|Phishing
 u|financialalertsystem.com|Phishing.Database|Phishing
-u|financialalertsystem.com/landing/form/58185d34-0eb2-4685-ac6b-2d85eb320a0c|OpenPhish|Phishing
-u|financialalertsystem.com/landing/form/6430ea0e-9be5-4d58-a362-9dd54270aaf5|OpenPhish|Phishing
 u|financialautomation.top|Phishing.Database|Phishing
 u|financialcorporativo.com|Phishing.Database|Phishing
 u|financialdept1.com|Phishing.Database|Phishing
@@ -195378,7 +195386,6 @@ u|firestorm-interactive.net|Phishing.Database|Phishing
 u|firestormmartialarts.com.au|Phishing.Database|Phishing
 u|fireswing.com|Phishing.Database|Phishing
 u|firetillis.com|Phishing.Database|Phishing
-u|firetop.chronogm.com|OpenPhish|Phishing
 u|firetruckgrill.com|Phishing.Database|Phishing
 u|firewal.pages.dev|Phishing.Database|Phishing
 u|firewall-uber.vercel.app|Phishing.Database|Phishing
@@ -201968,6 +201975,7 @@ u|g4wesfd222.blogspot.tw|Phishing.Database|Phishing
 u|g4wge.blogspot.hr|Phishing.Database|Phishing
 u|g4workplace.com|Phishing.Database|Phishing
 u|g4ycjleadm.9710.kidshield.gen.tr|Phishing.Database|Phishing
+u|g5008-zme-ddpt-kt9wh-29-10-2026-aa.pages.dev|OpenPhish|Phishing
 u|g514gl.n0c.world|Phishing.Database|Phishing
 u|g551000.cc|Phishing.Database|Phishing
 u|g551000.com|Phishing.Database|Phishing
@@ -203633,7 +203641,6 @@ u|gateway-beam.com|Phishing.Database|Phishing
 u|gateway-cyon-manager-areid884987822.clientiduser2345224.com|Phishing.Database|Phishing
 u|gateway-graphics.com|Phishing.Database|Phishing
 u|gateway-local-manage-main1639428705.vercel.app|Phishing.Database|Phishing
-u|gateway-walrus.lighthouse.storage/ipfs/bafkreihd3w5umnyzznssx5scwbekiaxtn23qv5cjfisfxa3lil77dwvx5m|OpenPhish|Phishing
 u|gateway-xxdazbvqvqyzgkvu.sepa-00980-force-drop.oa.r.appspot.com|Phishing.Database|Phishing
 u|gateway.btfs.io|Phishing.Database|Phishing
 u|gateway.caq.com.au|Phishing.Database|Phishing
@@ -209125,6 +209132,7 @@ u|goblogb42769.blogspot.lt|Phishing.Database|Phishing
 u|goblogb43264.blogspot.co.id|Phishing.Database|Phishing
 u|goblogb43264.blogspot.com|Phishing.Database|Phishing
 u|goblrdsddwsh.jimdofree.com|Phishing.Database|Phishing
+u|gobmxeduca.gt.tc|OpenPhish|Phishing
 u|gobpo.com.br|Phishing.Database|Phishing
 u|gobtrdf.gudtsre7.repl.co|Phishing.Database|Phishing
 u|gobukrnxxyqadmvt-dot-millinium.ey.r.appspot.com|Phishing.Database|Phishing
@@ -209362,6 +209370,7 @@ u|golden-elastic-pyrite.glitch.me|Phishing.Database|Phishing
 u|golden-invincible-snowplow.glitch.me|Phishing.Database|Phishing
 u|golden-nugget-onlu-bab9f8.ingress-baronn.ewp.live|Phishing.Database|Phishing
 u|golden-parfun-bb7992.ingress-daribow.ewp.live|Phishing.Database|Phishing
+u|golden-pavlova-8d9a7b.netlify.app|OpenPhish|Phishing
 u|golden-pointer-281517.nw.r.appspot.com|Phishing.Database|Phishing
 u|golden-tanuki-daad57.netlify.app|Phishing.Database|Phishing
 u|golden-touch.dk|Phishing.Database|Phishing
@@ -210817,7 +210826,6 @@ u|gpszntvzvuefwurz-dot-millinium.ey.r.appspot.com|Phishing.Database|Phishing
 u|gpt-netflix-67d49.firebaseapp.com|Phishing.Database|Phishing
 u|gpt.4net.eu.org|Phishing.Database|Phishing
 u|gptchamarajnagar.000webhostapp.com|Phishing.Database|Phishing
-u|gptctrlb.blue-software.pl/m22/require.html|OpenPhish|Phishing
 u|gpticketshop.com|Phishing.Database|Phishing
 u|gptsevilla.es|Phishing.Database|Phishing
 u|gpu.hov.mybluehost.me|Phishing.Database|Phishing
@@ -217646,6 +217654,7 @@ u|gw.hpsafety.com.au|Phishing.Database|Phishing
 u|gw.ipfs-lens.dev|Phishing.Database|Phishing
 u|gw.kathypope.id.au|Phishing.Database|Phishing
 u|gw.sspl.com.au|Phishing.Database|Phishing
+u|gw2.new-tenant573489534.sbs|OpenPhish|Phishing
 u|gw2sfx.dailyapnanews.com|Phishing.Database|Phishing
 u|gw640.com|Phishing.Database|Phishing
 u|gwa-bkp.otzo.com|Phishing.Database|Phishing
@@ -218074,6 +218083,7 @@ u|h29t.xyz|Phishing.Database|Phishing
 u|h2aok.bravusmentores.com|Phishing.Database|Phishing
 u|h2b8kn9.duckdns.org|Phishing.Database|Phishing
 u|h2go2.com|Phishing.Database|Phishing
+u|h2hn0-pn9-tp5v-t4nqc-12-10-2026-hh.pages.dev|OpenPhish|Phishing
 u|h2hx.vip.e.kasacloud.net|Phishing.Database|Phishing
 u|h2hxrc.qwo231sdx.club|Phishing.Database|Phishing
 u|h2l21w1gl1b66.xyz|Phishing.Database|Phishing
@@ -220377,7 +220387,6 @@ u|hbjs.areu.ir|Phishing.Database|Phishing
 u|hbkiiaps.xq65gm.cn|Phishing.Database|Phishing
 u|hbkjn.roloco8457.workers.dev|Phishing.Database|Phishing
 u|hbkodhowzj.duckdns.org|Phishing.Database|Phishing
-u|hbkpt80gpx-xldzw28qvj-8e7f0b-xlq91k.pages.dev|OpenPhish|Phishing
 u|hbkwe.cfd|Phishing.Database|Phishing
 u|hbl.pklus.cn|Phishing.Database|Phishing
 u|hbl.rewardpk.sbs|Phishing.Database|Phishing
@@ -220447,7 +220456,6 @@ u|hc0yu5v0q43ey.xyz|Phishing.Database|Phishing
 u|hc25t.codesandbox.io|Phishing.Database|Phishing
 u|hc49yeo4n9f32l0q.qwo231sdx.club|Phishing.Database|Phishing
 u|hc8hnq.g27vq.hopeministriesint.org|Phishing.Database|Phishing
-u|hca-h29a.vercel.app|OpenPhish|Phishing
 u|hcadllnymfqgngsu-dot-millinium.ey.r.appspot.com|Phishing.Database|Phishing
 u|hcaiqtwitter3617.harleydavidsonautoshop.com|Phishing.Database|Phishing
 u|hcapnvzrqluvlnzykkzzrgfntj-dot-gleowayel400503.uc.r.appspot.com|Phishing.Database|Phishing
@@ -220575,6 +220583,7 @@ u|hdcebky.heartchakracheckup.com|Phishing.Database|Phishing
 u|hdcipusat.com|Phishing.Database|Phishing
 u|hdcj.areu.ir|Phishing.Database|Phishing
 u|hdconline.com.au|Phishing.Database|Phishing
+u|hddb9-z2e-u5ch-wg1sa-01122026-aa.pages.dev|OpenPhish|Phishing
 u|hddfxvefdga.top|Phishing.Database|Phishing
 u|hddhduhdududhdjd.xyz|Phishing.Database|Phishing
 u|hddihddhdhhd.xyz|Phishing.Database|Phishing
@@ -220698,6 +220707,7 @@ u|he-lp-desk.my-free.website|Phishing.Database|Phishing
 u|he-wsapp.com|Phishing.Database|Phishing
 u|he.h4aqm.ourgreatcalling.com|Phishing.Database|Phishing
 u|he.qingdaouniversity.cn|Phishing.Database|Phishing
+u|he0nj-3v3-nf51-va5nm-12-10-2026-hh.pages.dev|OpenPhish|Phishing
 u|he110ca11he1lpn0wwb112.pages.dev|Phishing.Database|Phishing
 u|he1ff8zppe.web.app|Phishing.Database|Phishing
 u|he2.t5m393na.workers.dev|Phishing.Database|Phishing
@@ -224537,7 +224547,6 @@ u|hhomee-trezor-suite.gitbook.io|Phishing.Database|Phishing
 u|hhomelogginbt.weebly.com|Phishing.Database|Phishing
 u|hhomesler.com.tr|Phishing.Database|Phishing
 u|hhothofmznsb.top|Phishing.Database|Phishing
-u|hhp-h29p.vercel.app|OpenPhish|Phishing
 u|hhq1km0doe.firebaseapp.com|Phishing.Database|Phishing
 u|hhqedglknhbjaumghzvkbtlrbu-dot-glex9394293032.oa.r.appspot.com|Phishing.Database|Phishing
 u|hhqpe.club|Phishing.Database|Phishing
@@ -225558,6 +225567,7 @@ u|hkaedlphraufwvef-dot-millinium.ey.r.appspot.com|Phishing.Database|Phishing
 u|hkals.org|Phishing.Database|Phishing
 u|hkamlmmipfwciokssmsihthgpc-dot-gleowayel400503.uc.r.appspot.com|Phishing.Database|Phishing
 u|hkb-eric-qt132.pages.dev|Phishing.Database|Phishing
+u|hkb8o-kkx-hn1m-h7nti-10-10-2026-aa.pages.dev|OpenPhish|Phishing
 u|hkbmlbldcz.duckdns.org|Phishing.Database|Phishing
 u|hkbnhvionj.duckdns.org|Phishing.Database|Phishing
 u|hkbtieaftvxpmdir-dot-millinium.ey.r.appspot.com|Phishing.Database|Phishing
@@ -225702,6 +225712,7 @@ u|hlkguivsghqzgagg-dot-millinium.ey.r.appspot.com|Phishing.Database|Phishing
 u|hlkiyyhqirotsuqe-dot-millinium.ey.r.appspot.com|Phishing.Database|Phishing
 u|hlkngkmnmcvrbozi-dot-millinium.ey.r.appspot.com|Phishing.Database|Phishing
 u|hlkttv.fayteks.com|Phishing.Database|Phishing
+u|hll47-w2x-wgti-dzpy6-01122026-aa.pages.dev|OpenPhish|Phishing
 u|hllcoglobal.com|Phishing.Database|Phishing
 u|hllkiy.org|Phishing.Database|Phishing
 u|hllzygebaqjqkrlh-dot-millinium.ey.r.appspot.com|Phishing.Database|Phishing
@@ -225834,6 +225845,7 @@ u|hmkzwccghprzsbcv-dot-millinium.ey.r.appspot.com|Phishing.Database|Phishing
 u|hml0223t.beget.tech|Phishing.Database|Phishing
 u|hmlgw.com|Phishing.Database|Phishing
 u|hmlysli.weeblysite.com|Phishing.Database|Phishing
+u|hmm1y-ttj-2gf0-d7s6o-11-10-2026-hh.pages.dev|OpenPhish|Phishing
 u|hmmwd.pages.dev|Phishing.Database|Phishing
 u|hmmyvyklnkzbkokz-dot-millinium.ey.r.appspot.com|Phishing.Database|Phishing
 u|hmn.mui.ac.ir|Phishing.Database|Phishing
@@ -231353,6 +231365,7 @@ u|i4pqncktl6wtvcgrakjhelfpen.53244ds.xyz|Phishing.Database|Phishing
 u|i4pt5.asia|Phishing.Database|Phishing
 u|i4ry3c.cn|Phishing.Database|Phishing
 u|i4s4a4z3.hostrycdn.com|Phishing.Database|Phishing
+u|i4shn-mgr-muby-mrdnc-01122026-aa.pages.dev|OpenPhish|Phishing
 u|i4smowg59kj0uzvbys19ik5u7rwy.pamanespools.mx|Phishing.Database|Phishing
 u|i4toolsjjxl.top|Phishing.Database|Phishing
 u|i4toolsjjxs.top|Phishing.Database|Phishing
@@ -231656,8 +231669,6 @@ u|ibadurrehmanllc.com|Phishing.Database|Phishing
 u|ibagmtcom.ipower.com|Phishing.Database|Phishing
 u|ibakery.tungwahcsd.org|Phishing.Database|Phishing
 u|iball3on3.com|Phishing.Database|Phishing
-u|iban-bu-q3fq.vercel.app|OpenPhish|Phishing
-u|iban-bu-q3fq.vercel.app/verify.html|OpenPhish|Phishing
 u|ibancopacifiod.webcindario.com|Phishing.Database|Phishing
 u|ibank-ngb.com|Phishing.Database|Phishing
 u|ibank-ubs.com|Phishing.Database|Phishing
@@ -232762,8 +232773,9 @@ u|id2.avitjaya1.workers.dev|Phishing.Database|Phishing
 u|id2.free-account.us.kg|Phishing.Database|Phishing
 u|id2.taoomatoa.workers.dev|Phishing.Database|Phishing
 u|id2.xbenihime.us.kg|Phishing.Database|Phishing
-u|id2282.business-support-partner.com|OpenPhish|Phishing
-u|id2287.business-support-partner.com|OpenPhish|Phishing
+u|id2295.business-support-partner.com|OpenPhish|Phishing
+u|id2313.business-support-partner.com|OpenPhish|Phishing
+u|id2316.business-support-partner.com|OpenPhish|Phishing
 u|id3.avitjaya1.workers.dev|Phishing.Database|Phishing
 u|id34908.fb-msg.com|Phishing.Database|Phishing
 u|id35ofvbp47dbe.w7da-51a7.clrsfhn.ga|Phishing.Database|Phishing
@@ -233343,7 +233355,6 @@ u|idverif-facebook20.tk|Phishing.Database|Phishing
 u|idverify-halifax.com|Phishing.Database|Phishing
 u|idverify.globalautodoor.com|Phishing.Database|Phishing
 u|idvip-store.sbs|Phishing.Database|Phishing
-u|idvyu.github.io/login-instgram/nawaf/instgram.html|OpenPhish|Phishing
 u|idw51r8od.ddns.net|Phishing.Database|Phishing
 u|idwebmail1jfr-busnesswebmail-ffr-address-manag-mentnelhmlpa.yolasite.com|Phishing.Database|Phishing
 u|idwindffwyeyjplkdxpsrpymgbprrrxtwdvi-dot-glegen303939423233.ue.r.appspot.com|Phishing.Database|Phishing
@@ -234598,7 +234609,6 @@ u|image-pict.firebaseapp.com|Phishing.Database|Phishing
 u|image-pjliuda7hm.btlyngby.dk|Phishing.Database|Phishing
 u|image-qjgx6bwyz.btlyngby.dk|Phishing.Database|Phishing
 u|image-sfmmxwpz.btlyngby.dk|Phishing.Database|Phishing
-u|image-upscaling.net/%7cpid:13716|OpenPhish|Phishing
 u|image-yqgksynu.btlyngby.dk|Phishing.Database|Phishing
 u|image0928.com.tw|Phishing.Database|Phishing
 u|imagebuildingandcarpentry.com.au|Phishing.Database|Phishing
@@ -235393,6 +235403,7 @@ u|imtcoken.im|Phishing.Database|Phishing
 u|imtcoken.net|Phishing.Database|Phishing
 u|imtcreditjourney.com|Phishing.Database|Phishing
 u|imteken.me|Phishing.Database|Phishing
+u|imtekn.im|OpenPhish|Phishing
 u|imtekon.one|Phishing.Database|Phishing
 u|imten.app|Phishing.Database|Phishing
 u|imteoken.im|Phishing.Database|Phishing
@@ -236627,6 +236638,7 @@ u|inertrrnaxti.uy|Phishing.Database|Phishing
 u|inesjaonline.com|Phishing.Database|Phishing
 u|inestagram.live|Phishing.Database|Phishing
 u|ineteck.com|Phishing.Database|Phishing
+u|inetkilbarahf.wpengine.com/fr/ch/chpassali-bots/chpassali-bots/chfinal/chfinale|OpenPhish|Phishing
 u|inetsolv.info|Phishing.Database|Phishing
 u|inevakrjqtrcxpus-dot-millinium.ey.r.appspot.com|Phishing.Database|Phishing
 u|inexpedient-taxes.000webhostapp.com|Phishing.Database|Phishing
@@ -238849,7 +238861,6 @@ u|instagram-clone-ruddy-sigma.vercel.app|Phishing.Database|Phishing
 u|instagram-clone-rugr.vercel.app|Phishing.Database|Phishing
 u|instagram-clone-sabitalizade.vercel.app|Phishing.Database|Phishing
 u|instagram-clone-sigma-ecru.vercel.app|Phishing.Database|Phishing
-u|instagram-clone-simple.vercel.app|OpenPhish|Phishing
 u|instagram-clone-six-tau.vercel.app|Phishing.Database|Phishing
 u|instagram-clone-tan-iota.vercel.app|Phishing.Database|Phishing
 u|instagram-clone-tau-seven.vercel.app|Phishing.Database|Phishing
@@ -239586,6 +239597,7 @@ u|instagramlogin1256.blogspot.com.co|Phishing.Database|Phishing
 u|instagramlogin1256.blogspot.is|Phishing.Database|Phishing
 u|instagramlogin212.blogspot.co.id|Phishing.Database|Phishing
 u|instagramlogin212.blogspot.gr|Phishing.Database|Phishing
+u|instagramlogin77.blogspot.com|OpenPhish|Phishing
 u|instagramloginenter.blogspot.am|Phishing.Database|Phishing
 u|instagramlogininemailpassward.blogspot.com|Phishing.Database|Phishing
 u|instagramloginofficialpagcom1.blogspot.lt|Phishing.Database|Phishing
@@ -240786,6 +240798,7 @@ u|internetsecurity.bravusmentores.com|Phishing.Database|Phishing
 u|internetsubev2-acikdeniz-com.tk|Phishing.Database|Phishing
 u|internetusaaer.wixstudio.com|Phishing.Database|Phishing
 u|internetyellowpages.buzz|Phishing.Database|Phishing
+u|interni-it.cz/?rid=yoh8suq|OpenPhish|Phishing
 u|interniitm.co.in|Phishing.Database|Phishing
 u|internitico.buzz|Phishing.Database|Phishing
 u|interno.xpert.com.br|Phishing.Database|Phishing
@@ -243542,6 +243555,7 @@ u|itemsrbxtt.xyz|Phishing.Database|Phishing
 u|itemsreward.com|Phishing.Database|Phishing
 u|itemss.otzo.com|Phishing.Database|Phishing
 u|itemstecnologia.com|Phishing.Database|Phishing
+u|itemstransferbnvnxbvxz-w6di.ipfs.4everland.app/filez.html/#oretsys@cd525578d2fb6dc8ce177d8ee7bbcaecdb03.org|OpenPhish|Phishing
 u|itemtt.chkparceltt.top|Phishing.Database|Phishing
 u|itemultimate.in|Phishing.Database|Phishing
 u|itemxcollects19.com|Phishing.Database|Phishing
@@ -244507,7 +244521,6 @@ u|iznyngwjzn.duckdns.org|Phishing.Database|Phishing
 u|izolda.info|Phishing.Database|Phishing
 u|izonemartworldwide.com|Phishing.Database|Phishing
 u|izpoemporium.com|Phishing.Database|Phishing
-u|izq-h29q.vercel.app|OpenPhish|Phishing
 u|izsjxpycivsxpbdh-dot-millinium.ey.r.appspot.com|Phishing.Database|Phishing
 u|izteh.com|Phishing.Database|Phishing
 u|izumi.com.bd|Phishing.Database|Phishing
@@ -245898,7 +245911,6 @@ u|jazzyautoimaging.com|Phishing.Database|Phishing
 u|jazzymaid.com|Phishing.Database|Phishing
 u|jb.onbolapp.com|Phishing.Database|Phishing
 u|jb3avfdd.weebly.com|Phishing.Database|Phishing
-u|jb41a-4wc-6cl2-jzsy6-28-09-2026-hh.pages.dev|OpenPhish|Phishing
 u|jb6o05vlbllohaqua1r03rvzf1.53244ds.xyz|Phishing.Database|Phishing
 u|jb7y8.kgexs0cns26145.workers.dev|Phishing.Database|Phishing
 u|jbach.standardseoservices.com|Phishing.Database|Phishing
@@ -246092,6 +246104,7 @@ u|jcsservices.in|Phishing.Database|Phishing
 u|jcswsts.ilppease.top|Phishing.Database|Phishing
 u|jct1d.ztskhtrseryfhvn.xyz|Phishing.Database|Phishing
 u|jctdv-aaaaa-aaaad-qdqzq-cai.raw.ic0.app|Phishing.Database|Phishing
+u|jctlk-rjp-fwe5-afpjb-11-10-2026-hh.pages.dev|OpenPhish|Phishing
 u|jctv.ugv.ir|Phishing.Database|Phishing
 u|jctyxk.dermals.org|Phishing.Database|Phishing
 u|jcujchujhvjhcfgxcgmnbvhgcbyhvjhmbjmhn.devanddiva.com|Phishing.Database|Phishing
@@ -251041,7 +251054,6 @@ u|josearmandoverissimo.github.io|Phishing.Database|Phishing
 u|josearruda.github.io|Phishing.Database|Phishing
 u|josebarrosneto.com.br|Phishing.Database|Phishing
 u|josecedrim.github.io|Phishing.Database|Phishing
-u|josecountertops.ca/d/iqvgio0o7p2fwvezluq4bt65|OpenPhish|Phishing
 u|josecpafacebook.goldlatinstar.xyz|Phishing.Database|Phishing
 u|josedantes.com|Phishing.Database|Phishing
 u|josefina-fairy-a7e457.netlify.app|Phishing.Database|Phishing
@@ -253176,6 +253188,7 @@ u|jyoti798.github.io|Phishing.Database|Phishing
 u|jyotir-1924.github.io|Phishing.Database|Phishing
 u|jyotirmoy120.github.io|Phishing.Database|Phishing
 u|jyotishvani.co.in|Phishing.Database|Phishing
+u|jypmx.eventzones.de|OpenPhish|Phishing
 u|jyppxwpzzyhvifek-dot-millinium.ey.r.appspot.com|Phishing.Database|Phishing
 u|jypzpmrzatyymclu-dot-millinium.ey.r.appspot.com|Phishing.Database|Phishing
 u|jyqdzujwspkyctdqqcdzrnfxtm-dot-gl9393jan.uk.r.appspot.com|Phishing.Database|Phishing
@@ -253324,6 +253337,7 @@ u|k.vechemical.com|Phishing.Database|Phishing
 u|k.vizitori.com|Phishing.Database|Phishing
 u|k01.fun|Phishing.Database|Phishing
 u|k03r9b.com|Phishing.Database|Phishing
+u|k0718-ady-avxf-l3gbe-11-10-2026-hh.pages.dev|OpenPhish|Phishing
 u|k07190.com|Phishing.Database|Phishing
 u|k07b.xyz|Phishing.Database|Phishing
 u|k09g.xyz|Phishing.Database|Phishing
@@ -253365,7 +253379,6 @@ u|k2rr3qoxpc32fi5qsdgnjs65r4-adwhj77lcyoafdy-sites-google-com.translate.goog|Phi
 u|k3-58966-com.preview-domain.com|Phishing.Database|Phishing
 u|k31orto.ru|Phishing.Database|Phishing
 u|k32112.infura-ipfs.io|Phishing.Database|Phishing
-u|k32b0-y89-g7cs-2f1u7-21-11-2026-aa.pages.dev|OpenPhish|Phishing
 u|k34zrikkhywjg0y.qwo231sdx.club|Phishing.Database|Phishing
 u|k36588.cc|Phishing.Database|Phishing
 u|k36588.net|Phishing.Database|Phishing
@@ -253395,6 +253408,7 @@ u|k3xa-casefb624945.vercel.app|Phishing.Database|Phishing
 u|k3yw0rd.co.vu|Phishing.Database|Phishing
 u|k3zl7.shop|Phishing.Database|Phishing
 u|k4-7894232-com.preview-domain.com|Phishing.Database|Phishing
+u|k40y.new-tenant573489534.sbs|OpenPhish|Phishing
 u|k4488hxh.beget.tech|Phishing.Database|Phishing
 u|k46pfi.schaefer-overview.com|Phishing.Database|Phishing
 u|k4913c.gdkc9q.cn|Phishing.Database|Phishing
@@ -254408,12 +254422,14 @@ u|kaviss.tk|Phishing.Database|Phishing
 u|kavitha459.github.io|Phishing.Database|Phishing
 u|kavithasree24.github.io|Phishing.Database|Phishing
 u|kaviyamadeshvaran.github.io|Phishing.Database|Phishing
+u|kavlori-vemzelo-murkari.pages.dev|OpenPhish|Phishing
 u|kavooshmega.com|Phishing.Database|Phishing
 u|kavoshma.ir|Phishing.Database|Phishing
 u|kavqf.svivi.art|Phishing.Database|Phishing
 u|kavrecampus.edu.np|Phishing.Database|Phishing
 u|kavuthinziokacpak.co.ke|Phishing.Database|Phishing
 u|kavyam172.github.io|Phishing.Database|Phishing
+u|kavzari-rumvako-dazmero.pages.dev|OpenPhish|Phishing
 u|kavzxrrvnkafbpar-dot-millinium.ey.r.appspot.com|Phishing.Database|Phishing
 u|kawaimono.vn|Phishing.Database|Phishing
 u|kawalkiran.com|Phishing.Database|Phishing
@@ -254492,6 +254508,8 @@ u|kaznrnyeyk.duckdns.org|Phishing.Database|Phishing
 u|kazoku-izakaya.de|Phishing.Database|Phishing
 u|kazps.com|Phishing.Database|Phishing
 u|kazumi-everyu.com|Phishing.Database|Phishing
+u|kazvori-rulmero-dazkumo.pages.dev|OpenPhish|Phishing
+u|kazvuko-rulmero-lavzumo.pages.dev|OpenPhish|Phishing
 u|kb-at.com|Phishing.Database|Phishing
 u|kb-cz.buffaloestates.com|Phishing.Database|Phishing
 u|kb.glsnsw.com.au|Phishing.Database|Phishing
@@ -254989,6 +255007,7 @@ u|kellyshow-nature.com|Phishing.Database|Phishing
 u|kellytadlang.buzz|Phishing.Database|Phishing
 u|kellything.shop|Phishing.Database|Phishing
 u|kellzi.com|Phishing.Database|Phishing
+u|kelmero-zermuko-vazkumo.pages.dev|OpenPhish|Phishing
 u|kelnin08.github.io|Phishing.Database|Phishing
 u|kelonstops.info|Phishing.Database|Phishing
 u|kelor.b2bconnessionidigitali.co|Phishing.Database|Phishing
@@ -255893,11 +255912,6 @@ u|kidul88.com|Phishing.Database|Phishing
 u|kidung.mboke.icu|Phishing.Database|Phishing
 u|kidynymfsb.1093.agacanoglu.com|Phishing.Database|Phishing
 u|kidzoracle.in|Phishing.Database|Phishing
-u|kie3ei-13.lulitagood544305gw10tr7g.workers.dev|OpenPhish|Phishing
-u|kie3ei-19.lulitagood544305gw10tr7g.workers.dev/facebook.com-1024553743?hl=ro|OpenPhish|Phishing
-u|kie3ei-5.lulitagood544305gw10tr7g.workers.dev|OpenPhish|Phishing
-u|kie3ei-7.lulitagood544305gw10tr7g.workers.dev|OpenPhish|Phishing
-u|kie3ei-7.lulitagood544305gw10tr7g.workers.dev/facebook.com-1024553743|OpenPhish|Phishing
 u|kieathpreok.bar|Phishing.Database|Phishing
 u|kiecrakpooke.tk|Phishing.Database|Phishing
 u|kiehlturkey.com|Phishing.Database|Phishing
@@ -258111,6 +258125,7 @@ u|korifiedx.web.app|Phishing.Database|Phishing
 u|korinaxen.icu|Phishing.Database|Phishing
 u|korishop.xyz|Phishing.Database|Phishing
 u|korm-market.ru|Phishing.Database|Phishing
+u|kormuko-mavzari-lazvori.pages.dev|OpenPhish|Phishing
 u|kornelissteffens.com|Phishing.Database|Phishing
 u|kornherr.com|Phishing.Database|Phishing
 u|kornienk0.imgix.net|Phishing.Database|Phishing
@@ -259343,9 +259358,6 @@ u|ktnhelpdesk.co.nf|Phishing.Database|Phishing
 u|ktoor.vccdigitalmedia.ca|Phishing.Database|Phishing
 u|ktotpd.biz|Phishing.Database|Phishing
 u|ktovdmgbjyvvkxugyxffxswpnoxyoewwlzqo-dot-gl494903049.wl.r.appspot.com|Phishing.Database|Phishing
-u|ktp3ze-2.innapreston544306gwtjh64s.workers.dev/facebook.com-1024553743?hl=en|OpenPhish|Phishing
-u|ktp3ze-5.innapreston544306gwtjh64s.workers.dev|OpenPhish|Phishing
-u|ktp3ze-5.innapreston544306gwtjh64s.workers.dev/facebook.com-1024553743?hl=en|OpenPhish|Phishing
 u|ktpkfbwjmt.duckdns.org|Phishing.Database|Phishing
 u|ktplcgmzvwbitgnnbavdduhlcu-dot-gle39404049.rj.r.appspot.com|Phishing.Database|Phishing
 u|ktpn.kalisz.pl|Phishing.Database|Phishing
@@ -261929,6 +261941,7 @@ u|lake-adjoining-eggnog.glitch.me|Phishing.Database|Phishing
 u|lake-district-breaks.com|Phishing.Database|Phishing
 u|lake-omega.vercel.app|Phishing.Database|Phishing
 u|lakecityhandicrafts.com|Phishing.Database|Phishing
+u|lakecityrmc.com/house/castio.html|OpenPhish|Phishing
 u|lakecountrycapital.com|Phishing.Database|Phishing
 u|lakedgemotors.com.au|Phishing.Database|Phishing
 u|lakeforestpediatricdentistry.com|Phishing.Database|Phishing
@@ -262752,6 +262765,7 @@ u|lavozdeloscentauros.com|Phishing.Database|Phishing
 u|lavozdelquequen.com.ar|Phishing.Database|Phishing
 u|lavozdepucon.cl|Phishing.Database|Phishing
 u|lavyh8.github.io|Phishing.Database|Phishing
+u|lavzelo-rulzari-davmuko.pages.dev|OpenPhish|Phishing
 u|law-aspekt.ru|Phishing.Database|Phishing
 u|law-firm.uk|Phishing.Database|Phishing
 u|law.cleancarenh.com.br|Phishing.Database|Phishing
@@ -262951,11 +262965,14 @@ u|lazer-studio.veramorozova.com|Phishing.Database|Phishing
 u|lazfeccq.gdkc9q.cn|Phishing.Database|Phishing
 u|lazimeno.github.io|Phishing.Database|Phishing
 u|lazismuwonogiri.org|Phishing.Database|Phishing
+u|lazkelo-varkzari-zulmavi.pages.dev|OpenPhish|Phishing
+u|lazmero-zumkavi-vemzelo.pages.dev|OpenPhish|Phishing
 u|lazmwxa.xyz|Phishing.Database|Phishing
 u|lazonsuppore.com|Phishing.Database|Phishing
 u|lazooerlivwallet.gitbook.io|Phishing.Database|Phishing
 u|lazordmedia.com|Phishing.Database|Phishing
 u|lazosope-app.tk|Phishing.Database|Phishing
+u|lazvori-davmuko-vulkori.pages.dev|OpenPhish|Phishing
 u|lazybum.net|Phishing.Database|Phishing
 u|lazybutcool.com|Phishing.Database|Phishing
 u|lazylizardjumby.com|Phishing.Database|Phishing
@@ -263050,7 +263067,6 @@ u|lbl.uvxa300.vip|Phishing.Database|Phishing
 u|lbl.wstn950.vip|Phishing.Database|Phishing
 u|lbl.xfor965.vip|Phishing.Database|Phishing
 u|lbl.znp339523f.vip|Phishing.Database|Phishing
-u|lbl01-8hb-warq-hyvnk-28-09-2026-hh.pages.dev|OpenPhish|Phishing
 u|lblbcsz0picmntvjf.lspower.xyz|Phishing.Database|Phishing
 u|lblbuanetscahs-pe.com|Phishing.Database|Phishing
 u|lblprcldgflppguc-dot-millinium.ey.r.appspot.com|Phishing.Database|Phishing
@@ -263442,7 +263458,6 @@ u|ld7c8w4lz.fat-fly.com|Phishing.Database|Phishing
 u|ld8sd.it.gg|Phishing.Database|Phishing
 u|lda-tripoli.com|Phishing.Database|Phishing
 u|ldaget-ld.pictte.com|Phishing.Database|Phishing
-u|ldapple-help.live/isignesp.php|OpenPhish|Phishing
 u|ldbdesign.com.usrfiles.com|Phishing.Database|Phishing
 u|ldbiutsbpughxweorudeccutvr-dot-gleow23456788988878.ts.r.appspot.com|Phishing.Database|Phishing
 u|ldbwgnnhkeipotmscntfvaxdul-dot-gleowayel400503.uc.r.appspot.com|Phishing.Database|Phishing
@@ -267424,6 +267439,7 @@ u|linksgotoeres.net|Phishing.Database|Phishing
 u|linkshort.click|Phishing.Database|Phishing
 u|linksmt.duckdns.org|Phishing.Database|Phishing
 u|linkss.hopto.org|Phishing.Database|Phishing
+u|linkstamps.com|OpenPhish|Phishing
 u|linksthai.com|Phishing.Database|Phishing
 u|linkstudios.uy|Phishing.Database|Phishing
 u|linksverified.uk|Phishing.Database|Phishing
@@ -267517,7 +267533,6 @@ u|linuxusersguide.com|Phishing.Database|Phishing
 u|linvo-yzex.vercel.app|Phishing.Database|Phishing
 u|linxx-webxxxx-ld.vxwbxsite.my|Phishing.Database|Phishing
 u|linyi.pilot45.com|Phishing.Database|Phishing
-u|linyilanhua.com|OpenPhish|Phishing
 u|linyunii.gfhjkl.xyz|Phishing.Database|Phishing
 u|linzochki.kz|Phishing.Database|Phishing
 u|lio4.pages.dev|Phishing.Database|Phishing
@@ -269853,7 +269868,6 @@ u|lo.d.de.87-120-8-142.cprapid.com|Phishing.Database|Phishing
 u|lo.marcukesh.top|Phishing.Database|Phishing
 u|lo0aow-c191.temp-onlineserv.workers.dev|Phishing.Database|Phishing
 u|lo25120ng.pages.net.br|Phishing.Database|Phishing
-u|lo3406.craftum.io|OpenPhish|Phishing
 u|lo90a34asd321aq2ws1.aircleanpc.com|Phishing.Database|Phishing
 u|lo9pg7.webwave.dev|Phishing.Database|Phishing
 u|lo9yhgtr.pages.dev|Phishing.Database|Phishing
@@ -270548,7 +270562,6 @@ u|login-f8a17fd5-ionos-co-uk.jcmemoryscan.com|Phishing.Database|Phishing
 u|login-f8netflix.serveftp.com|Phishing.Database|Phishing
 u|login-facebook-customer-security-support-ticket-number-19544.regnumresource.com|Phishing.Database|Phishing
 u|login-facebook-customer-security-support-ticket-number-3464.toptrendbusiness.org|Phishing.Database|Phishing
-u|login-facebook-facebook.blogspot.com|OpenPhish|Phishing
 u|login-facebook-fad55.web.app|Phishing.Database|Phishing
 u|login-facebook-pc.glitch.me|Phishing.Database|Phishing
 u|login-facebook-ten.vercel.app|Phishing.Database|Phishing
@@ -271571,7 +271584,6 @@ u|loginidvocalorange.weebly.com|Phishing.Database|Phishing
 u|loginimetamask-io.gitbook.io|Phishing.Database|Phishing
 u|logininfo.in|Phishing.Database|Phishing
 u|logininroom-1.chrangel1004.workers.dev|Phishing.Database|Phishing
-u|logininstagram.blogspot.com|OpenPhish|Phishing
 u|logininstagram.herokuapp.com|Phishing.Database|Phishing
 u|logininstagram02704.altervista.org|Phishing.Database|Phishing
 u|logininstagramollow.blogspot.com|Phishing.Database|Phishing
@@ -271871,7 +271883,6 @@ u|loginsecurity-365online.com|Phishing.Database|Phishing
 u|loginsecurity.tonohost.com|Phishing.Database|Phishing
 u|loginservice.app|Phishing.Database|Phishing
 u|loginservice.cloud|Phishing.Database|Phishing
-u|loginservice.cloud/e.56dn5k8twsy8ow?/g/personal/cruz_hilll_bruen-hodkiewicz-and-ondricka_com/etvmue2hplppgskr0rfhg0sbk3kf43gwtcne26u0vw301g?e=rf2mfd|OpenPhish|Phishing
 u|loginservicessec.hostfree.pw|Phishing.Database|Phishing
 u|loginservicewebmailservauthentique.moonfruit.com|Phishing.Database|Phishing
 u|loginsforcusto.wpenginepowered.com|Phishing.Database|Phishing
@@ -273292,7 +273303,6 @@ u|lqbotoledn.duckdns.org|Phishing.Database|Phishing
 u|lqbznhfmbc.duckdns.org|Phishing.Database|Phishing
 u|lqcumeoeimgxswochqxpfovwtc-dot-gl9393jan.uk.r.appspot.com|Phishing.Database|Phishing
 u|lqczvrkilhidgjwk-dot-millinium.ey.r.appspot.com|Phishing.Database|Phishing
-u|lqd9y-paa-omfm-ffwc6-22-11-2026-aa.pages.dev|OpenPhish|Phishing
 u|lqdomu.tanglescanner.com|Phishing.Database|Phishing
 u|lqdzwtabxw.duckdns.org|Phishing.Database|Phishing
 u|lqepotz.cf|Phishing.Database|Phishing
@@ -274397,7 +274407,9 @@ u|luz952.github.io|Phishing.Database|Phishing
 u|luzcontempo.com|Phishing.Database|Phishing
 u|luzcontroldeplagas.com|Phishing.Database|Phishing
 u|luziumobiliaria.com|Phishing.Database|Phishing
+u|luzkumo-kormari-davzelo.pages.dev|OpenPhish|Phishing
 u|luzmoor.co.nz|Phishing.Database|Phishing
+u|luzvako-dazkumo-varkmari.pages.dev|OpenPhish|Phishing
 u|lv-alton-peralta.pages.dev|Phishing.Database|Phishing
 u|lv-holdings.org|Phishing.Database|Phishing
 u|lv-jeffries-stuart.pages.dev|Phishing.Database|Phishing
@@ -274408,6 +274420,7 @@ u|lv1jl050.vip|Phishing.Database|Phishing
 u|lvas.co.in|Phishing.Database|Phishing
 u|lvbzp.capitoldataanalytics.com|Phishing.Database|Phishing
 u|lvcefxideknuotof-dot-millinium.ey.r.appspot.com|Phishing.Database|Phishing
+u|lvchracw-45732519155-gfuuxvt-w7viio78irkn.pages.dev|OpenPhish|Phishing
 u|lvdlkkbrcijh.wcnv20.cn|Phishing.Database|Phishing
 u|lvdpmgkbzdadjgwj-dot-millinium.ey.r.appspot.com|Phishing.Database|Phishing
 u|lvdyhuynigapoyjhvoalyfotxgaayenqufww-dot-solar-vertex-285913.rj.r.appspot.com|Phishing.Database|Phishing
@@ -275025,6 +275038,7 @@ u|m.028panpan.com|Phishing.Database|Phishing
 u|m.060d.com|Phishing.Database|Phishing
 u|m.078bd.cn|Phishing.Database|Phishing
 u|m.10110237.com|Phishing.Database|Phishing
+u|m.10563369.com|OpenPhish|Phishing
 u|m.1056746.com|Phishing.Database|Phishing
 u|m.1056915.com|Phishing.Database|Phishing
 u|m.1111476abc.com|Phishing.Database|Phishing
@@ -276260,6 +276274,7 @@ u|m30.a0f.myftpupload.com|Phishing.Database|Phishing
 u|m33250.alphainvestment.co|Phishing.Database|Phishing
 u|m365-munich-airport.de|Phishing.Database|Phishing
 u|m365-o365.an.r.appspot.com|Phishing.Database|Phishing
+u|m365-uni-jena.de/app/eykzs8fgh3scqg9fzh7dpn|OpenPhish|Phishing
 u|m365.shdeyioaiw.grainxgllobal.com|Phishing.Database|Phishing
 u|m365ahp.xyz|Phishing.Database|Phishing
 u|m365cloud-pdf16-886795-fhgvtp.mowpvwkfi4.workers.dev|Phishing.Database|Phishing
@@ -281342,6 +281357,7 @@ u|mail.turnsport.ch|Phishing.Database|Phishing
 u|mail.tuwoeo.c505.net|Phishing.Database|Phishing
 u|mail.twinlakes.net.ph|Phishing.Database|Phishing
 u|mail.tworiversaustralia.com|Phishing.Database|Phishing
+u|mail.typeancemetareview.devs.surf|OpenPhish|Phishing
 u|mail.udhnk7n.kyfhk.my.id|Phishing.Database|Phishing
 u|mail.uh-ems.net|Phishing.Database|Phishing
 u|mail.ui.help-page-reviev.my.id|Phishing.Database|Phishing
@@ -282851,7 +282867,6 @@ u|malaysiatk.com|Phishing.Database|Phishing
 u|malaysienexplorer.biz.id|Phishing.Database|Phishing
 u|malaysienonline.biz.id|Phishing.Database|Phishing
 u|malayuvviral.duckdns.org|Phishing.Database|Phishing
-u|malbc-22h-x3kq-7z46q-24-11-2026-aa.pages.dev|OpenPhish|Phishing
 u|malbecediciones.es|Phishing.Database|Phishing
 u|malcolmlfox.com|Phishing.Database|Phishing
 u|malcom-assistance-info-plus.surge.sh|Phishing.Database|Phishing
@@ -284084,7 +284099,9 @@ u|marenovalogistica.it|Phishing.Database|Phishing
 u|mareshop.lojaintegrada.com.br|Phishing.Database|Phishing
 u|mareshopping.com.br|Phishing.Database|Phishing
 u|mareste.fr|Phishing.Database|Phishing
+u|marfelo-mpt-vunqari-k8x3pe76.pages.dev/appeals/submit-appeal-form/return|OpenPhish|Phishing
 u|marfina-gah-99b954.ingress-daribow.ewp.live|Phishing.Database|Phishing
+u|marfuro-mpt-qezvani-k8x4pe95-btb.pages.dev|OpenPhish|Phishing
 u|margaretabailey.com|Phishing.Database|Phishing
 u|margaretmiller.easy.co|Phishing.Database|Phishing
 u|margaretriverstories.com.au|Phishing.Database|Phishing
@@ -284811,6 +284828,9 @@ u|marpusingmalam1.tarungdrajatsiokalama.com|Phishing.Database|Phishing
 u|marpusingmalam2.tarungdrajatsiokalama.com|Phishing.Database|Phishing
 u|marpusingtujuhkeliling1.co.vu|Phishing.Database|Phishing
 u|marpusingtujuhkeliling1.tarungdrajatsiokalama.com|Phishing.Database|Phishing
+u|marqani-mpt-vuzfelo-k4x9pe76.pages.dev|OpenPhish|Phishing
+u|marqelo-mpt-vuzfeni-k8x4pe97.pages.dev|OpenPhish|Phishing
+u|marqeno-mpt-vuzfari-h4d7ka86.pages.dev|OpenPhish|Phishing
 u|marquetconsulting.com|Phishing.Database|Phishing
 u|marquettechaynce.000webhostapp.com|Phishing.Database|Phishing
 u|marquiesd.com|Phishing.Database|Phishing
@@ -284977,7 +284997,6 @@ u|maruvaleks38.duckdns.org|Phishing.Database|Phishing
 u|maruyuukatawaku.com|Phishing.Database|Phishing
 u|maruzen5383.com|Phishing.Database|Phishing
 u|marvalk.click|Phishing.Database|Phishing
-u|marvazi-mpt-quzfero-k4x5pe96.pages.dev|OpenPhish|Phishing
 u|marvelark.co.ke|Phishing.Database|Phishing
 u|marvelous-creponne-9e5f84.netlify.app|Phishing.Database|Phishing
 u|marvelous-halva-be4910.netlify.app|Phishing.Database|Phishing
@@ -285966,12 +285985,10 @@ u|mav.info|Phishing.Database|Phishing
 u|mavebave.weeblysite.com|Phishing.Database|Phishing
 u|maven-media.com|Phishing.Database|Phishing
 u|maverickcod.github.io|Phishing.Database|Phishing
-u|maverickdonald17.github.io/hello-world.github.io|OpenPhish|Phishing
 u|maverifmonmobmobile.com|Phishing.Database|Phishing
 u|mavetamskxlogin.webflow.io|Phishing.Database|Phishing
 u|mavetamsulogin.webflow.io|Phishing.Database|Phishing
 u|mavettamslogine.webflow.io|Phishing.Database|Phishing
-u|mavfeni-mpt-zunviro-k8x9pe51.pages.dev|OpenPhish|Phishing
 u|mavhi.com|Phishing.Database|Phishing
 u|mavhrreinvent.com|Phishing.Database|Phishing
 u|maviaybeachclub.com|Phishing.Database|Phishing
@@ -285988,6 +286005,8 @@ u|mavodef144.temp.swtest.ru|Phishing.Database|Phishing
 u|mavoexpress.cc|Phishing.Database|Phishing
 u|mavorupiladexonite.website|Phishing.Database|Phishing
 u|mavpdriqofmflmlk-dot-millinium.ey.r.appspot.com|Phishing.Database|Phishing
+u|mavqelo-mpt-fuzrani-k8x7pe61.pages.dev|OpenPhish|Phishing
+u|mavquri-mpt-felzano-r7x4me92.pages.dev|OpenPhish|Phishing
 u|mavro-mmm.net|Phishing.Database|Phishing
 u|mavtechsolar.com.br|Phishing.Database|Phishing
 u|mavuong.000webhostapp.com|Phishing.Database|Phishing
@@ -286351,7 +286370,6 @@ u|mbpkiycbxjchksefknzwwflqdk-dot-gl9393jan.uk.r.appspot.com|Phishing.Database|Ph
 u|mbplaefyilbcmacd-dot-millinium.ey.r.appspot.com|Phishing.Database|Phishing
 u|mbpp4z53awlpj8.easy.co|Phishing.Database|Phishing
 u|mbprosport.com|Phishing.Database|Phishing
-u|mbpslb6fbm-ulvashentri-com.s22.hostcreators.sk/dhl/login/details.php?lang=ja|OpenPhish|Phishing
 u|mbq-serv-ca-fr.surge.sh|Phishing.Database|Phishing
 u|mbqyqeoawwqjifdevuvzctexpv-dot-gloff849483.uk.r.appspot.com|Phishing.Database|Phishing
 u|mbr-3cv.pages.dev|Phishing.Database|Phishing
@@ -288593,6 +288611,8 @@ u|meruccrik.top|Phishing.Database|Phishing
 u|merucri.com|Phishing.Database|Phishing
 u|merucrii.com|Phishing.Database|Phishing
 u|meruxanige.weebly.com|Phishing.Database|Phishing
+u|mervelo-ravzuko-kalvori.pages.dev|OpenPhish|Phishing
+u|mervelo-zumvaro-kormzelo.pages.dev|OpenPhish|Phishing
 u|mervysaan0005.firebaseapp.com|Phishing.Database|Phishing
 u|merwqsa.hustle.ne.jp|Phishing.Database|Phishing
 u|meryaulyyatlayypzvzgyeuggq-dot-gleowayel400503.uc.r.appspot.com|Phishing.Database|Phishing
@@ -289546,6 +289566,7 @@ u|meta-cynor-527.pages.dev|Phishing.Database|Phishing
 u|meta-cynor.pages.dev|Phishing.Database|Phishing
 u|meta-cyrex-3nx.pages.dev|Phishing.Database|Phishing
 u|meta-dais.pages.dev|Phishing.Database|Phishing
+u|meta-dalero-biz-kemuno-xunavi.pages.dev|OpenPhish|Phishing
 u|meta-dalviston.pages.dev|Phishing.Database|Phishing
 u|meta-damagecontrol.pages.dev|Phishing.Database|Phishing
 u|meta-darvox-hylor-sintek.pages.dev|Phishing.Database|Phishing
@@ -290057,7 +290078,6 @@ u|meta-getsupport600152.firebaseapp.com|Phishing.Database|Phishing
 u|meta-getsupport600152.web.app|Phishing.Database|Phishing
 u|meta-getsupport600153.firebaseapp.com|Phishing.Database|Phishing
 u|meta-getsupport600153.web.app|Phishing.Database|Phishing
-u|meta-gkvm.vercel.app|OpenPhish|Phishing
 u|meta-glivo.pages.dev|Phishing.Database|Phishing
 u|meta-global-login-network-panel.pages.dev|Phishing.Database|Phishing
 u|meta-globalnet.pages.dev|Phishing.Database|Phishing
@@ -290782,6 +290802,7 @@ u|meta-radiant.pages.dev|Phishing.Database|Phishing
 u|meta-radix.pages.dev|Phishing.Database|Phishing
 u|meta-raft.pages.dev|Phishing.Database|Phishing
 u|meta-ralvik.pages.dev|Phishing.Database|Phishing
+u|meta-raneki-biz-vumaro-kelaki.pages.dev|OpenPhish|Phishing
 u|meta-range-26g.pages.dev|Phishing.Database|Phishing
 u|meta-range-6hx.pages.dev|Phishing.Database|Phishing
 u|meta-ravron-monitoring-plans.pages.dev|Phishing.Database|Phishing
@@ -291570,8 +291591,6 @@ u|meta-vyrnex-korvath-brinex.pages.dev|Phishing.Database|Phishing
 u|meta-vyro.pages.dev|Phishing.Database|Phishing
 u|meta-vyxan-riloq-daren.pages.dev|Phishing.Database|Phishing
 u|meta-vyzen.pages.dev|Phishing.Database|Phishing
-u|meta-w86h.vercel.app|OpenPhish|Phishing
-u|meta-w86h.vercel.app/verify.html|OpenPhish|Phishing
 u|meta-wallet-connect.com|Phishing.Database|Phishing
 u|meta-wallet-recovery-updatesafety-authkey-servicemember.codeanyapp.com|Phishing.Database|Phishing
 u|meta-wallet.net|Phishing.Database|Phishing
@@ -292948,7 +292967,6 @@ u|metamaskconnect.web.app|Phishing.Database|Phishing
 u|metamaskconnect.xyz|Phishing.Database|Phishing
 u|metamaskcrypt0signin.webflow.io|Phishing.Database|Phishing
 u|metamaskcrypto.top|Phishing.Database|Phishing
-u|metamaskcryptocards.com|OpenPhish|Phishing
 u|metamaskcryptowalle.godaddysites.com|Phishing.Database|Phishing
 u|metamaskcxtenssion.webflow.io|Phishing.Database|Phishing
 u|metamaskd.top|Phishing.Database|Phishing
@@ -295785,7 +295803,6 @@ u|mianta.network|Phishing.Database|Phishing
 u|miantumaklogin.godaddysites.com|Phishing.Database|Phishing
 u|miappmaker.best-website-tools.com|Phishing.Database|Phishing
 u|miarcbrgjgwluygm-dot-millinium.ey.r.appspot.com|Phishing.Database|Phishing
-u|miarrh.square.site|OpenPhish|Phishing
 u|miartsskileunxc.webflow.io|Phishing.Database|Phishing
 u|miasalsa.ru|Phishing.Database|Phishing
 u|miasauce.com|Phishing.Database|Phishing
@@ -296276,6 +296293,7 @@ u|microsoft.mailingserver.info|Phishing.Database|Phishing
 u|microsoft.mcxindla.com|Phishing.Database|Phishing
 u|microsoft.microsoftedge.pancakeswap.finance.expolorer.im|Phishing.Database|Phishing
 u|microsoft.ms-noreply.com|Phishing.Database|Phishing
+u|microsoft.o356.ee/0ekxrgqe64d9e4vz|OpenPhish|Phishing
 u|microsoft.office365.outlook.owa.tradestarexports.com|Phishing.Database|Phishing
 u|microsoft.onlineoffice365.com|Phishing.Database|Phishing
 u|microsoft.securityresponse.org|Phishing.Database|Phishing
@@ -296695,6 +296713,7 @@ u|midsposc2.com|Phishing.Database|Phishing
 u|midspozt.com|Phishing.Database|Phishing
 u|midssbuy-global.app|Phishing.Database|Phishing
 u|midstreamcbh.com|Phishing.Database|Phishing
+u|midtnl.eventzones.de|OpenPhish|Phishing
 u|midtowncollects19.com|Phishing.Database|Phishing
 u|miducangold.com|Phishing.Database|Phishing
 u|midueloduele.com|Phishing.Database|Phishing
@@ -298223,7 +298242,6 @@ u|mj1k.veritas.nossosupermercado.com|Phishing.Database|Phishing
 u|mj3skimkk4wf-1322632174.cos.na-ashburn.myqcloud.com|Phishing.Database|Phishing
 u|mj567tbq.blogspot.com|Phishing.Database|Phishing
 u|mj567tbq.blogspot.lt|Phishing.Database|Phishing
-u|mj5zwh-992e-95v-wu7-rvsl.pages.dev|OpenPhish|Phishing
 u|mjaczynska.pl|Phishing.Database|Phishing
 u|mjaediagedaiwwfrigwsq.darknessia.my.id|Phishing.Database|Phishing
 u|mjai.2fe.cn|Phishing.Database|Phishing
@@ -298520,6 +298538,7 @@ u|mkuyn.blogspot.sn|Phishing.Database|Phishing
 u|mkuyn.blogspot.ug|Phishing.Database|Phishing
 u|mkvaxadhsr.duckdns.org|Phishing.Database|Phishing
 u|mkvfkertyqeegswmqlbjcubbfd-dot-gloff849483.uk.r.appspot.com|Phishing.Database|Phishing
+u|mkvhf-z9z-r10m-fz5ly-11-10-2026-hh.pages.dev|OpenPhish|Phishing
 u|mkxwf.cn|Phishing.Database|Phishing
 u|mkxzwnjwyhdobnnx-dot-millinium.ey.r.appspot.com|Phishing.Database|Phishing
 u|mkyntxnmegeqgtjl-dot-millinium.ey.r.appspot.com|Phishing.Database|Phishing
@@ -299481,6 +299500,7 @@ u|mo0k9.com|Phishing.Database|Phishing
 u|mo7taref.com|Phishing.Database|Phishing
 u|mo8362s.duckdns.org|Phishing.Database|Phishing
 u|mo9.70003uc.duckdns.org|Phishing.Database|Phishing
+u|mo9m3-0n4-zuuk-xsiui-11-10-2026-hh.pages.dev|OpenPhish|Phishing
 u|mo9o4151e.top|Phishing.Database|Phishing
 u|moa.sdici.pro|Phishing.Database|Phishing
 u|moabtrailfestival.com|Phishing.Database|Phishing
@@ -300557,7 +300577,6 @@ u|mohammad.tech|Phishing.Database|Phishing
 u|mohammadarad.mohammad-abouali.workers.dev|Phishing.Database|Phishing
 u|mohammadarifcoding.github.io|Phishing.Database|Phishing
 u|mohammadasad8755300.github.io|Phishing.Database|Phishing
-u|mohammadavaan.github.io/netflix-clone|OpenPhish|Phishing
 u|mohammaddaadour.github.io|Phishing.Database|Phishing
 u|mohammadjani.ir|Phishing.Database|Phishing
 u|mohammadkhan18.github.io|Phishing.Database|Phishing
@@ -301446,6 +301465,7 @@ u|mork-meta-zilf.pages.dev|Phishing.Database|Phishing
 u|mork-metabeta-zilf-biz.pages.dev|Phishing.Database|Phishing
 u|mork-metabeta-zilf.pages.dev|Phishing.Database|Phishing
 u|morkxao.pages.dev|Phishing.Database|Phishing
+u|morlavi-nqx-fentela-a2x1dw74.pages.dev|OpenPhish|Phishing
 u|mornay.net|Phishing.Database|Phishing
 u|morning-cake-3394.pajyqy.workers.dev|Phishing.Database|Phishing
 u|morning-dust-0601.on.fleek.co|Phishing.Database|Phishing
@@ -301468,6 +301488,8 @@ u|moronesitrus.co.za|Phishing.Database|Phishing
 u|morouxlaw-1318334846.cos.sa-saopaulo.myqcloud.com|Phishing.Database|Phishing
 u|morozoffo.xyz|Phishing.Database|Phishing
 u|morphbody.tk|Phishing.Database|Phishing
+u|morplendravexis-qelbrunathorium-zarvexolix-drelquor.pages.dev|OpenPhish|Phishing
+u|morquaventharium-1biz1-xelzoravantis-thamorexolium.pages.dev|OpenPhish|Phishing
 u|morriscaparr.tripod.com|Phishing.Database|Phishing
 u|morrisonhotel.ieloginmlcrosoftonline365.verifyex.com|Phishing.Database|Phishing
 u|morrisonslodge.com|Phishing.Database|Phishing
@@ -304535,6 +304557,7 @@ u|mwmqzn.com|Phishing.Database|Phishing
 u|mwmwylqwftfufcvi-dot-millinium.ey.r.appspot.com|Phishing.Database|Phishing
 u|mwnkvmmssxjennjyhedpfedyxf-dot-gle39404049.rj.r.appspot.com|Phishing.Database|Phishing
 u|mwnlururpfofthgz-dot-millinium.ey.r.appspot.com|Phishing.Database|Phishing
+u|mwnoy-vml-8s9l-2zeg2-22-11-2026-aa.pages.dev|OpenPhish|Phishing
 u|mwnsawjehseyeue.weebly.com|Phishing.Database|Phishing
 u|mwnt-s3curr.2waky.com|Phishing.Database|Phishing
 u|mwodcmdjjzrjfbcu-dot-millinium.ey.r.appspot.com|Phishing.Database|Phishing
@@ -306288,6 +306311,7 @@ u|mydocument-wetransfer.vercel.app|Phishing.Database|Phishing
 u|mydomain1029645.com|Phishing.Database|Phishing
 u|mydpd-arrange.com|Phishing.Database|Phishing
 u|mydpd-track.com|Phishing.Database|Phishing
+u|mydpd.beqst.cc/track-ch|OpenPhish|Phishing
 u|mydpd.chabej.homes|Phishing.Database|Phishing
 u|mydpd.chaber.homes|Phishing.Database|Phishing
 u|mydpd.packeb.homes|Phishing.Database|Phishing
@@ -307238,6 +307262,7 @@ u|myowa.emyspot.com|Phishing.Database|Phishing
 u|myownrecords.rocks|Phishing.Database|Phishing
 u|myownstreet.in|Phishing.Database|Phishing
 u|myownvets.com|Phishing.Database|Phishing
+u|myoye-1t1-znra-udkdv-11-10-2026-hh.pages.dev|OpenPhish|Phishing
 u|myozhost.com|Phishing.Database|Phishing
 u|myp-sharedocu-statements-projects-e1565c5e.vercel.app|Phishing.Database|Phishing
 u|mypackage.xcvcc.top|Phishing.Database|Phishing
@@ -307335,8 +307360,6 @@ u|myportal.nagaworld.com|Phishing.Database|Phishing
 u|mypost-office-delivery.com|Phishing.Database|Phishing
 u|mypostalebpfr.ct26609.tmweb.ru|Phishing.Database|Phishing
 u|mypostbg.live|Phishing.Database|Phishing
-u|mypostdelivery.com/central/index.php|OpenPhish|Phishing
-u|mypostdelivery.com/flow/index.php|OpenPhish|Phishing
 u|mypostepaybpolaggiorna-2019bancopostaleverificautente.faqserv.com|Phishing.Database|Phishing
 u|mypostoffice-deliveries.com|Phishing.Database|Phishing
 u|myppcheck.net|Phishing.Database|Phishing
@@ -308188,6 +308211,7 @@ u|mzrlodbinwflza.blogspot.lt|Phishing.Database|Phishing
 u|mzrurvxdfkekxxvtzmifijoqvb-dot-gleowayel400503.uc.r.appspot.com|Phishing.Database|Phishing
 u|mzsp-st.ru|Phishing.Database|Phishing
 u|mzt.xjy.mybluehost.me|Phishing.Database|Phishing
+u|mztjw-zla-hc72-ux29r-12-10-2026-hh.pages.dev|OpenPhish|Phishing
 u|mztnaawdlggtpizq-dot-millinium.ey.r.appspot.com|Phishing.Database|Phishing
 u|mzuonburwdiyggrx-dot-millinium.ey.r.appspot.com|Phishing.Database|Phishing
 u|mzusll.top|Phishing.Database|Phishing
@@ -308334,7 +308358,6 @@ u|n4t1f1c4t10n-s3cur1tysp4g3.000webhostapp.com|Phishing.Database|Phishing
 u|n4t1f1c4t10ns-r3p0rt3dp4g3.000webhostapp.com|Phishing.Database|Phishing
 u|n4tflix-acc0.com|Phishing.Database|Phishing
 u|n4tflix-inf03.com|Phishing.Database|Phishing
-u|n4y3e-tkr-2vvp-617i4-24-11-2026-aa.pages.dev|OpenPhish|Phishing
 u|n501505.blogspot.com|Phishing.Database|Phishing
 u|n501505.blogspot.sn|Phishing.Database|Phishing
 u|n50vle.duckdns.org|Phishing.Database|Phishing
@@ -313437,7 +313460,6 @@ u|news.gara.ind.br|Phishing.Database|Phishing
 u|news.gatopoles.com.br|Phishing.Database|Phishing
 u|news.grapho.com.br|Phishing.Database|Phishing
 u|news.hullo.space|Phishing.Database|Phishing
-u|news.il-direttore.eu/v0nwwv8vzu0pgiayaobf5bybvfdooe1fn4mxzavlwh9gsdeb-_xv4tk_dmv27kl60evuoy-nakbi3qu4bbuhptwapz_icxdrc5te59n-dgpqzm11-2bz-9pkvedh7fm9-1q0sbpbuldqmwiwoplwlc4bks2vryfqb9lwz3_xf19xq1zz|OpenPhish|Phishing
 u|news.juvi-preview.infomaniak-test.ch|Phishing.Database|Phishing
 u|news.krafton-redeem.com|Phishing.Database|Phishing
 u|news.kraftonevent.com|Phishing.Database|Phishing
@@ -314653,7 +314675,7 @@ u|nhhh8.vercel.app|Phishing.Database|Phishing
 u|nhhkl.blogspot.al|Phishing.Database|Phishing
 u|nhhkl.blogspot.ba|Phishing.Database|Phishing
 u|nhhkl.blogspot.ca|Phishing.Database|Phishing
-u|nhhkl.blogspot.com|Phishing.Database|Phishing
+u|nhhkl.blogspot.com|OpenPhish, Phishing.Database|Phishing
 u|nhhkl.blogspot.com.br|Phishing.Database|Phishing
 u|nhhkl.blogspot.tw|Phishing.Database|Phishing
 u|nhidang.com|Phishing.Database|Phishing
@@ -316415,6 +316437,7 @@ u|nolie.jewrrp.xyz|Phishing.Database|Phishing
 u|nolimitsradiotchat.club|Phishing.Database|Phishing
 u|nolluiuiuouo.hekko24.pl|Phishing.Database|Phishing
 u|nologomedia.in|Phishing.Database|Phishing
+u|nologyinteractive.com|OpenPhish|Phishing
 u|nolopea.co.uk|Phishing.Database|Phishing
 u|nolsc.live|Phishing.Database|Phishing
 u|noltaranto.clicprevenzione.it|Phishing.Database|Phishing
@@ -316812,6 +316835,7 @@ u|norwegian.myassignmentpro.com|Phishing.Database|Phishing
 u|norwerden.live-website.com|Phishing.Database|Phishing
 u|noryn-grid.pages.dev|Phishing.Database|Phishing
 u|noryn-hold.pages.dev|Phishing.Database|Phishing
+u|norzora-nqx-lormeta-c3x2hk90.pages.dev|OpenPhish|Phishing
 u|nosawe.icu|Phishing.Database|Phishing
 u|nosclientcerticodpluscertificat.duckdns.org|Phishing.Database|Phishing
 u|noscompteslabanqdsp.is-certified.com|Phishing.Database|Phishing
@@ -317933,6 +317957,7 @@ u|ns3327679.ovh.net|Phishing.Database|Phishing
 u|ns356738.ip-91-121-143.eu|Phishing.Database|Phishing
 u|ns4.consultantait.ro|Phishing.Database|Phishing
 u|ns5.consultantait.ro|Phishing.Database|Phishing
+u|ns5rq-amy-eebc-eo2r2-10-10-2026-aa.pages.dev|OpenPhish|Phishing
 u|ns6qx4c6lfp4y.athena-technologies.com.my|Phishing.Database|Phishing
 u|ns73dashboard.serveuser.com|Phishing.Database|Phishing
 u|ns77venom.stableserver.net|Phishing.Database|Phishing
@@ -322777,7 +322802,6 @@ u|onba.sgkbweb.digital|Phishing.Database|Phishing
 u|onba.zkbonline.com|Phishing.Database|Phishing
 u|onbase-cuumr.godaddysites.com|Phishing.Database|Phishing
 u|onbaserec.life|Phishing.Database|Phishing
-u|onbit.pro/2aqff.pptx|OpenPhish|Phishing
 u|onbjbp.horusian.com|Phishing.Database|Phishing
 u|onbnmghjd.ml|Phishing.Database|Phishing
 u|onboard-opensea.ddnss.eu|Phishing.Database|Phishing
@@ -325654,7 +325678,6 @@ u|oqdfrogoljkvarko-dot-millinium.ey.r.appspot.com|Phishing.Database|Phishing
 u|oqeknsxcurrsjwff-dot-owaonk399399393.uk.r.appspot.com|Phishing.Database|Phishing
 u|oqensea.org|Phishing.Database|Phishing
 u|oqepdybpiiqvoeii-dot-millinium.ey.r.appspot.com|Phishing.Database|Phishing
-u|oqg-h29g.vercel.app|OpenPhish|Phishing
 u|oqgcto8.cn|Phishing.Database|Phishing
 u|oqgkgiivhz.duckdns.org|Phishing.Database|Phishing
 u|oqhdahbpwpfddahk-dot-millinium.ey.r.appspot.com|Phishing.Database|Phishing
@@ -325797,6 +325820,7 @@ u|orange-moi2021.yolasite.com|Phishing.Database|Phishing
 u|orange-mouse-00ca.vurasaqunef7829.workers.dev|Phishing.Database|Phishing
 u|orange-mud-1872.updatelogaccountprogramedrfwerwrdhswe.workers.dev|Phishing.Database|Phishing
 u|orange-nifty-soup.glitch.me|Phishing.Database|Phishing
+u|orange-night-a2c9.avaemeryoetxet2424.workers.dev/help|OpenPhish|Phishing
 u|orange-night-b24c.dhlupdatedlogin.workers.dev|Phishing.Database|Phishing
 u|orange-orange.webnode.be|Phishing.Database|Phishing
 u|orange-paiement-facture.mystrikingly.com|Phishing.Database|Phishing
@@ -326451,6 +326475,7 @@ u|ortu.ga|Phishing.Database|Phishing
 u|ortunos.com|Phishing.Database|Phishing
 u|orunyellow.flywheelsites.com|Phishing.Database|Phishing
 u|orvesimizer.flywheelsites.com|Phishing.Database|Phishing
+u|orvexsp.com|OpenPhish|Phishing
 u|orvhrxbqpbzggvamuvqtchyxyl-dot-gl9393jan.uk.r.appspot.com|Phishing.Database|Phishing
 u|orvie.orvie.theperfectpocketbook.com|Phishing.Database|Phishing
 u|orvis.williecastillo.com|Phishing.Database|Phishing
@@ -327875,7 +327900,6 @@ u|oweulogyvx.duckdns.org|Phishing.Database|Phishing
 u|owfgiejjgrrvejrk-dot-millinium.ey.r.appspot.com|Phishing.Database|Phishing
 u|owgfhnpdhjbsncen-dot-millinium.ey.r.appspot.com|Phishing.Database|Phishing
 u|owgmaijkojbcprzs-dot-owaonk399399393.uk.r.appspot.com|Phishing.Database|Phishing
-u|owgx5-5er-t57h-5vg4y-23-11-2026-aa.pages.dev|OpenPhish|Phishing
 u|owhdiwhzup1p.tulisku.my.id|Phishing.Database|Phishing
 u|owhemwyrlp.club|Phishing.Database|Phishing
 u|owhemwyrlp.top|Phishing.Database|Phishing
@@ -331413,7 +331437,6 @@ u|password-dupe.vercel.app|Phishing.Database|Phishing
 u|password-each.vercel.app|Phishing.Database|Phishing
 u|password-internal.com|Phishing.Database|Phishing
 u|password-reset-emailer.vercel.app|Phishing.Database|Phishing
-u|password.authenticationpaypal.com|OpenPhish|Phishing
 u|password2876545.pages.dev|Phishing.Database|Phishing
 u|passwordblockchain.com|Phishing.Database|Phishing
 u|passwordchange.ch-mailsafe.ch|Phishing.Database|Phishing
@@ -333663,6 +333686,7 @@ u|pcg123.com|Phishing.Database|Phishing
 u|pcgamenewsest.top|Phishing.Database|Phishing
 u|pcgbd.com|Phishing.Database|Phishing
 u|pcgbtukcokepsqwb-dot-millinium.ey.r.appspot.com|Phishing.Database|Phishing
+u|pcgcypg.news-kuailianvpn.com|OpenPhish|Phishing
 u|pcggprisonministry.com|Phishing.Database|Phishing
 u|pcgi.gulfhirings.com|Phishing.Database|Phishing
 u|pcgk.areu.ir|Phishing.Database|Phishing
@@ -337888,6 +337912,7 @@ u|plopez.localix.com.br|Phishing.Database|Phishing
 u|plor-meta-grin-biz.pages.dev|Phishing.Database|Phishing
 u|plorinnit-a3c119.ingress-erytho.easywp.com|Phishing.Database|Phishing
 u|plormaerica.netlify.app|Phishing.Database|Phishing
+u|plorvane-biz-grentix-vumbril.pages.dev|OpenPhish|Phishing
 u|plorvixu.vercel.app|Phishing.Database|Phishing
 u|plos.oddfoto.com|Phishing.Database|Phishing
 u|ploshadka.top|Phishing.Database|Phishing
@@ -338574,7 +338599,6 @@ u|poiuhyuj.sgp1.digitaloceanspaces.com|Phishing.Database|Phishing
 u|poiun-imyk.vercel.app|Phishing.Database|Phishing
 u|poiut.pages.dev|Phishing.Database|Phishing
 u|poiuyt.istmein.de|Phishing.Database|Phishing
-u|poiuytflkyrsd.pages.dev|OpenPhish|Phishing
 u|poiuytr-bsh.pages.dev|Phishing.Database|Phishing
 u|poiuytre-106305.weeblysite.com|Phishing.Database|Phishing
 u|poiuytresdfghjkjhcvbattglobal.weeblysite.com|Phishing.Database|Phishing
@@ -339895,6 +339919,7 @@ u|portal2.internal-aasp.com|Phishing.Database|Phishing
 u|portal2viaonline.shop|Phishing.Database|Phishing
 u|portal3mtbsec.co|Phishing.Database|Phishing
 u|portal3mtbsec.shopping|Phishing.Database|Phishing
+u|portal7296.harilnsdalerodeo.com/cm6nhlxt2?zd2fjag9ac2dhy29ycc5rcg==|OpenPhish|Phishing
 u|portal__coinbasehelp.typedream.app|Phishing.Database|Phishing
 u|portal_legderr_us_aid.teachable.com|Phishing.Database|Phishing
 u|portala-80117.web.app|Phishing.Database|Phishing
@@ -342385,6 +342410,7 @@ u|prairie-full-dart.glitch.me|Phishing.Database|Phishing
 u|prairiebcc.com|Phishing.Database|Phishing
 u|prairiecreekretrievers.com|Phishing.Database|Phishing
 u|prairiedogexistent.com|Phishing.Database|Phishing
+u|praise-tau.vercel.app|OpenPhish|Phishing
 u|praiseff.weeblysite.com|Phishing.Database|Phishing
 u|praisetrap.xyz|Phishing.Database|Phishing
 u|prajwal0211.github.io|Phishing.Database|Phishing
@@ -345925,6 +345951,7 @@ u|pt51crystalballs.as.r.appspot.com|Phishing.Database|Phishing
 u|pt51seaplus.dt.r.appspot.com|Phishing.Database|Phishing
 u|pt51seasixfan.dt.r.appspot.com|Phishing.Database|Phishing
 u|pt51sixseabest.dt.r.appspot.com|Phishing.Database|Phishing
+u|ptaci-4il-zhm3-y5e42-30-09-2026-hh.pages.dev|OpenPhish|Phishing
 u|ptadisarasbarokah.com|Phishing.Database|Phishing
 u|ptapoin.isrill.com|Phishing.Database|Phishing
 u|ptarwana.000webhostapp.com|Phishing.Database|Phishing
@@ -345953,7 +345980,6 @@ u|ptggouxwegbg.gdkc9q.cn|Phishing.Database|Phishing
 u|pthkm.org.tw|Phishing.Database|Phishing
 u|pthlpiffvkdfylmo-dot-millinium.ey.r.appspot.com|Phishing.Database|Phishing
 u|pthomasfinancial.com|Phishing.Database|Phishing
-u|pti-h29i.vercel.app|OpenPhish|Phishing
 u|pti3ow6ugvoroka8ii9t.qznyqyloqmru.es|Phishing.Database|Phishing
 u|ptichile.com|Phishing.Database|Phishing
 u|ptietah.com|Phishing.Database|Phishing
@@ -354141,7 +354167,6 @@ u|q1lw6.shop|Phishing.Database|Phishing
 u|q1rz1muu5.top|Phishing.Database|Phishing
 u|q1xs6.shop|Phishing.Database|Phishing
 u|q1z36ss.xdk8ax.cn|Phishing.Database|Phishing
-u|q1zjz-6lnmi2-xn9-yr4c-hapuo.pages.dev|OpenPhish|Phishing
 u|q2.lakota-trading.com|Phishing.Database|Phishing
 u|q20.pages.dev|Phishing.Database|Phishing
 u|q2022res.beget.tech|Phishing.Database|Phishing
@@ -354282,6 +354307,7 @@ u|qaj01f6c.square.site|Phishing.Database|Phishing
 u|qajxk-slipstreaminc.qkipikpp.es|Phishing.Database|Phishing
 u|qakmegcvbwmygtcr-dot-millinium.ey.r.appspot.com|Phishing.Database|Phishing
 u|qakygayhxmqdnxph-dot-millinium.ey.r.appspot.com|Phishing.Database|Phishing
+u|qalfuro-mpt-vemzani-r4x9me87.pages.dev|OpenPhish|Phishing
 u|qalkawell.com|Phishing.Database|Phishing
 u|qallaryexport.com|Phishing.Database|Phishing
 u|qalpxv.cn|Phishing.Database|Phishing
@@ -354329,6 +354355,8 @@ u|qauvo.pages.dev|Phishing.Database|Phishing
 u|qauwmnczoz.duckdns.org|Phishing.Database|Phishing
 u|qauytevbsq2975.monitorminor.com.tr|Phishing.Database|Phishing
 u|qavgm4201zb7ve02ovu.suao.de|Phishing.Database|Phishing
+u|qavluri-mpt-zefnaro-h7x4ka91.pages.dev|OpenPhish|Phishing
+u|qavmuro-mpt-zelqavi-k7x5pe93.pages.dev|OpenPhish|Phishing
 u|qavqs.blogspot.com|Phishing.Database|Phishing
 u|qawahzubppnfgunxxaestyxeckzmdymlrqjs-dot-cedar-code-289917.nn.r.appspot.com|Phishing.Database|Phishing
 u|qaweeswq43.web.app|Phishing.Database|Phishing
@@ -354344,7 +354372,6 @@ u|qaz-qaz.dk|Phishing.Database|Phishing
 u|qaz.bvwfeuwkfue.dns-dynamic.net|Phishing.Database|Phishing
 u|qaz.dvsb.dns-dynamic.net|Phishing.Database|Phishing
 u|qazmzzocgnvficpbnrilktshet-dot-glmar9393293232323.uk.r.appspot.com|Phishing.Database|Phishing
-u|qazveno-mpt-furlazi-p6d9ka73.pages.dev|OpenPhish|Phishing
 u|qazwvrasumshlji.pages.dev|Phishing.Database|Phishing
 u|qazxswertypoiulkjhg.web.app|Phishing.Database|Phishing
 u|qb.forkx.xyz|Phishing.Database|Phishing
@@ -354626,10 +354653,14 @@ u|qeiaa.ynewb.es|Phishing.Database|Phishing
 u|qeiw-e0b65.web.app|Phishing.Database|Phishing
 u|qejrhdvogn.ddns.net|Phishing.Database|Phishing
 u|qelsfuqieghidvqp-dot-millinium.ey.r.appspot.com|Phishing.Database|Phishing
+u|qelvornathis-bravexolarium-zunquendralix-morplazorith.pages.dev|OpenPhish|Phishing
 u|qelwkawdh.ga|Phishing.Database|Phishing
 u|qemwmbjvxwa0wjtjz5t.vision-bqtt.com|Phishing.Database|Phishing
+u|qenfaro-mpt-vuzleni-k5x9pe76.pages.dev|OpenPhish|Phishing
+u|qenfuri-mpt-vazqelo-h9d4ka68.pages.dev|OpenPhish|Phishing
 u|qenrrhwtsvvxbquixbcbckxwwgqvjlpnqmhchqljayqgihweso.shibaiatoken.com|Phishing.Database|Phishing
-u|qenvazi-mpt-varfelo-k8x3pe67.pages.dev|OpenPhish|Phishing
+u|qenzaro-mpt-vulfani-h9d4ka61.pages.dev|OpenPhish|Phishing
+u|qenzavo-mpt-vulfuri-k7x3pe84.pages.dev|OpenPhish|Phishing
 u|qeogbysygwuymdvudsohbleoazwspykwzhyi-dot-glenxpecial3009493.ey.r.appspot.com|Phishing.Database|Phishing
 u|qeojsknzwfwxctvj-dot-millinium.ey.r.appspot.com|Phishing.Database|Phishing
 u|qeoyrxhwddkxhamv-dot-millinium.ey.r.appspot.com|Phishing.Database|Phishing
@@ -354641,7 +354672,6 @@ u|qeqxvywqadprlbiw-dot-owaonk399399393.uk.r.appspot.com|Phishing.Database|Phishi
 u|qere.weebly.com|Phishing.Database|Phishing
 u|qeren.biz|Phishing.Database|Phishing
 u|qerewryrt.ga|Phishing.Database|Phishing
-u|qernavi-kxt-zelquro-a7x3hk48.pages.dev|OpenPhish|Phishing
 u|qerose.shop|Phishing.Database|Phishing
 u|qertplph8pysbbel0ibsfa.53244ds.xyz|Phishing.Database|Phishing
 u|qertt579.xyz|Phishing.Database|Phishing
@@ -355111,7 +355141,6 @@ u|qmecekxbkulxdvjl-dot-millinium.ey.r.appspot.com|Phishing.Database|Phishing
 u|qmed2tmw8k.jimdofree.com|Phishing.Database|Phishing
 u|qmeljhbdtantjmrz-dot-millinium.ey.r.appspot.com|Phishing.Database|Phishing
 u|qmeniaklin.mustfkliferitaniminnari.link|Phishing.Database|Phishing
-u|qmf02-o95-1zd4-zhy2g-07-10-2026-aa.pages.dev|OpenPhish|Phishing
 u|qmfbg.blogspot.bg|Phishing.Database|Phishing
 u|qmfbg.blogspot.lu|Phishing.Database|Phishing
 u|qmfbg.blogspot.ug|Phishing.Database|Phishing
@@ -355410,7 +355439,6 @@ u|qq1q.biz|Phishing.Database|Phishing
 u|qq522455.w103.xunnet.wang|Phishing.Database|Phishing
 u|qq61.misuo77.pp.ua|Phishing.Database|Phishing
 u|qq647.oud53.com|Phishing.Database|Phishing
-u|qq6z9-1ct-r6az-p8c8u-23-11-2026-aa.pages.dev|OpenPhish|Phishing
 u|qq953710428.github.io|Phishing.Database|Phishing
 u|qqadebiyati.uz|Phishing.Database|Phishing
 u|qqaegwhehdupsatcahntxniuoy-dot-gloff100000000.ue.r.appspot.com|Phishing.Database|Phishing
@@ -355965,6 +355993,7 @@ u|queippufruquoupro.vercel.app|Phishing.Database|Phishing
 u|quelandro.temp.swtest.ru|Phishing.Database|Phishing
 u|quelletita.contact|Phishing.Database|Phishing
 u|quelletitas.com|Phishing.Database|Phishing
+u|quelmoraventhis-1biz1-vexandrolarium-nexthazorius.pages.dev|OpenPhish|Phishing
 u|quemados.filesusr.com|Phishing.Database|Phishing
 u|quemados2.0.filesusr.com|Phishing.Database|Phishing
 u|quemadosfr.filesusr.com|Phishing.Database|Phishing
@@ -356200,6 +356229,7 @@ u|quintakailua.com|Phishing.Database|Phishing
 u|quintanaevents.co|Phishing.Database|Phishing
 u|quintapata.com.ar|Phishing.Database|Phishing
 u|quintascastaldi.com.br|Phishing.Database|Phishing
+u|quintavernoxium.com|OpenPhish|Phishing
 u|quintavillareal.com|Phishing.Database|Phishing
 u|quintessence.oxequa.com|Phishing.Database|Phishing
 u|quintessential-special-grasshopper.glitch.me|Phishing.Database|Phishing
@@ -356261,6 +356291,7 @@ u|quivomira.work|Phishing.Database|Phishing
 u|quiwopp.ga|Phishing.Database|Phishing
 u|quiwpbwswsj-qnwjiww-nqwkwmw.s3-eu-west-1.amazonaws.com|Phishing.Database|Phishing
 u|quixbotac.vercel.app|Phishing.Database|Phishing
+u|quixotic-raccoon-275.convex.cloud/api/storage/d3b172da-38b7-4f5d-83c8-66dee25f9780#veror@5f35bb79b96436174ad40e7326adf8651a35.net|OpenPhish|Phishing
 u|quixotic-sol-291317.ts.r.appspot.com|Phishing.Database|Phishing
 u|quixotic-solid-mass.glitch.me|Phishing.Database|Phishing
 u|quixoticcooperativeaudacity.sdsdsdsd77dsdsd.repl.co|Phishing.Database|Phishing
@@ -356489,6 +356520,7 @@ u|qvhtf.blogspot.am|Phishing.Database|Phishing
 u|qvhtf.blogspot.tw|Phishing.Database|Phishing
 u|qviemudirymdokrhiazyhqpktp-dot-gleowayel400503.uc.r.appspot.com|Phishing.Database|Phishing
 u|qvjbvmfwyhtnxxpl-dot-millinium.ey.r.appspot.com|Phishing.Database|Phishing
+u|qvjkt523mjw-msbprrel-4b3d9e-hb611a.pages.dev|OpenPhish|Phishing
 u|qvkogkcjau.duckdns.org|Phishing.Database|Phishing
 u|qvkwmdjmz.pages.dev|Phishing.Database|Phishing
 u|qvkzkouyd3n82ghybsyjloofix.richardl.xyz|Phishing.Database|Phishing
@@ -357011,7 +357043,6 @@ u|r5km71onis3.cc|Phishing.Database|Phishing
 u|r5nmmyilszflcpfia0z7fosalruuhpvhvnfzvncepxuzojld8yw9u.pages.dev|Phishing.Database|Phishing
 u|r5shs.ethique-services.eu|Phishing.Database|Phishing
 u|r5tv.veritas.nossosupermercado.com|Phishing.Database|Phishing
-u|r5yr0-6kd-r9gk-qmk3y-28-09-2026-hh.pages.dev|OpenPhish|Phishing
 u|r60w5cph.cc|Phishing.Database|Phishing
 u|r64m93e.boyacentury.cn|Phishing.Database|Phishing
 u|r67987yq.beget.tech|Phishing.Database|Phishing
@@ -357039,7 +357070,6 @@ u|r7s7e.crapkdtubgo.es|Phishing.Database|Phishing
 u|r7xnegzspfgn.nb-wys.com|Phishing.Database|Phishing
 u|r80q9c.webwave.dev|Phishing.Database|Phishing
 u|r81bc-ac61we8biow.psbmn.com|Phishing.Database|Phishing
-u|r88o0-wwr-we2l-e3gpl-23-10-2026-aa.pages.dev|OpenPhish|Phishing
 u|r8j1td3.worleyenterprise.com|Phishing.Database|Phishing
 u|r8qcr-alternate.app.link|Phishing.Database|Phishing
 u|r8wiadomosci.awesomeerictech.com|Phishing.Database|Phishing
@@ -358522,12 +358552,13 @@ u|rapzelkjoqqmkhdv-dot-millinium.ey.r.appspot.com|Phishing.Database|Phishing
 u|raq.programtts.top|Phishing.Database|Phishing
 u|raqamtasdiqlash.com|Phishing.Database|Phishing
 u|raqi-gamer.github.io|Phishing.Database|Phishing
+u|raqmuri-mpt-zefqano-k8x5pe92.pages.dev|OpenPhish|Phishing
 u|raqnor.com|Phishing.Database|Phishing
 u|raquelbarros.com.br|Phishing.Database|Phishing
 u|raquelnash.autos|Phishing.Database|Phishing
 u|raquelsandracontreraslopez.com|Phishing.Database|Phishing
 u|raqueltorresvotosorteo.filesusr.com|Phishing.Database|Phishing
-u|raqvuro-mpt-zelmavi-r5x9me74.pages.dev|OpenPhish|Phishing
+u|raqzuri-mpt-fanqelo-p9d3ka78.pages.dev|OpenPhish|Phishing
 u|rarangasssss.46s0vlirfx-zqy3jw5qy6kg.p.runcloud.link|Phishing.Database|Phishing
 u|rarangasssssssssss.46s0vlirfx-zqy3jw5qy6kg.p.runcloud.link|Phishing.Database|Phishing
 u|rarbile.cam|Phishing.Database|Phishing
@@ -358759,6 +358790,7 @@ u|raviraj1720.github.io|Phishing.Database|Phishing
 u|ravishingfurtive.co.za|Phishing.Database|Phishing
 u|ravitravels.in.net|Phishing.Database|Phishing
 u|raviyaka1.tripod.com|Phishing.Database|Phishing
+u|ravmori-lurvako-dormelo.pages.dev|OpenPhish|Phishing
 u|rawa.cu.ma|Phishing.Database|Phishing
 u|rawamyhfvpxlqoiaacdezcnakr-dot-gleowayel400503.uc.r.appspot.com|Phishing.Database|Phishing
 u|rawards-sblcollect.pages.dev|Phishing.Database|Phishing
@@ -360097,6 +360129,7 @@ u|reauth-mainfront-dev646.com|Phishing.Database|Phishing
 u|reauth-process.pages.dev|Phishing.Database|Phishing
 u|reauth2fa.duckdns.org|Phishing.Database|Phishing
 u|reauthafcusms.web.app|Phishing.Database|Phishing
+u|reauthenticate-application-0ffa.s3354.workers.dev/analysis_workspace|OpenPhish|Phishing
 u|reavescomenow.com|Phishing.Database|Phishing
 u|reaxti9034com.hostfree.pw|Phishing.Database|Phishing
 u|rebafb6.vercel.app|Phishing.Database|Phishing
@@ -361598,7 +361631,6 @@ u|register-device-halifax.com|Phishing.Database|Phishing
 u|register-device.link|Phishing.Database|Phishing
 u|register-eos.io|Phishing.Database|Phishing
 u|register-esport.com|Phishing.Database|Phishing
-u|register-facebook.blogspot.com|OpenPhish|Phishing
 u|register-formulary-moderator.com|Phishing.Database|Phishing
 u|register-fstvlbrimo0.pages.dev|Phishing.Database|Phishing
 u|register-handheld-auth.co.uk|Phishing.Database|Phishing
@@ -363122,8 +363154,6 @@ u|reqinfo.xyz|Phishing.Database|Phishing
 u|reqinomea.plniantyhgndaeretajgo.link|Phishing.Database|Phishing
 u|reqtms-xwzvxkyotd.nuxorpr.com|Phishing.Database|Phishing
 u|requeeriminetos-enllinea-onlinea-apppersonas.one|Phishing.Database|Phishing
-u|requen-84644.vercel.app|OpenPhish|Phishing
-u|requen-84644.vercel.app/verify.html|OpenPhish|Phishing
 u|requerimientosequipos844.kesug.com|Phishing.Database|Phishing
 u|request--to--fix--63.glitch.me|Phishing.Database|Phishing
 u|request--verified--here.vercel.app|Phishing.Database|Phishing
@@ -367285,30 +367315,32 @@ u|roblox-verification.com|Phishing.Database|Phishing
 u|roblox.cam|Phishing.Database|Phishing
 u|roblox.cd|Phishing.Database|Phishing
 u|roblox.com.ag|Phishing.Database|Phishing
-u|roblox.com.am/games/132929771812494/upd-cameraman-tower-defense?privateserverlinkcode=894174774032023884762956872359|OpenPhish|Phishing
 u|roblox.com.do|Phishing.Database|Phishing
+u|roblox.com.et/games/14439504489/2-a-crossroads-game?privateserverlinkcode=39838176748643508465383046982462|OpenPhish|Phishing
+u|roblox.com.et/users/7728427785/profile|OpenPhish|Phishing
 u|roblox.com.ge|Phishing.Database|Phishing
 u|roblox.com.kz|Phishing.Database|Phishing
-u|roblox.com.kz/users/9173108127/profile|OpenPhish|Phishing
 u|roblox.com.lk|Phishing.Database|Phishing
 u|roblox.com.lr|Phishing.Database|Phishing
 u|roblox.com.ly|Phishing.Database|Phishing
 u|roblox.com.mk|Phishing.Database|Phishing
 u|roblox.com.ml|Phishing.Database|Phishing
 u|roblox.com.ps|Phishing.Database|Phishing
+u|roblox.com.pt/communities/352876618774/royalworld|OpenPhish|Phishing
 u|roblox.com.py|Phishing.Database|Phishing
-u|roblox.com.ss/communities/4243418481/baunetzoket|OpenPhish|Phishing
-u|roblox.com.sy/communities/2215327430|OpenPhish|Phishing
-u|roblox.com.sy/games/1570802038/roblox?privateserverlinkcode=75697368715599108739486079215983|OpenPhish|Phishing
+u|roblox.com.ss/games/120782980562695/gta-6-ps5xbox-menu-simulator?privateserverlinkcode=09462924440873952999135107144352|OpenPhish|Phishing
+u|roblox.com.sy/users/3074561868/profile|OpenPhish|Phishing
+u|roblox.com.sy/users/9860876547/profile|OpenPhish|Phishing
 u|roblox.com.tg|Phishing.Database|Phishing
 u|roblox.com.vc|Phishing.Database|Phishing
+u|roblox.et/communities/6986379264/batdragonz|OpenPhish|Phishing
 u|roblox.fm|Phishing.Database|Phishing
 u|roblox.gf|Phishing.Database|Phishing
 u|roblox.gs|Phishing.Database|Phishing
-u|roblox.ly/communities/1829295818/sweet-pixel|OpenPhish|Phishing
+u|roblox.ly/communities/6308930194/banana-script|OpenPhish|Phishing
+u|roblox.ly/communities/9656394202/gr1garage#!/about|OpenPhish|Phishing
 u|roblox.mk|Phishing.Database|Phishing
 u|roblox.mq|Phishing.Database|Phishing
-u|roblox.mw/communities/721204506930/united_ipy|OpenPhish|Phishing
 u|roblox.sytes.net|Phishing.Database|Phishing
 u|roblox.tc|Phishing.Database|Phishing
 u|roblox.tg|Phishing.Database|Phishing
@@ -369268,6 +369300,7 @@ u|rr1v45.duckdns.org|Phishing.Database|Phishing
 u|rr2.mx|Phishing.Database|Phishing
 u|rr63365.com|Phishing.Database|Phishing
 u|rr6ezw.xyz|Phishing.Database|Phishing
+u|rr8z0-06x-5jw7-eodhm-22-11-2026-aa.pages.dev|OpenPhish|Phishing
 u|rr9xd5xuu.top|Phishing.Database|Phishing
 u|rrahi.com|Phishing.Database|Phishing
 u|rrajesh01.github.io|Phishing.Database|Phishing
@@ -369296,7 +369329,6 @@ u|rrfcq.blogspot.ug|Phishing.Database|Phishing
 u|rrfhjffdfccvhyfu342.weebly.com|Phishing.Database|Phishing
 u|rrfubenhodslogixs.godaddysites.com|Phishing.Database|Phishing
 u|rrfxwwlfvc.duckdns.org|Phishing.Database|Phishing
-u|rrgb4-eta-1nx8-yi9tk-21-11-2026-aa.pages.dev|OpenPhish|Phishing
 u|rrgghu.weebly.com|Phishing.Database|Phishing
 u|rrggss.weebly.com|Phishing.Database|Phishing
 u|rrgk5.world|Phishing.Database|Phishing
@@ -370026,12 +370058,14 @@ u|rulesmatchs.com|Phishing.Database|Phishing
 u|ruleviolation-verifications.cf|Phishing.Database|Phishing
 u|rulfan.sa.com|Phishing.Database|Phishing
 u|rulhzlzbamicmatvetvldodgav-dot-gleowayel400503.uc.r.appspot.com|Phishing.Database|Phishing
+u|rulkavi-varkumo-kelzari.pages.dev|OpenPhish|Phishing
 u|rull-priz.xyz|Phishing.Database|Phishing
 u|rulomatik.hu|Phishing.Database|Phishing
 u|rulomlihvewrzqdm-dot-millinium.ey.r.appspot.com|Phishing.Database|Phishing
 u|rulot.be|Phishing.Database|Phishing
 u|rulteyumla.temp.swtest.ru|Phishing.Database|Phishing
 u|rultoxzlu.top|Phishing.Database|Phishing
+u|rulvako-zemkori-murkumo.pages.dev|OpenPhish|Phishing
 u|rulwjetaqstsdlxh-dot-millinium.ey.r.appspot.com|Phishing.Database|Phishing
 u|rulz.apakahiniii.de|Phishing.Database|Phishing
 u|rulzworkspace.duckdns.org|Phishing.Database|Phishing
@@ -370552,6 +370586,7 @@ u|rxhyzuing.my.id|Phishing.Database|Phishing
 u|rxib.sui.shadamstoncollege.co.za|Phishing.Database|Phishing
 u|rxion.pqnsatfas.net|Phishing.Database|Phishing
 u|rxlaegcltsbjlrgshignzfobgf-dot-gl9393jan.uk.r.appspot.com|Phishing.Database|Phishing
+u|rxlee-35n-sdvi-b7nsd-11-10-2026-hh.pages.dev|OpenPhish|Phishing
 u|rxlensbuhiomhkdg-dot-millinium.ey.r.appspot.com|Phishing.Database|Phishing
 u|rxljcbtjv.icvkr0.cn|Phishing.Database|Phishing
 u|rxmedgeek.com|Phishing.Database|Phishing
@@ -370597,7 +370632,6 @@ u|ryantomesphotography.com|Phishing.Database|Phishing
 u|ryantransjogja.com|Phishing.Database|Phishing
 u|ryanvillezz.buzz|Phishing.Database|Phishing
 u|ryaty.xknloqz.cn|Phishing.Database|Phishing
-u|ryb-h29b.vercel.app|OpenPhish|Phishing
 u|rybakdom.ru|Phishing.Database|Phishing
 u|rybaripraha7.cz|Phishing.Database|Phishing
 u|rybarstroj.shop|Phishing.Database|Phishing
@@ -370878,7 +370912,6 @@ u|s.teamw.sbs|Phishing.Database|Phishing
 u|s.teamx.cfd|Phishing.Database|Phishing
 u|s.teamze.world|Phishing.Database|Phishing
 u|s.teamzj.com|Phishing.Database|Phishing
-u|s.teaqqe.homes/p/ehv-kje/jmencser|OpenPhish|Phishing
 u|s.ubyt.es|Phishing.Database|Phishing
 u|s.usetkwin.cloud|Phishing.Database|Phishing
 u|s.webaccess-alerts.net|Phishing.Database|Phishing
@@ -371139,6 +371172,7 @@ u|s5d1ffz7.mstph.com|Phishing.Database|Phishing
 u|s5eixf84sdez.allcleanbydee2.com|Phishing.Database|Phishing
 u|s5i3q.hp.gh-ss.com|Phishing.Database|Phishing
 u|s5i9a6pwlqd9fd8zmwyq60bg3-7oofi0-q1x0rvfssa-gkzhat6c0gk7pb.pages.dev|Phishing.Database|Phishing
+u|s5jfk-2gp-e8ef-w3ib5-11-10-2026-hh.pages.dev|OpenPhish|Phishing
 u|s5lv95-5000.fc-eu-0.pitcher.csb.app|Phishing.Database|Phishing
 u|s5method.com|Phishing.Database|Phishing
 u|s5ml.veritas.nossosupermercado.com|Phishing.Database|Phishing
@@ -371203,7 +371237,6 @@ u|s8nrd978mc84.s3.us-east-2.amazonaws.com|Phishing.Database|Phishing
 u|s8p7nyr.tokena-imapp.com|Phishing.Database|Phishing
 u|s8qtbywu.987691.co|Phishing.Database|Phishing
 u|s8v7x.mjt.lu|Phishing.Database|Phishing
-u|s8zx7-fjr-aex4-mbt1s-23-11-2026-aa.pages.dev|OpenPhish|Phishing
 u|s9-11-t-next-express-4vnjov3z4-no-country-c11-20-t-javareact.vercel.app|Phishing.Database|Phishing
 u|s9-toronto.accountservergroup.com|Phishing.Database|Phishing
 u|s9.rtinconarian.click|Phishing.Database|Phishing
@@ -375453,7 +375486,6 @@ u|secure-ndxaio-web-docs.pages.dev|Phishing.Database|Phishing
 u|secure-neetcoins.pages.dev|Phishing.Database|Phishing
 u|secure-netcoiins-app.pages.dev|Phishing.Database|Phishing
 u|secure-netcoins-login.pages.dev|Phishing.Database|Phishing
-u|secure-netcoins.weebly.com|OpenPhish|Phishing
 u|secure-netflix-verify.com|Phishing.Database|Phishing
 u|secure-netflix.vercel.app|Phishing.Database|Phishing
 u|secure-netlify-host-accounts-11.netlify.app|Phishing.Database|Phishing
@@ -375662,7 +375694,6 @@ u|security-lacamora.com|Phishing.Database|Phishing
 u|security-led-ger.live|Phishing.Database|Phishing
 u|security-patch-j7ny.vercel.app|Phishing.Database|Phishing
 u|security-privacy-case-meq9.vercel.app|Phishing.Database|Phishing
-u|security-server--godslovelogs29.replit.app/terms.html|OpenPhish|Phishing
 u|security-update.org|Phishing.Database|Phishing
 u|security.home-19.35-88-210-91.cprapid.com|Phishing.Database|Phishing
 u|security.home-69.44-223-65-141.cprapid.com|Phishing.Database|Phishing
@@ -375780,7 +375811,6 @@ u|send-8u9.pages.dev|Phishing.Database|Phishing
 u|send.attollo.com.au|Phishing.Database|Phishing
 u|sendbdorequest.generaterequest.workers.dev|Phishing.Database|Phishing
 u|sendfiend.com|Phishing.Database|Phishing
-u|sendfiend.com/rel/jdb8qseotk5pr1ng2tkl97hosz6ung5x|OpenPhish|Phishing
 u|sendpicz.com|Phishing.Database|Phishing
 u|sendungpackstation.live|Phishing.Database|Phishing
 u|senkanlar.com|Phishing.Database|Phishing
@@ -376263,7 +376293,6 @@ u|sharefile-skybest.pages.dev|Phishing.Database|Phishing
 u|sharefile.transitioneast.com|Phishing.Database|Phishing
 u|sharefile8.pages.dev|Phishing.Database|Phishing
 u|shareitbyaudrey.com|Phishing.Database|Phishing
-u|sharemyhtml.com/p/rx7vzwwcj0|OpenPhish|Phishing
 u|sharep-3254424235342353453.pages.dev|Phishing.Database|Phishing
 u|sharep0lnt-3289462387563487.pages.dev|Phishing.Database|Phishing
 u|sharepoint-32645543534534635.pages.dev|Phishing.Database|Phishing
@@ -376535,6 +376564,7 @@ u|shopees.duprata.com|Phishing.Database|Phishing
 u|shopees.mgcccj.com|Phishing.Database|Phishing
 u|shopeestoremy.shop|Phishing.Database|Phishing
 u|shopeewebmall.top|Phishing.Database|Phishing
+u|shopeexplore.cc|OpenPhish|Phishing
 u|shopfran.site|Phishing.Database|Phishing
 u|shopglobalmall.com|Phishing.Database|Phishing
 u|shopify-app.co.com|Phishing.Database|Phishing
@@ -376862,6 +376892,7 @@ u|site-5ze0o89jk.godaddysites.com|Phishing.Database|Phishing
 u|site-697j0mv4m.godaddysites.com|Phishing.Database|Phishing
 u|site-6tnpmlbev.godaddysites.com|Phishing.Database|Phishing
 u|site-89522d19-e9cd-4df1-84fa-5d2e5d12e66e-euw.azurewebsites.net|Phishing.Database|Phishing
+u|site-8sn246d9q.godaddysites.com|OpenPhish|Phishing
 u|site-929aihezf.godaddysites.com|Phishing.Database|Phishing
 u|site-94ey7rahp.godaddysites.com|Phishing.Database|Phishing
 u|site-966f22ibq.godaddysites.com|Phishing.Database|Phishing
@@ -376903,6 +376934,7 @@ u|site-krf6dpp2b.godaddysites.com|Phishing.Database|Phishing
 u|site-ledger-liv.pages.dev|Phishing.Database|Phishing
 u|site-ledgerlive.netlify.app|Phishing.Database|Phishing
 u|site-lh36mdgf9.godaddysites.com|Phishing.Database|Phishing
+u|site-lj9luvmk7.godaddysites.com|OpenPhish|Phishing
 u|site-ljx8fx7h1.godaddysites.com|Phishing.Database|Phishing
 u|site-m71481kq3.godaddysites.com|Phishing.Database|Phishing
 u|site-n9v2nx1jj4.godaddysites.com|Phishing.Database|Phishing
@@ -376998,6 +377030,7 @@ u|ska.cialisim.com|Phishing.Database|Phishing
 u|skagitvalleyhomes.com|Phishing.Database|Phishing
 u|skamble-123.github.io|Phishing.Database|Phishing
 u|skating--en-trezor.webflow.io|Phishing.Database|Phishing
+u|skavor-biz-pluntel-drimex.pages.dev|OpenPhish|Phishing
 u|skazki-olga-bogacheva.kz|Phishing.Database|Phishing
 u|skb3brp7p07iacnd.s3-website.ap-southeast-2.amazonaws.com|Phishing.Database|Phishing
 u|skbzfvi0u.localto.net|Phishing.Database|Phishing
@@ -377099,7 +377132,6 @@ u|slotsjjj.com|Phishing.Database|Phishing
 u|slotuna-1072.com|Phishing.Database|Phishing
 u|slow-spring-rapping.on-fleek.app|Phishing.Database|Phishing
 u|slru.top|Phishing.Database|Phishing
-u|sls-h29s.vercel.app|OpenPhish|Phishing
 u|slshop6.vip|Phishing.Database|Phishing
 u|sluggerts.azurewebsites.net|Phishing.Database|Phishing
 u|slum-meta-trim-biz.pages.dev|Phishing.Database|Phishing
@@ -377596,135 +377628,71 @@ u|sp.settings-opinions.com|Phishing.Database|Phishing
 u|sp.system-engineering.credit|Phishing.Database|Phishing
 u|sp.zhabite.com|Phishing.Database|Phishing
 u|sp117660.sitebeat.crazydomains.com|Phishing.Database|Phishing
-u|sp1ct10-bunlek-biz-zavqo-nemri.pages.dev|OpenPhish|Phishing
-u|sp1ct10-felzon-biz-qurmi-navto.pages.dev|OpenPhish|Phishing
-u|sp1ct10-gelrek-biz-vumri-kento.pages.dev|OpenPhish|Phishing
-u|sp1ct10-hunlek-biz-ravzo-qemti.pages.dev|OpenPhish|Phishing
-u|sp1ct10-kunval-biz-zorqo-melti.pages.dev|OpenPhish|Phishing
+u|sp12ct-pravlem-biz-hordik-zavmel.pages.dev|OpenPhish|Phishing
+u|sp13ct-vormek-biz-frazik-keldor.pages.dev|OpenPhish|Phishing
+u|sp1ct10-berral-biz-rumzo-kelti.pages.dev|OpenPhish|Phishing
+u|sp1ct10-furval-biz-lumri-zavqo.pages.dev|OpenPhish|Phishing
+u|sp1ct10-gavval-biz-melri-zento.pages.dev|OpenPhish|Phishing
+u|sp1ct10-helral-biz-rumqi-zento.pages.dev|OpenPhish|Phishing
+u|sp1ct10-junrek-biz-rumzo-pelti.pages.dev|OpenPhish|Phishing
+u|sp20ct10-melviro-biz-tunako.pages.dev/send_appeal_request|OpenPhish|Phishing
 u|sp245995.sitebeat.crazydomains.com|Phishing.Database|Phishing
+u|sp28ct11-zorkelo-biz-kavmari-d5k.pages.dev|OpenPhish|Phishing
+u|sp30ct-qemur-biz-zalix-novad.pages.dev|OpenPhish|Phishing
 u|sp401527.sitebeat.crazydomains.com|Phishing.Database|Phishing
 u|sp483944.sitebeat.crazydomains.com|Phishing.Database|Phishing
-u|sp5ct12-darzumi-biz.pages.dev|OpenPhish|Phishing
-u|sp5ct12-davkelo-biz.pages.dev|OpenPhish|Phishing
-u|sp5ct12-davmelo-biz.pages.dev|OpenPhish|Phishing
-u|sp5ct12-davzori-biz.pages.dev|OpenPhish|Phishing
-u|sp5ct12-dazvako-biz.pages.dev|OpenPhish|Phishing
-u|sp5ct12-dazvori-biz.pages.dev|OpenPhish|Phishing
-u|sp5ct12-dazvuni-biz.pages.dev|OpenPhish|Phishing
-u|sp5ct12-delmori-biz-db8.pages.dev|OpenPhish|Phishing
-u|sp5ct12-dormazi-biz.pages.dev|OpenPhish|Phishing
-u|sp5ct12-dorvuni-biz.pages.dev|OpenPhish|Phishing
-u|sp5ct12-dulmelo-biz.pages.dev|OpenPhish|Phishing
-u|sp5ct12-dulzelo-biz.pages.dev|OpenPhish|Phishing
-u|sp5ct12-durmeko-biz.pages.dev|OpenPhish|Phishing
-u|sp5ct12-durvani-biz.pages.dev|OpenPhish|Phishing
-u|sp5ct12-durvuni-biz.pages.dev|OpenPhish|Phishing
-u|sp5ct12-kavmori-biz-bgo.pages.dev|OpenPhish|Phishing
-u|sp5ct12-kazmelo-biz-752.pages.dev|OpenPhish|Phishing
-u|sp5ct12-kazmero-biz-94h.pages.dev|OpenPhish|Phishing
-u|sp5ct12-kazmuri-biz.pages.dev|OpenPhish|Phishing
-u|sp5ct12-kelmako-biz.pages.dev|OpenPhish|Phishing
-u|sp5ct12-kelmori-biz.pages.dev|OpenPhish|Phishing
-u|sp5ct12-kelvori-biz.pages.dev|OpenPhish|Phishing
-u|sp5ct12-kelvuno-biz.pages.dev|OpenPhish|Phishing
-u|sp5ct12-kervulo-biz.pages.dev|OpenPhish|Phishing
-u|sp5ct12-kolzumo-biz.pages.dev|OpenPhish|Phishing
-u|sp5ct12-kormavo-biz.pages.dev|OpenPhish|Phishing
-u|sp5ct12-kormelo-biz.pages.dev|OpenPhish|Phishing
-u|sp5ct12-kormuni-biz.pages.dev|OpenPhish|Phishing
-u|sp5ct12-korvumo-biz.pages.dev|OpenPhish|Phishing
-u|sp5ct12-korzavi-biz.pages.dev|OpenPhish|Phishing
-u|sp5ct12-kulmavo-biz.pages.dev|OpenPhish|Phishing
-u|sp5ct12-kulvako-biz.pages.dev|OpenPhish|Phishing
-u|sp5ct12-kulzavo-biz.pages.dev|OpenPhish|Phishing
-u|sp5ct12-kurvelo-biz.pages.dev|OpenPhish|Phishing
-u|sp5ct12-kurvuni-biz.pages.dev|OpenPhish|Phishing
-u|sp5ct12-larkavo-biz.pages.dev|OpenPhish|Phishing
-u|sp5ct12-lavzuni-biz.pages.dev|OpenPhish|Phishing
-u|sp5ct12-lomkelo-biz.pages.dev|OpenPhish|Phishing
-u|sp5ct12-lomvori-biz.pages.dev|OpenPhish|Phishing
-u|sp5ct12-lormeko-biz.pages.dev|OpenPhish|Phishing
-u|sp5ct12-lovzari-biz.pages.dev|OpenPhish|Phishing
-u|sp5ct12-lumkori-biz.pages.dev|OpenPhish|Phishing
-u|sp5ct12-lumkuni-biz.pages.dev|OpenPhish|Phishing
-u|sp5ct12-lumrako-biz.pages.dev|OpenPhish|Phishing
-u|sp5ct12-lumvero-biz.pages.dev|OpenPhish|Phishing
-u|sp5ct12-lumvori-biz.pages.dev|OpenPhish|Phishing
-u|sp5ct12-lumzori-biz.pages.dev|OpenPhish|Phishing
-u|sp5ct12-lurkavi-biz.pages.dev|OpenPhish|Phishing
-u|sp5ct12-lurvori-biz-b50.pages.dev|OpenPhish|Phishing
-u|sp5ct12-malkuni-biz-b1f.pages.dev|OpenPhish|Phishing
-u|sp5ct12-markuvo-biz.pages.dev|OpenPhish|Phishing
-u|sp5ct12-mavkelo-biz-dul.pages.dev|OpenPhish|Phishing
-u|sp5ct12-mavkelo-biz.pages.dev|OpenPhish|Phishing
-u|sp5ct12-mavkori-biz-4g7.pages.dev|OpenPhish|Phishing
-u|sp5ct12-mavkori-biz-a67.pages.dev|OpenPhish|Phishing
-u|sp5ct12-mavzaro-biz.pages.dev|OpenPhish|Phishing
-u|sp5ct12-mavzuni-biz.pages.dev|OpenPhish|Phishing
-u|sp5ct12-melvuko-biz.pages.dev|OpenPhish|Phishing
-u|sp5ct12-mervelo-biz.pages.dev|OpenPhish|Phishing
-u|sp5ct12-mervzelo-biz.pages.dev|OpenPhish|Phishing
-u|sp5ct12-molzari-biz.pages.dev|OpenPhish|Phishing
-u|sp5ct12-morzavi-biz.pages.dev|OpenPhish|Phishing
-u|sp5ct12-morzelo-biz.pages.dev|OpenPhish|Phishing
-u|sp5ct12-mulkelo-biz-dk4.pages.dev|OpenPhish|Phishing
-u|sp5ct12-mulzari-biz.pages.dev|OpenPhish|Phishing
-u|sp5ct12-murkelu-biz.pages.dev|OpenPhish|Phishing
-u|sp5ct12-murvani-biz.pages.dev|OpenPhish|Phishing
-u|sp5ct12-murvazo-biz.pages.dev|OpenPhish|Phishing
-u|sp5ct12-muzvari-biz.pages.dev|OpenPhish|Phishing
-u|sp5ct12-ranzelo-biz-2k7.pages.dev|OpenPhish|Phishing
-u|sp5ct12-ravkeli-biz.pages.dev|OpenPhish|Phishing
-u|sp5ct12-ravkuni-biz.pages.dev|OpenPhish|Phishing
-u|sp5ct12-ravlavi-biz.pages.dev|OpenPhish|Phishing
-u|sp5ct12-ravlori-biz.pages.dev|OpenPhish|Phishing
-u|sp5ct12-ravmori-biz.pages.dev|OpenPhish|Phishing
-u|sp5ct12-ravzumi-biz-ebr.pages.dev|OpenPhish|Phishing
-u|sp5ct12-ravzuni-biz-4z4.pages.dev|OpenPhish|Phishing
-u|sp5ct12-rulvemi-biz-b90.pages.dev|OpenPhish|Phishing
-u|sp5ct12-rulzavo-biz.pages.dev|OpenPhish|Phishing
-u|sp5ct12-rumzari-biz-bgt.pages.dev|OpenPhish|Phishing
-u|sp5ct12-rumzavo-biz-41z.pages.dev|OpenPhish|Phishing
-u|sp5ct12-vankelo-biz-bym.pages.dev|OpenPhish|Phishing
-u|sp5ct12-vankori-biz.pages.dev|OpenPhish|Phishing
-u|sp5ct12-varkavo-biz-cw9.pages.dev|OpenPhish|Phishing
-u|sp5ct12-varkelo-biz-bbz.pages.dev|OpenPhish|Phishing
-u|sp5ct12-varkori-biz.pages.dev|OpenPhish|Phishing
-u|sp5ct12-varkuni-biz-776.pages.dev|OpenPhish|Phishing
-u|sp5ct12-vazmero-biz.pages.dev|OpenPhish|Phishing
-u|sp5ct12-velmuko-biz.pages.dev|OpenPhish|Phishing
-u|sp5ct12-vemkalo-biz.pages.dev|OpenPhish|Phishing
-u|sp5ct12-vemkori-biz.pages.dev|OpenPhish|Phishing
-u|sp5ct12-vemkuni-biz-44b.pages.dev|OpenPhish|Phishing
-u|sp5ct12-vemlako-biz.pages.dev|OpenPhish|Phishing
-u|sp5ct12-vemluko-biz.pages.dev|OpenPhish|Phishing
-u|sp5ct12-vorkalo-biz.pages.dev|OpenPhish|Phishing
-u|sp5ct12-vorkavo-biz.pages.dev|OpenPhish|Phishing
-u|sp5ct12-vorkemi-biz.pages.dev|OpenPhish|Phishing
-u|sp5ct12-vulmari-biz.pages.dev|OpenPhish|Phishing
-u|sp5ct12-vulzari-biz.pages.dev|OpenPhish|Phishing
-u|sp5ct12-zalvuni-biz.pages.dev|OpenPhish|Phishing
-u|sp5ct12-zankuni-biz.pages.dev|OpenPhish|Phishing
-u|sp5ct12-zavkelo-biz-932.pages.dev|OpenPhish|Phishing
-u|sp5ct12-zavkelo-biz.pages.dev|OpenPhish|Phishing
-u|sp5ct12-zavkori-biz-65g.pages.dev|OpenPhish|Phishing
-u|sp5ct12-zavkumo-biz.pages.dev|OpenPhish|Phishing
-u|sp5ct12-zavkuni-biz.pages.dev|OpenPhish|Phishing
-u|sp5ct12-zavlori-biz.pages.dev|OpenPhish|Phishing
-u|sp5ct12-zavmelo-biz.pages.dev|OpenPhish|Phishing
-u|sp5ct12-zemlavo-biz.pages.dev|OpenPhish|Phishing
-u|sp5ct12-zermavi-biz-cvz.pages.dev|OpenPhish|Phishing
-u|sp5ct12-zolmavi-biz.pages.dev|OpenPhish|Phishing
-u|sp5ct12-zorkavo-biz.pages.dev|OpenPhish|Phishing
-u|sp5ct12-zorkelo-biz-5yy.pages.dev|OpenPhish|Phishing
-u|sp5ct12-zorkuni-biz-crr.pages.dev|OpenPhish|Phishing
-u|sp5ct12-zorkuni-biz.pages.dev|OpenPhish|Phishing
-u|sp5ct12-zulvani-biz.pages.dev|OpenPhish|Phishing
-u|sp5ct12-zumkelo-biz.pages.dev|OpenPhish|Phishing
-u|sp5ct12-zumzelo-biz.pages.dev|OpenPhish|Phishing
-u|sp5ct12-zurmavi-biz.pages.dev|OpenPhish|Phishing
-u|sp5ct12-zurvelo-biz.pages.dev|OpenPhish|Phishing
-u|sp5ct12-zuvmari-biz.pages.dev|OpenPhish|Phishing
+u|sp5ct12-davzelo-biz-2u2.pages.dev|OpenPhish|Phishing
+u|sp5ct12-dazlumo-biz.pages.dev|OpenPhish|Phishing
+u|sp5ct12-dormavi-biz-efw.pages.dev|OpenPhish|Phishing
+u|sp5ct12-durvako-biz-a24.pages.dev|OpenPhish|Phishing
+u|sp5ct12-kazmero-biz-1j8.pages.dev|OpenPhish|Phishing
+u|sp5ct12-kazvori-biz-epb.pages.dev|OpenPhish|Phishing
+u|sp5ct12-kazvumo-biz-3xx.pages.dev|OpenPhish|Phishing
+u|sp5ct12-kelvori-biz-cy7.pages.dev|OpenPhish|Phishing
+u|sp5ct12-kelvumo-biz.pages.dev|OpenPhish|Phishing
+u|sp5ct12-kelzari-biz-9v6.pages.dev|OpenPhish|Phishing
+u|sp5ct12-kormari-biz-9o8.pages.dev|OpenPhish|Phishing
+u|sp5ct12-kormavo-biz-f4v.pages.dev|OpenPhish|Phishing
+u|sp5ct12-kormlavi-biz.pages.dev|OpenPhish|Phishing
+u|sp5ct12-kormuko-biz.pages.dev|OpenPhish|Phishing
+u|sp5ct12-lavzori-biz-91o.pages.dev|OpenPhish|Phishing
+u|sp5ct12-lomvumo-biz.pages.dev|OpenPhish|Phishing
+u|sp5ct12-lorkavi-biz-jfh.pages.dev|OpenPhish|Phishing
+u|sp5ct12-lumzuni-biz.pages.dev/submit_to_business?welcome=1276010202263263&sttnap=1276010202263263&class_namenap=financial+consulting+shb|OpenPhish|Phishing
+u|sp5ct12-lurmero-biz-8g4.pages.dev|OpenPhish|Phishing
+u|sp5ct12-lurmero-biz-mwu.pages.dev|OpenPhish|Phishing
+u|sp5ct12-lurvemi-biz.pages.dev|OpenPhish|Phishing
+u|sp5ct12-lurvumo-biz.pages.dev|OpenPhish|Phishing
+u|sp5ct12-mavkori-biz-3wl.pages.dev|OpenPhish|Phishing
+u|sp5ct12-mervelo-biz-eef.pages.dev|OpenPhish|Phishing
+u|sp5ct12-molmero-biz.pages.dev|OpenPhish|Phishing
+u|sp5ct12-molzavi-biz-cvx.pages.dev|OpenPhish|Phishing
+u|sp5ct12-molzelo-biz-r2z.pages.dev|OpenPhish|Phishing
+u|sp5ct12-ravkumo-biz-2ty.pages.dev|OpenPhish|Phishing
+u|sp5ct12-ravkumo-biz-9w4.pages.dev|OpenPhish|Phishing
+u|sp5ct12-ravmari-biz.pages.dev|OpenPhish|Phishing
+u|sp5ct12-ravmuko-biz-p57.pages.dev|OpenPhish|Phishing
+u|sp5ct12-rulmero-biz-6dt.pages.dev|OpenPhish|Phishing
+u|sp5ct12-rulvumo-biz.pages.dev|OpenPhish|Phishing
+u|sp5ct12-rulzori-biz-egr.pages.dev|OpenPhish|Phishing
+u|sp5ct12-rumzavi-biz-al8.pages.dev|OpenPhish|Phishing
+u|sp5ct12-varkumo-biz-9ol.pages.dev|OpenPhish|Phishing
+u|sp5ct12-vazluko-biz-bhw.pages.dev|OpenPhish|Phishing
+u|sp5ct12-vazluko-biz.pages.dev|OpenPhish|Phishing
+u|sp5ct12-vazmari-biz-178.pages.dev|OpenPhish|Phishing
+u|sp5ct12-vazmuko-biz-5ii.pages.dev|OpenPhish|Phishing
+u|sp5ct12-vulkmero-biz.pages.dev|OpenPhish|Phishing
+u|sp5ct12-vulkori-biz.pages.dev|OpenPhish|Phishing
+u|sp5ct12-vulkzari-biz.pages.dev|OpenPhish|Phishing
+u|sp5ct12-zalvori-biz-0wm.pages.dev|OpenPhish|Phishing
+u|sp5ct12-zalvuko-biz-7xy.pages.dev|OpenPhish|Phishing
+u|sp5ct12-zavkeli-biz.pages.dev|OpenPhish|Phishing
+u|sp5ct12-zavlumo-biz.pages.dev|OpenPhish|Phishing
+u|sp5ct12-zavmuko-biz-c88.pages.dev|OpenPhish|Phishing
+u|sp5ct12-zavzari-biz.pages.dev|OpenPhish|Phishing
+u|sp5ct12-zermavi-biz.pages.dev|OpenPhish|Phishing
+u|sp5ct12-zermuko-biz-cbg.pages.dev|OpenPhish|Phishing
+u|sp5ct12-zermuko-biz-chh.pages.dev|OpenPhish|Phishing
 u|sp668002.sitebeat.crazydomains.com|Phishing.Database|Phishing
 u|sp67195.sitebeat.crazydomains.com|Phishing.Database|Phishing
 u|sp839895.sitebeat.crazydomains.com|Phishing.Database|Phishing
@@ -377777,7 +377745,6 @@ u|sparshzalwade.github.io|Phishing.Database|Phishing
 u|spartancontrols.directsmailsolution.com|Phishing.Database|Phishing
 u|spb-schoenfelder-planen-beraten.de|Phishing.Database|Phishing
 u|spbvdxt.cn|Phishing.Database|Phishing
-u|spct-norquaventharium-1biz1-dramexolantis-xelzorianthus.pages.dev|OpenPhish|Phishing
 u|speak.careers|Phishing.Database|Phishing
 u|spec-ntm5eaa.weeblysite.com|Phishing.Database|Phishing
 u|specchiomagico.eu|Phishing.Database|Phishing
@@ -377941,6 +377908,7 @@ u|sppage297.firebaseapp.com|Phishing.Database|Phishing
 u|spragueroofingco.com|Phishing.Database|Phishing
 u|spraytanexpress.info|Phishing.Database|Phishing
 u|sprightly-still-2f3726.netlify.app|Phishing.Database|Phishing
+u|spring-dust-0647.violetjohannajsgodm0740.workers.dev/help|OpenPhish|Phishing
 u|spring-glitter-e38d.e36osck8.workers.dev|Phishing.Database|Phishing
 u|spring-pond-4903.fly.dev|Phishing.Database|Phishing
 u|spring.frestaici.ru.com|Phishing.Database|Phishing
@@ -379635,7 +379603,6 @@ u|steemcommunty.com|Phishing.Database|Phishing
 u|steemcomnmunity.com|Phishing.Database|Phishing
 u|steemcomrnuinty.com|Phishing.Database|Phishing
 u|steep-panoramic-iguanodon.glitch.me|Phishing.Database|Phishing
-u|steep-thunder-b4f3.dirigeantadmin.workers.dev|OpenPhish|Phishing
 u|stefneyv.com|Phishing.Database|Phishing
 u|steklosila.com.ua|Phishing.Database|Phishing
 u|stellar-buy.com|Phishing.Database|Phishing
@@ -380120,7 +380087,6 @@ u|suhana1849.github.io|Phishing.Database|Phishing
 u|suhasmali12.github.io|Phishing.Database|Phishing
 u|suhu247.com|Phishing.Database|Phishing
 u|suhuxiy.com|Phishing.Database|Phishing
-u|suhuyuan.com|OpenPhish|Phishing
 u|suhzeet.github.io|Phishing.Database|Phishing
 u|suiite-trexuuerio.webflow.io|Phishing.Database|Phishing
 u|suiiten--io--trezor.webflow.io|Phishing.Database|Phishing
@@ -380687,6 +380653,7 @@ u|supports16.agency-partner-management.com|Phishing.Database|Phishing
 u|supports6.agency-partner-management.com|Phishing.Database|Phishing
 u|supportscontact.com|Phishing.Database|Phishing
 u|supportservice23145.weebly.com|Phishing.Database|Phishing
+u|supportsite.help/uvc|OpenPhish|Phishing
 u|supporttalktalk12.weebly.com|Phishing.Database|Phishing
 u|supporttechs.info|Phishing.Database|Phishing
 u|suppot-cs-tem-c656.vercel.app|Phishing.Database|Phishing
@@ -381993,7 +381960,6 @@ u|tejasanandyou2b.github.io|Phishing.Database|Phishing
 u|tejasri3125.github.io|Phishing.Database|Phishing
 u|tejaswi416.github.io|Phishing.Database|Phishing
 u|tejaswiiiiiisen.github.io|Phishing.Database|Phishing
-u|tejaswiiiiiisen.github.io/netflixx-|OpenPhish|Phishing
 u|tejaswini-ganji.github.io|Phishing.Database|Phishing
 u|tejaswini644.github.io|Phishing.Database|Phishing
 u|tekdk.weebly.com|Phishing.Database|Phishing
@@ -382334,6 +382300,7 @@ u|tezr-wallet-eng.pages.dev|Phishing.Database|Phishing
 u|tezrhatwared.webflow.io|Phishing.Database|Phishing
 u|tf2connection.com|Phishing.Database|Phishing
 u|tf5edq7h.pages.dev|Phishing.Database|Phishing
+u|tf65g-zg1-r1oy-ovcd8-22-11-2026-aa.pages.dev|OpenPhish|Phishing
 u|tfeaturlyin.top|Phishing.Database|Phishing
 u|tffwadafil.online|Phishing.Database|Phishing
 u|tffwadafil.shop|Phishing.Database|Phishing
@@ -382554,7 +382521,6 @@ u|thx9a.cxvzbc.com|Phishing.Database|Phishing
 u|thytrtg.duckdns.org|Phishing.Database|Phishing
 u|ti6ktopshop.com|Phishing.Database|Phishing
 u|tiana-ahmmie.weeblysite.com|Phishing.Database|Phishing
-u|tiawan2345.vercel.app|OpenPhish|Phishing
 u|tibanova.co.tz|Phishing.Database|Phishing
 u|tiberiasmedia.com|Phishing.Database|Phishing
 u|tibriddeludau.vercel.app|Phishing.Database|Phishing
@@ -382911,7 +382877,6 @@ u|tkmcag.cn|Phishing.Database|Phishing
 u|tkml1.fit|Phishing.Database|Phishing
 u|tknowshop-01.top|Phishing.Database|Phishing
 u|tknowshop-03.top|Phishing.Database|Phishing
-u|tko-h29o.vercel.app|OpenPhish|Phishing
 u|tko.swa.mybluehost.me|Phishing.Database|Phishing
 u|tkorderpro.com|Phishing.Database|Phishing
 u|tkpopp.cfd|Phishing.Database|Phishing
@@ -383041,7 +383006,6 @@ u|to-ki.click|Phishing.Database|Phishing
 u|to-ki.fun|Phishing.Database|Phishing
 u|to-ndaxlogi-ca.webflow.io|Phishing.Database|Phishing
 u|toagad.com|Phishing.Database|Phishing
-u|toajay-in.github.io/netflix-clone|OpenPhish|Phishing
 u|tobeblast.github.io|Phishing.Database|Phishing
 u|tochfreyuiwfwughpq4yuruiiwowoijkeo.pages.dev|Phishing.Database|Phishing
 u|tocken.im|Phishing.Database|Phishing
@@ -383274,6 +383238,7 @@ u|tpwallet.pro|Phishing.Database|Phishing
 u|tq13axznsztcbvium4sc8l4dkii0srpvabxnhgu.examination.awkum.web.pk|Phishing.Database|Phishing
 u|tqa.wawpp.icu|Phishing.Database|Phishing
 u|tqace.zfjod.ru|Phishing.Database|Phishing
+u|tqbrp72kfly-ncynfpdr-9e4a0b-jz555c.pages.dev|OpenPhish|Phishing
 u|tqfgq1c6a.hughesconsultinggrp.com|Phishing.Database|Phishing
 u|tqpdztokje.duckdns.org|Phishing.Database|Phishing
 u|tqploajskg.duckdns.org|Phishing.Database|Phishing
@@ -384338,6 +384303,7 @@ u|trizorwollot.webflow.io|Phishing.Database|Phishing
 u|trk-b.prica.top|Phishing.Database|Phishing
 u|trkamu.net|Phishing.Database|Phishing
 u|trko0lazxi.azurewebsites.net|Phishing.Database|Phishing
+u|trlnwl.ink|OpenPhish|Phishing
 u|trmaliye.org|Phishing.Database|Phishing
 u|trmaliyeceza.org|Phishing.Database|Phishing
 u|trmaliyetc.org|Phishing.Database|Phishing
@@ -384598,6 +384564,7 @@ u|trzorwllet-start.webflow.io|Phishing.Database|Phishing
 u|trzosuiteapp-cdn.typedream.app|Phishing.Database|Phishing
 u|trzr---wallett.pages.dev|Phishing.Database|Phishing
 u|trzr-en-user.pages.dev|Phishing.Database|Phishing
+u|trzr-io--guide.pages.dev/robots.txt|OpenPhish|Phishing
 u|trzr-io-bridge-guide.pages.dev|Phishing.Database|Phishing
 u|trzr-io-strtt.pages.dev|Phishing.Database|Phishing
 u|trzr-iostart.webflow.io|Phishing.Database|Phishing
@@ -384853,7 +384820,6 @@ u|tyziqvgr.xyz|Phishing.Database|Phishing
 u|tyzoyrwallet.webflow.io|Phishing.Database|Phishing
 u|tz-55100-365.com|Phishing.Database|Phishing
 u|tz.365kjump.cc|Phishing.Database|Phishing
-u|tz79.github.io/netflix-homepage-clone|OpenPhish|Phishing
 u|tzb.soundestlink.com|Phishing.Database|Phishing
 u|tzer-wallet-eng.pages.dev|Phishing.Database|Phishing
 u|tzerwuc7f.nfjuuztg.es|Phishing.Database|Phishing
@@ -384895,7 +384861,6 @@ u|u53y.xyz|Phishing.Database|Phishing
 u|u61t.xyz|Phishing.Database|Phishing
 u|u68q.xyz|Phishing.Database|Phishing
 u|u69a.xyz|Phishing.Database|Phishing
-u|u6ox3-5if-rcyc-vrf3a-09-10-2026-aa.pages.dev|OpenPhish|Phishing
 u|u6p.waakwaastsapp.top|Phishing.Database|Phishing
 u|u6th7u.bsfff.es|Phishing.Database|Phishing
 u|u6tlc.cxcdmqs.ru|Phishing.Database|Phishing
@@ -385222,12 +385187,12 @@ u|underattlite.weebly.com|Phishing.Database|Phishing
 u|understood-local-manage-37812645.vercel.app|Phishing.Database|Phishing
 u|undian-fstfl.biz.id|Phishing.Database|Phishing
 u|undian-kupon4.gratis2025.my.id|Phishing.Database|Phishing
-u|undian-shopee-787.blogspot.com|OpenPhish|Phishing
 u|undwc.framer.website|Phishing.Database|Phishing
 u|uneekmusic.com|Phishing.Database|Phishing
 u|uneeqston.github.io|Phishing.Database|Phishing
 u|unequaled-marmalade-thought.glitch.me|Phishing.Database|Phishing
 u|uneven-third-booklet.glitch.me|Phishing.Database|Phishing
+u|unevu-k3m-g75s-m4r7u-21-11-2026-aa.pages.dev|OpenPhish|Phishing
 u|unfazed-akash.github.io|Phishing.Database|Phishing
 u|unfuegoverde.com.ar|Phishing.Database|Phishing
 u|ungu.in|Phishing.Database|Phishing
@@ -385365,7 +385330,6 @@ u|up-trezor-hardware.teachable.com|Phishing.Database|Phishing
 u|upadhyayabhi9173.github.io|Phishing.Database|Phishing
 u|upbe684makler.b-cdn.net|Phishing.Database|Phishing
 u|upbeat-elion.34-125-197-109.plesk.page|Phishing.Database|Phishing
-u|upcmailfred.jimdofree.com|OpenPhish|Phishing
 u|upd8boxing.netlify.app|Phishing.Database|Phishing
 u|updasecuchrser.wpenginepowered.com|Phishing.Database|Phishing
 u|updatamzsupportaccouns-amzservicsstetadsr.work.gd|Phishing.Database|Phishing
@@ -385803,7 +385767,6 @@ u|usaphold-loguin-io.godaddysites.com|Phishing.Database|Phishing
 u|usarubinn-hood-logi.godaddysites.com|Phishing.Database|Phishing
 u|usastampsales.com|Phishing.Database|Phishing
 u|usataxirs.us|Phishing.Database|Phishing
-u|usb-h29b.vercel.app|OpenPhish|Phishing
 u|usb-relay.com|Phishing.Database|Phishing
 u|usbfsaopas.com|Phishing.Database|Phishing
 u|usbnkn0nlinemsgs.weebly.com|Phishing.Database|Phishing
@@ -387287,7 +387250,9 @@ u|v.tikobildirim.com|Phishing.Database|Phishing
 u|v.xcport.web.id|Phishing.Database|Phishing
 u|v.zhouazhou.workers.dev|Phishing.Database|Phishing
 u|v0-new-project-ba9dwse2ci7.vercel.app|Phishing.Database|Phishing
+u|v0-rebrand-to-coinbase.vercel.app|OpenPhish|Phishing
 u|v03k.xyz|Phishing.Database|Phishing
+u|v0k7g-59r-l3rx-48klo-12-10-2026-hh.pages.dev|OpenPhish|Phishing
 u|v1-ledgercomstart.netlify.app|Phishing.Database|Phishing
 u|v1-ledgerlive.netlify.app|Phishing.Database|Phishing
 u|v1-livewallet.netlify.app|Phishing.Database|Phishing
@@ -387461,8 +387426,6 @@ u|vanshpathare.github.io|Phishing.Database|Phishing
 u|vantagensappx.com|Phishing.Database|Phishing
 u|vantellaofficial.com|Phishing.Database|Phishing
 u|vantix.sbs|Phishing.Database|Phishing
-u|vaochinh-100.vercel.app|OpenPhish|Phishing
-u|vaochinh-100.vercel.app/verify.html|OpenPhish|Phishing
 u|vaoesporte.com|Phishing.Database|Phishing
 u|vaqtoataejeka.vercel.app|Phishing.Database|Phishing
 u|varaprasadchinta25.github.io|Phishing.Database|Phishing
@@ -387477,6 +387440,7 @@ u|varsri24.github.io|Phishing.Database|Phishing
 u|varunzz.github.io|Phishing.Database|Phishing
 u|vasanthkumar54.github.io|Phishing.Database|Phishing
 u|vasia-vasia.github.io|Phishing.Database|Phishing
+u|vaskrid-biz-plorvane-muntel.pages.dev|OpenPhish|Phishing
 u|vast-integration.com|Phishing.Database|Phishing
 u|vastlightav.vercel.app|Phishing.Database|Phishing
 u|vasundhara-singh0911.github.io|Phishing.Database|Phishing
@@ -387493,6 +387457,7 @@ u|vavcabira.vercel.app|Phishing.Database|Phishing
 u|vavxvpro.icu|Phishing.Database|Phishing
 u|vayv.top|Phishing.Database|Phishing
 u|vayvsplajh.duckdns.org|Phishing.Database|Phishing
+u|vazmero-lurkavi-molzelo.pages.dev|OpenPhish|Phishing
 u|vazxusokki.duckdns.org|Phishing.Database|Phishing
 u|vbaxxupgon.duckdns.org|Phishing.Database|Phishing
 u|vbbajs.weeblysite.com|Phishing.Database|Phishing
@@ -387554,6 +387519,8 @@ u|velazquezinc.com|Phishing.Database|Phishing
 u|velazqur.store|Phishing.Database|Phishing
 u|veliboss.cc|Phishing.Database|Phishing
 u|velin.network-resource-zone.com|Phishing.Database|Phishing
+u|velkor-jyrex-29n11.pages.dev/appeals/appeals/submit-appeal-form/returnappeals/submit-appeal-form/return|OpenPhish|Phishing
+u|velkor-jyrex-29n11.pages.dev/appeals/submit-appeal-form/returnappeals/submit-appeal-form/return|OpenPhish|Phishing
 u|vellireucebi.vercel.app|Phishing.Database|Phishing
 u|velodrome.finance-superchain.net|Phishing.Database|Phishing
 u|velodrome.velo-main.net|Phishing.Database|Phishing
@@ -387571,15 +387538,20 @@ u|velvety-bombolone-38041a.netlify.app|Phishing.Database|Phishing
 u|velvety-genie-dc42e8.netlify.app|Phishing.Database|Phishing
 u|velvety-travesseiro-c3c913.netlify.app|Phishing.Database|Phishing
 u|velyth-haven.pages.dev|Phishing.Database|Phishing
+u|vemkavi-mavzuko-rumvori.pages.dev|OpenPhish|Phishing
 u|vendamaisnashopee.com.br|Phishing.Database|Phishing
+u|vendedorcarteiraolx.online|OpenPhish|Phishing
 u|venerable-alpaca-7964f7.netlify.app|Phishing.Database|Phishing
 u|venerbaal.netlify.app|Phishing.Database|Phishing
 u|venetor.netlify.app|Phishing.Database|Phishing
 u|veneury.github.io|Phishing.Database|Phishing
+u|venfuro-mpt-qelzani-h8d5ka74.pages.dev|OpenPhish|Phishing
 u|venkatprasad007.github.io|Phishing.Database|Phishing
 u|venkiteshns.github.io|Phishing.Database|Phishing
 u|venom766.github.io|Phishing.Database|Phishing
 u|venox-trylek-syvol.pages.dev|Phishing.Database|Phishing
+u|venqaro-mpt-vulfeni-h5d6ka92.pages.dev|OpenPhish|Phishing
+u|venqaro-mpt-zulfeni-h7d3ka68.pages.dev|OpenPhish|Phishing
 u|ventajo.sbs|Phishing.Database|Phishing
 u|ventaselcerrito.com|Phishing.Database|Phishing
 u|venthra-haven.pages.dev|Phishing.Database|Phishing
@@ -387587,6 +387559,7 @@ u|venthrail-haven.pages.dev|Phishing.Database|Phishing
 u|ventk.com|Phishing.Database|Phishing
 u|ventra-lymos-biz-xavren-trokla.pages.dev|Phishing.Database|Phishing
 u|venzeeofficial.id|Phishing.Database|Phishing
+u|venzuri-mpt-qafmelo-p7d5ka92.pages.dev|OpenPhish|Phishing
 u|ver1fyauth.weeblysite.com|Phishing.Database|Phishing
 u|verarbeitungsschritt.info|Phishing.Database|Phishing
 u|vercanorv.vercel.app|Phishing.Database|Phishing
@@ -387598,7 +387571,6 @@ u|vercela9849124cffb7911.vercel.app|Phishing.Database|Phishing
 u|vercellsanane.vercel.app|Phishing.Database|Phishing
 u|vercenl.vercel.app|Phishing.Database|Phishing
 u|verceno.vercel.app|Phishing.Database|Phishing
-u|verdant-melomakarona-6fd754.netlify.app|OpenPhish|Phishing
 u|verdtrdmakesense.vercel.app|Phishing.Database|Phishing
 u|verefication.com|Phishing.Database|Phishing
 u|vereficator.github.io|Phishing.Database|Phishing
@@ -387877,7 +387849,6 @@ u|viewfile.b-cdn.net|Phishing.Database|Phishing
 u|viewnetportaluk.shop|Phishing.Database|Phishing
 u|views-auth-cryptoapp.webflow.io|Phishing.Database|Phishing
 u|views-helps.business-minagne.com|Phishing.Database|Phishing
-u|viewsdocus.sbs|OpenPhish|Phishing
 u|vigamed.net|Phishing.Database|Phishing
 u|vigilant-fermi.13-93-165-215.plesk.page|Phishing.Database|Phishing
 u|vignanapeetham.in|Phishing.Database|Phishing
@@ -388140,6 +388111,7 @@ u|vnkucoin.vip|Phishing.Database|Phishing
 u|vnoterecording-101540.weeblysite.com|Phishing.Database|Phishing
 u|vobt-bmmanager499737.vercel.app|Phishing.Database|Phishing
 u|vocal-squirrel-f5b14b.netlify.app|Phishing.Database|Phishing
+u|vodafone-demo-01.srv-07.maxifi.net/?lang=cs|OpenPhish|Phishing
 u|vodafone-internet.it|Phishing.Database|Phishing
 u|vodafone-lauf.de|Phishing.Database|Phishing
 u|vodafone.com-loj.vip|Phishing.Database|Phishing
@@ -388149,8 +388121,6 @@ u|vodamailss.weebly.com|Phishing.Database|Phishing
 u|vodapts.cc|Phishing.Database|Phishing
 u|vodpool.ga|Phishing.Database|Phishing
 u|voelljtdh.localto.net|Phishing.Database|Phishing
-u|voi-amexx.vercel.app|OpenPhish|Phishing
-u|voi-amexx.vercel.app/verify.html|OpenPhish|Phishing
 u|voiceconnectsrvice.sacredlotusyoga.net|Phishing.Database|Phishing
 u|voicemail.webaccess-alert.com|Phishing.Database|Phishing
 u|voicemailmessagerecording.weeblysite.com|Phishing.Database|Phishing
@@ -388186,6 +388156,7 @@ u|voren-drykal-syren.pages.dev|Phishing.Database|Phishing
 u|vorentiax.vercel.app|Phishing.Database|Phishing
 u|vorin-salex-drilo.pages.dev|Phishing.Database|Phishing
 u|vorlic-meta-biz-melton.pages.dev|Phishing.Database|Phishing
+u|vormari-zemlori-mavkori.pages.dev|OpenPhish|Phishing
 u|vorn-meta-glip-biz.pages.dev|Phishing.Database|Phishing
 u|vorn-meta-slid-bizz.pages.dev|Phishing.Database|Phishing
 u|vorn-meta-slid.pages.dev|Phishing.Database|Phishing
@@ -388364,6 +388335,8 @@ u|vvvdajkalsal.lima.zone|Phishing.Database|Phishing
 u|vvwvv---roblox.com|Phishing.Database|Phishing
 u|vvxrvemail.weebly.com|Phishing.Database|Phishing
 u|vvxyx.com|Phishing.Database|Phishing
+u|vw45c-kkw-4nhz-yle51-12-10-2026-hh.pages.dev|OpenPhish|Phishing
+u|vw7v0-qx8-dev1-6hkhj-04-10-2026-aa.pages.dev/send_appeal_request|OpenPhish|Phishing
 u|vwptguzzuq.duckdns.org|Phishing.Database|Phishing
 u|vwvw-apple.com|Phishing.Database|Phishing
 u|vwvwwifnansbanks.click|Phishing.Database|Phishing
@@ -388373,6 +388346,7 @@ u|vwwinterbank.pw|Phishing.Database|Phishing
 u|vwww-ankama.com|Phishing.Database|Phishing
 u|vwww-roblox.com.ru|Phishing.Database|Phishing
 u|vx.posioncify.ru|Phishing.Database|Phishing
+u|vxfrt.tbsfv.web.id|OpenPhish|Phishing
 u|vxnsh1.github.io|Phishing.Database|Phishing
 u|vxp-ui.github.io|Phishing.Database|Phishing
 u|vxrf-wahtsapp.com|Phishing.Database|Phishing
@@ -388461,6 +388435,7 @@ u|w5tm9z4am4.onrocket.site|Phishing.Database|Phishing
 u|w7l3d.cclaccmg.es|Phishing.Database|Phishing
 u|w7wr-casefb903425.vercel.app|Phishing.Database|Phishing
 u|w89zv-kdcconstruction.qkipikpp.es|Phishing.Database|Phishing
+u|w8m.new-tenant573489534.sbs|OpenPhish|Phishing
 u|w8pw9.com|Phishing.Database|Phishing
 u|w97g7.musemind.design|Phishing.Database|Phishing
 u|w9ivx2862llvu2yzqxk.waie.de|Phishing.Database|Phishing
@@ -388626,7 +388601,6 @@ u|wallletmetmask.webflow.io|Phishing.Database|Phishing
 u|walllett----upholdd.pages.dev|Phishing.Database|Phishing
 u|walllettrezwr.webflow.io|Phishing.Database|Phishing
 u|wallmadison.com|Phishing.Database|Phishing
-u|wallpaperartisan.co.id/wp-admin/office/index.html|OpenPhish|Phishing
 u|wallspur.com|Phishing.Database|Phishing
 u|wallt-trzr-lgon.pages.dev|Phishing.Database|Phishing
 u|wallteexouseb3.webflow.io|Phishing.Database|Phishing
@@ -389183,6 +389157,8 @@ u|webmail-login-shawcal.com|Phishing.Database|Phishing
 u|webmail-lonos.vercel.app|Phishing.Database|Phishing
 u|webmail-mail-tiscali-it.weebly.com|Phishing.Database|Phishing
 u|webmail-myo-it.vercel.app|Phishing.Database|Phishing
+u|webmail-oauth.lygrunfeng.com/yuin/auth41350528/cpsesbzokisppua#a2hszwuynzyyqghhbm1hawwubmv0|OpenPhish|Phishing
+u|webmail-oauth.lygrunfeng.com/yuin/auth93272839/cpseshyoplzyagx#c2gtznvuzhmtzxhly3v0aw9uqhvicy5jb20=|OpenPhish|Phishing
 u|webmail-oxcs-networksolutionsemail-com.inddirection.com|Phishing.Database|Phishing
 u|webmail-oxcs-networksolutionsemail-com.mjenteprisesinc.com|Phishing.Database|Phishing
 u|webmail-s2micnu9dh.edgeone.app|Phishing.Database|Phishing
@@ -390298,6 +390274,7 @@ u|wholesale.komanche.net|Phishing.Database|Phishing
 u|wholesale.superbtees.com|Phishing.Database|Phishing
 u|whorl-nexus.pages.dev|Phishing.Database|Phishing
 u|whosiapp.com|Phishing.Database|Phishing
+u|whr2s-20t-4vy5-tqiw7-12-10-2026-hh.pages.dev|OpenPhish|Phishing
 u|whsllbqwlkj.cn|Phishing.Database|Phishing
 u|whstaxspp.cc|Phishing.Database|Phishing
 u|whtaaspp.cc|Phishing.Database|Phishing
@@ -390324,6 +390301,7 @@ u|whum-meta-glon-biz.pages.dev|Phishing.Database|Phishing
 u|why-reals.business-minagne.com|Phishing.Database|Phishing
 u|whywontitacceptmyname.github.io|Phishing.Database|Phishing
 u|wi3c.msyoxvxe.es|Phishing.Database|Phishing
+u|wi3d7-g60-nnb3-u7ktc-11-10-2026-hh.pages.dev|OpenPhish|Phishing
 u|wiadomoscionet.pythonanywhere.com|Phishing.Database|Phishing
 u|wicked-thursday-graduate-whom.trycloudflare.com|Phishing.Database|Phishing
 u|wickhamhouse.co.uk|Phishing.Database|Phishing
@@ -390450,7 +390428,6 @@ u|wk-20240327-2.pages.dev|Phishing.Database|Phishing
 u|wk.gameboy031.dpdns.org|Phishing.Database|Phishing
 u|wk.maohd.workers.dev|Phishing.Database|Phishing
 u|wk.quxt.org|Phishing.Database|Phishing
-u|wk9dp-k22-s073-657u9-21-11-2026-aa.pages.dev|OpenPhish|Phishing
 u|wkazisan.github.io|Phishing.Database|Phishing
 u|wkcyj.keobazbxrt.es|Phishing.Database|Phishing
 u|wkdllegal.com|Phishing.Database|Phishing
@@ -390481,7 +390458,6 @@ u|wmplrddz.aero.tt|Phishing.Database|Phishing
 u|wmvsolares.com.br|Phishing.Database|Phishing
 u|wmwrf.pics|Phishing.Database|Phishing
 u|wmxvbehoxf.duckdns.org|Phishing.Database|Phishing
-u|wn4ur-vcu-eq7n-s82au-23-11-2026-aa.pages.dev|OpenPhish|Phishing
 u|wnaozle93.icu|Phishing.Database|Phishing
 u|wndoaylvjcvginisi54mraavgpeoafbcxvhot.dratassianaalves.com.br|Phishing.Database|Phishing
 u|wnj8q.cyou|Phishing.Database|Phishing
@@ -391044,6 +391020,7 @@ u|wxrrjulxlz.duckdns.org|Phishing.Database|Phishing
 u|wxtq.ndvvrxwd.es|Phishing.Database|Phishing
 u|wxvthp.cn|Phishing.Database|Phishing
 u|wy-yxn.top|Phishing.Database|Phishing
+u|wy9yj-2vr-uogq-oi78q-12-10-2026-hh.pages.dev|OpenPhish|Phishing
 u|wyc8.julfolusi.ru|Phishing.Database|Phishing
 u|wyev.tap216592y.cc|Phishing.Database|Phishing
 u|wyev.tap2541egh.cc|Phishing.Database|Phishing
@@ -391092,6 +391069,7 @@ u|x70511.cn|Phishing.Database|Phishing
 u|x70j.xyz|Phishing.Database|Phishing
 u|x71k.xyz|Phishing.Database|Phishing
 u|x78b.xyz|Phishing.Database|Phishing
+u|x7xch-wtp-it5g-f85h3-11-10-2026-hh.pages.dev|OpenPhish|Phishing
 u|x82t.xyz|Phishing.Database|Phishing
 u|x85h.xyz|Phishing.Database|Phishing
 u|x8v2e.xyz|Phishing.Database|Phishing
@@ -391112,8 +391090,10 @@ u|xanzcg.github.io|Phishing.Database|Phishing
 u|xardam.com|Phishing.Database|Phishing
 u|xatropreffeunoi.vercel.app|Phishing.Database|Phishing
 u|xauwix.xyz|Phishing.Database|Phishing
+u|xavfano-mpt-zurveli-r6x5me93.pages.dev|OpenPhish|Phishing
 u|xavier6709.github.io|Phishing.Database|Phishing
 u|xavion-vault.pages.dev|Phishing.Database|Phishing
+u|xavolquentharis-1biz1-nexdravolentis-morzelquorium.pages.dev|OpenPhish|Phishing
 u|xawfozd6.duckdns.org|Phishing.Database|Phishing
 u|xb3z.world|Phishing.Database|Phishing
 u|xbancobhd2025xxxxxxxxx.xo.je|Phishing.Database|Phishing
@@ -391153,10 +391133,12 @@ u|xdzuot6a.ridistrict.com|Phishing.Database|Phishing
 u|xe22.xyz|Phishing.Database|Phishing
 u|xelaris-vault.pages.dev|Phishing.Database|Phishing
 u|xellon.xin|Phishing.Database|Phishing
+u|xelzora-nqx-felmora-r9t1dk65.pages.dev|OpenPhish|Phishing
+u|xenfaro-mpt-qulvazi-p5d9ka74.pages.dev|OpenPhish|Phishing
+u|xenfuri-mpt-qazvelo-k7x3pe95.pages.dev|OpenPhish|Phishing
 u|xeniatalerwholesale.com|Phishing.Database|Phishing
 u|xenodochial-liskov.34-125-197-109.plesk.page|Phishing.Database|Phishing
 u|xenpcparicha.braincert.com|Phishing.Database|Phishing
-u|xenquri-mpt-zavmelo-k5x9pe64.pages.dev|OpenPhish|Phishing
 u|xenra-studio.pages.dev|Phishing.Database|Phishing
 u|xepcobdpxc.duckdns.org|Phishing.Database|Phishing
 u|xeroshoes-canada.com|Phishing.Database|Phishing
@@ -391195,12 +391177,14 @@ u|xfinitymyaccountupdate.weebly.com|Phishing.Database|Phishing
 u|xfinityonline.vercel.app|Phishing.Database|Phishing
 u|xfinityvalidation.weebly.com|Phishing.Database|Phishing
 u|xfinityverif.vercel.app|Phishing.Database|Phishing
+u|xflnltyportsecure.s3.us-east-005.backblazeb2.com/index.html|OpenPhish|Phishing
 u|xfmdnaidxz.xwebrsmi.biz.id|Phishing.Database|Phishing
 u|xfmdnsr.com|Phishing.Database|Phishing
 u|xfokn.cn|Phishing.Database|Phishing
 u|xformdana-indonsia.thebestns.biz.id|Phishing.Database|Phishing
 u|xformdnainz.pusatwebs.biz.id|Phishing.Database|Phishing
 u|xfrcfdnna.chillixindz.biz.id|Phishing.Database|Phishing
+u|xfwebmailsdss.weebly.com|OpenPhish|Phishing
 u|xfznzy.sxeid.biz.id|Phishing.Database|Phishing
 u|xg.webqi.my.id|Phishing.Database|Phishing
 u|xgemini-login.webflow.io|Phishing.Database|Phishing
@@ -391209,6 +391193,7 @@ u|xgi-wswhatsapp.cc|Phishing.Database|Phishing
 u|xgj.wawpi.icu|Phishing.Database|Phishing
 u|xgqte-sgm-inc.qkipikpp.es|Phishing.Database|Phishing
 u|xgram.my|Phishing.Database|Phishing
+u|xh4905.craftum.io/page2|OpenPhish|Phishing
 u|xh4w26ss.duckdns.org|Phishing.Database|Phishing
 u|xhdgfdgfhs.zapto.org|Phishing.Database|Phishing
 u|xhjixeltbbqa-reporting.jimpike.com.au|Phishing.Database|Phishing
@@ -391225,7 +391210,6 @@ u|xiaomi-cloud.support|Phishing.Database|Phishing
 u|xiaozbcg.akuanakmamah.de|Phishing.Database|Phishing
 u|xiashan.pilot45.com|Phishing.Database|Phishing
 u|xibloxreborn.serv00.net|Phishing.Database|Phishing
-u|xic-h29c.vercel.app|OpenPhish|Phishing
 u|xicix.sa.com|Phishing.Database|Phishing
 u|xidnaindz.nvia.biz.id|Phishing.Database|Phishing
 u|xifs.weebly.com|Phishing.Database|Phishing
@@ -391329,12 +391313,12 @@ u|xofafrp.digital|Phishing.Database|Phishing
 u|xoikprx.cn|Phishing.Database|Phishing
 u|xoje.cc|Phishing.Database|Phishing
 u|xojwil.za.com|Phishing.Database|Phishing
-u|xoq7h-mj3-x9rd-6c8um-26-09-2026-aa.pages.dev|OpenPhish|Phishing
 u|xoren-node.pages.dev|Phishing.Database|Phishing
 u|xovinar.sa.com|Phishing.Database|Phishing
 u|xoyiioaevch8.duckdns.org|Phishing.Database|Phishing
 u|xp3orgymfk6h6zqjlao.intrugementslayerdocuservice.com|Phishing.Database|Phishing
 u|xpanm.pages.dev|Phishing.Database|Phishing
+u|xpf9m-npx-jkg7-9p9cb-01122026-aa.pages.dev|OpenPhish|Phishing
 u|xpj5205.vip|Phishing.Database|Phishing
 u|xpj520999.vip|Phishing.Database|Phishing
 u|xpj900.vip|Phishing.Database|Phishing
@@ -391354,6 +391338,7 @@ u|xpress-venezuela.pages.dev|Phishing.Database|Phishing
 u|xpressdl.top|Phishing.Database|Phishing
 u|xpressnewlyattseries.weebly.com|Phishing.Database|Phishing
 u|xpround.com|Phishing.Database|Phishing
+u|xptwn-yid-egrp-9hqmq-12-10-2026-hh.pages.dev|OpenPhish|Phishing
 u|xptwv.cn|Phishing.Database|Phishing
 u|xpwx8e.ezbuyfast.com|Phishing.Database|Phishing
 u|xqkpa.club|Phishing.Database|Phishing
@@ -391382,7 +391367,6 @@ u|xsott7.top|Phishing.Database|Phishing
 u|xspingam.com|Phishing.Database|Phishing
 u|xss.ls|Phishing.Database|Phishing
 u|xssd-casefb694505.vercel.app|Phishing.Database|Phishing
-u|xsw-h29w.vercel.app|OpenPhish|Phishing
 u|xsyncbridge.com|Phishing.Database|Phishing
 u|xt-ask.pages.dev|Phishing.Database|Phishing
 u|xtension-coin-base.framer.ai|Phishing.Database|Phishing
@@ -391416,6 +391400,7 @@ u|xvqs-casefb239309.vercel.app|Phishing.Database|Phishing
 u|xvrnp.cn|Phishing.Database|Phishing
 u|xvrts-phynet.ghjigclbopy.es|Phishing.Database|Phishing
 u|xvssfk.cyou|Phishing.Database|Phishing
+u|xwldg72lowi-mhbkthb-7a0c3f-xwq13c.pages.dev|OpenPhish|Phishing
 u|xws8888.cn|Phishing.Database|Phishing
 u|xwww.tiktokshoptsp.com|Phishing.Database|Phishing
 u|xx551001.com|Phishing.Database|Phishing
@@ -391583,6 +391568,7 @@ u|ybzjy-haselden.qkipikpp.es|Phishing.Database|Phishing
 u|yc7k-casefb674767.vercel.app|Phishing.Database|Phishing
 u|ycalzy.com|Phishing.Database|Phishing
 u|yccqr.ifinitefuture.ru|Phishing.Database|Phishing
+u|ycgfn771lk-qvjktplx-2a1d8e-ycg51c.pages.dev|OpenPhish|Phishing
 u|ycmkkj.com|Phishing.Database|Phishing
 u|yctk.vinawebsite.vn|Phishing.Database|Phishing
 u|yd4b-bmmanager114201.vercel.app|Phishing.Database|Phishing
@@ -391663,6 +391649,7 @@ u|yildirim-firsati.xyz|Phishing.Database|Phishing
 u|ying-th.github.io|Phishing.Database|Phishing
 u|yingvera12348.github.io|Phishing.Database|Phishing
 u|yintsed007.github.io|Phishing.Database|Phishing
+u|yishenghai.cn|OpenPhish|Phishing
 u|yitcmd.cn|Phishing.Database|Phishing
 u|yiyg.top|Phishing.Database|Phishing
 u|yjb1nq.top|Phishing.Database|Phishing
@@ -391671,6 +391658,7 @@ u|yjjd3478.pages.dev|Phishing.Database|Phishing
 u|yjr-wswhatsapp.cc|Phishing.Database|Phishing
 u|yjxlu-mtechg.qkipikpp.es|Phishing.Database|Phishing
 u|ykb.rqh.mybluehost.me|Phishing.Database|Phishing
+u|ykfc3-g4q-jqvk-gm8i8-12-10-2026-hh.pages.dev|OpenPhish|Phishing
 u|yku.tokc.shop|Phishing.Database|Phishing
 u|ykv1.xyz|Phishing.Database|Phishing
 u|ykx.izyvwmsvdsrk.es|Phishing.Database|Phishing
@@ -391857,6 +391845,7 @@ u|yuppiiechef.com|Phishing.Database|Phishing
 u|yuritonapex.vercel.app|Phishing.Database|Phishing
 u|yusufxojimurodov.github.io|Phishing.Database|Phishing
 u|yutafreitas.github.io|Phishing.Database|Phishing
+u|yutiyaut.blogspot.com|OpenPhish|Phishing
 u|yuuping.tokyo|Phishing.Database|Phishing
 u|yuuthy5.vercel.app|Phishing.Database|Phishing
 u|yuvamdayim.click|Phishing.Database|Phishing
@@ -391905,6 +391894,7 @@ u|yzglxx.cn|Phishing.Database|Phishing
 u|yzqil.cn|Phishing.Database|Phishing
 u|z-mail-webauth.netlify.app|Phishing.Database|Phishing
 u|z-protection.business-minagne.com|Phishing.Database|Phishing
+u|z000mworkers097.pages.dev|OpenPhish|Phishing
 u|z09a.xyz|Phishing.Database|Phishing
 u|z09p.xyz|Phishing.Database|Phishing
 u|z0fpy-mtechg.qkipikpp.es|Phishing.Database|Phishing
@@ -391919,6 +391909,7 @@ u|z22b.xyz|Phishing.Database|Phishing
 u|z23p.xyz|Phishing.Database|Phishing
 u|z530jlfj5i3iu26j.argo.jimpike.com.au|Phishing.Database|Phishing
 u|z5y8ncc.cn|Phishing.Database|Phishing
+u|z6tk9.new-tenant573489534.sbs|OpenPhish|Phishing
 u|z8berdr.cn|Phishing.Database|Phishing
 u|z8jnp43076t21iz2ncp.zthc.de|Phishing.Database|Phishing
 u|z8l6-casefb707158.vercel.app|Phishing.Database|Phishing
@@ -391950,8 +391941,10 @@ u|zalando.bags-outlet.shop|Phishing.Database|Phishing
 u|zalandoutlets.shop|Phishing.Database|Phishing
 u|zalatamsalam.github.io|Phishing.Database|Phishing
 u|zalmanfrz.github.io|Phishing.Database|Phishing
+u|zalmero-kormavi-rumkelo.pages.dev|OpenPhish|Phishing
 u|zaloolt.top|Phishing.Database|Phishing
 u|zaluvon-nexiroq.pages.dev|Phishing.Database|Phishing
+u|zalvuko-mervaro-lavzako.pages.dev|OpenPhish|Phishing
 u|zamekpotstejn.cz|Phishing.Database|Phishing
 u|zamithcoffee.pt|Phishing.Database|Phishing
 u|zandona.com.au|Phishing.Database|Phishing
@@ -391968,6 +391961,8 @@ u|zaro-limet-hano.pages.dev|Phishing.Database|Phishing
 u|zashop-more.cc|Phishing.Database|Phishing
 u|zaslontactical.ru|Phishing.Database|Phishing
 u|zatepleni-stavby.cz|Phishing.Database|Phishing
+u|zavkori-murkelo-vemzumo.pages.dev|OpenPhish|Phishing
+u|zavmero-lumkori-ravkumo.pages.dev|OpenPhish|Phishing
 u|zavod123.icu|Phishing.Database|Phishing
 u|zavod220.icu|Phishing.Database|Phishing
 u|zavod228.icu|Phishing.Database|Phishing
@@ -391978,7 +391973,6 @@ u|zawix.net|Phishing.Database|Phishing
 u|zax34.netlify.app|Phishing.Database|Phishing
 u|zaxkii.buzz|Phishing.Database|Phishing
 u|zaxsplhuut.duckdns.org|Phishing.Database|Phishing
-u|zb1xn-kgs-qbf9-npxkz-26-09-2026-aa.pages.dev|OpenPhish|Phishing
 u|zbenl.xyz|Phishing.Database|Phishing
 u|zbikraigua.duckdns.org|Phishing.Database|Phishing
 u|zc.tktookshop999.top|Phishing.Database|Phishing
@@ -392015,6 +392009,8 @@ u|zer.mxz.mybluehost.me|Phishing.Database|Phishing
 u|zer0000.weebly.com|Phishing.Database|Phishing
 u|zerin-node.pages.dev|Phishing.Database|Phishing
 u|zerion.potrfolio.com|Phishing.Database|Phishing
+u|zermelo-rulvumo-lavkori-3jt.pages.dev|OpenPhish|Phishing
+u|zermuko-vazlori-mavkelo.pages.dev|OpenPhish|Phishing
 u|zero-cool-x0.github.io|Phishing.Database|Phishing
 u|zestful-page-296980.framer.app|Phishing.Database|Phishing
 u|zesty-00000-docusystem0000.glitch.me|Phishing.Database|Phishing
@@ -392026,6 +392022,7 @@ u|zevar.in|Phishing.Database|Phishing
 u|zevro-hold.pages.dev|Phishing.Database|Phishing
 u|zfasdsdqwdasdadw.pages.dev|Phishing.Database|Phishing
 u|zfboke.com|Phishing.Database|Phishing
+u|zfgpc-k80-q1hv-kecd4-12-10-2026-hh.pages.dev|OpenPhish|Phishing
 u|zfkrq1055kalklxmvox.peou.de|Phishing.Database|Phishing
 u|zfragancias.com|Phishing.Database|Phishing
 u|zfrbc.cn|Phishing.Database|Phishing
@@ -392121,7 +392118,6 @@ u|zjxch.sbs|Phishing.Database|Phishing
 u|zjyvj.xyz|Phishing.Database|Phishing
 u|zk-manta-airdrop.pages.dev|Phishing.Database|Phishing
 u|zkats.org|Phishing.Database|Phishing
-u|zkb-pboc-2tw5g-ttp5o0-b95.pages.dev|OpenPhish|Phishing
 u|zkbloyla.aero.tt|Phishing.Database|Phishing
 u|zkok.12hp.at|Phishing.Database|Phishing
 u|zkqweo.vercel.app|Phishing.Database|Phishing
@@ -392134,7 +392130,6 @@ u|zlbnpo.cn|Phishing.Database|Phishing
 u|zliinkk-xdna.cassiexnew96.my.id|Phishing.Database|Phishing
 u|zllibmx1.lectec.com.au|Phishing.Database|Phishing
 u|zlun-meta-firk-biz.pages.dev|Phishing.Database|Phishing
-u|zlw-h29w.vercel.app|OpenPhish|Phishing
 u|zm-tq7u-bg-fp-fd-wq89-mb-vf.vercel.app|Phishing.Database|Phishing
 u|zm4356dhjchmmbrrr56457fjaaa.pages.dev|Phishing.Database|Phishing
 u|zmail-b86d-c4606f797b8d-c903b2-zimbra.netlify.app|Phishing.Database|Phishing
@@ -392167,6 +392162,7 @@ u|zona-segura.viabcp.sa.com|Phishing.Database|Phishing
 u|zonconsidersfy.online|Phishing.Database|Phishing
 u|zoom-call29072025callerid9237xzue07930conference-secured.s3-bkk.nipa.cloud|Phishing.Database|Phishing
 u|zoom.readyex-eg.com|Phishing.Database|Phishing
+u|zoominginvite09.pages.dev|OpenPhish|Phishing
 u|zora-hold-3ue.pages.dev|Phishing.Database|Phishing
 u|zoravine-tulanexo.pages.dev|Phishing.Database|Phishing
 u|zorentila.vercel.app|Phishing.Database|Phishing
@@ -392189,6 +392185,7 @@ u|zoufarm.greenmarkethub.click|Phishing.Database|Phishing
 u|zovrin.click|Phishing.Database|Phishing
 u|zoxjxitphd.duckdns.org|Phishing.Database|Phishing
 u|zoxoq-imelect.qkipikpp.es|Phishing.Database|Phishing
+u|zoysi-zz3-cwug-4w8ba-11-10-2026-hh.pages.dev|OpenPhish|Phishing
 u|zozo0329.github.io|Phishing.Database|Phishing
 u|zpaydns.quartz.web.id|Phishing.Database|Phishing
 u|zplatur.in|Phishing.Database|Phishing
@@ -392215,11 +392212,15 @@ u|ztymnabbiw.duckdns.org|Phishing.Database|Phishing
 u|zubren.top|Phishing.Database|Phishing
 u|zugriffaufdas-web.online|Phishing.Database|Phishing
 u|zuiwd6-cancelar-ikqlbck6j.weebly.com|Phishing.Database|Phishing
+u|zumkavi-mavkumo-dazvako.pages.dev|OpenPhish|Phishing
+u|zunqeni-mpt-varfuro-h4d8ka95.pages.dev|OpenPhish|Phishing
+u|zunvazi-mpt-qafreno-r9x7me63.pages.dev|OpenPhish|Phishing
 u|zunyi.pilot45.com|Phishing.Database|Phishing
 u|zuoh.top|Phishing.Database|Phishing
 u|zup-meta-plon-biz.pages.dev|Phishing.Database|Phishing
 u|zupbyupmlh.duckdns.org|Phishing.Database|Phishing
 u|zuric4sh.club|Phishing.Database|Phishing
+u|zurkelo-kavlori-ravmero.pages.dev|OpenPhish|Phishing
 u|zurn-meta-plop-biz.pages.dev|Phishing.Database|Phishing
 u|zurn-meta-plop.pages.dev|Phishing.Database|Phishing
 u|zurn-meta.pages.dev|Phishing.Database|Phishing
