@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-09T17:38:08.482614+00:00",
-  "total": 393339,
+  "generated_at": "2026-12-10T19:14:06.716716+00:00",
+  "total": 393340,
   "stats": {
     "by_type": {
       "email": 0,
-      "url": 393339
+      "url": 393340
     },
     "by_source": {
-      "Phishing.Database": 393043,
-      "OpenPhish": 297
+      "Phishing.Database": 393047,
+      "OpenPhish": 293
     },
     "by_category": {
-      "Phishing": 393339
+      "Phishing": 393340
     }
   },
   "sources": [
