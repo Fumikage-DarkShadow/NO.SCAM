@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-26T10:48:44.969034+00:00",
-  "total": 291,
+  "generated_at": "2026-12-27T10:57:13.928499+00:00",
+  "total": 275,
   "stats": {
     "by_type": {
       "email": 0,
-      "url": 291
+      "url": 275
     },
     "by_source": {
-      "OpenPhish": 291
+      "OpenPhish": 275
     },
     "by_category": {
-      "Phishing": 291
+      "Phishing": 275
     }
   },
   "sources": [
